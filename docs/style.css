@@ -1,0 +1,151 @@
+/* Thelema, decoded. https://github.com/bboxy450/thelema-decoded
+   CC0. If you reuse this design, a credit and a link back are asked for:
+   https://github.com/bboxy450/thelema-decoded/blob/main/ATTRIBUTION.md */
+:root {
+  --bg: #090a12; --panel: #10121f; --line: #272b44;
+  --ink: #ece8dc; --dim: #9c9db6; --old: #ecdcb4;
+  --gold: #d8b25a; --red: #ee5253; --blue: #7aa7ff;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body {
+  margin: 0; color: var(--ink); font: 1.02rem/1.65 var(--sans);
+  background:
+    radial-gradient(1px 1px at 11% 14%, #fff9, transparent), radial-gradient(1px 1px at 83% 9%, #fff8, transparent),
+    radial-gradient(1.5px 1.5px at 67% 31%, #ffe9b0aa, transparent), radial-gradient(1px 1px at 29% 43%, #fff6, transparent),
+    radial-gradient(1px 1px at 92% 58%, #fff7, transparent), radial-gradient(1.5px 1.5px at 7% 71%, #b9ccffaa, transparent),
+    radial-gradient(1px 1px at 48% 83%, #fff6, transparent), radial-gradient(1px 1px at 74% 94%, #fff7, transparent),
+    radial-gradient(1px 1px at 38% 5%, #fff5, transparent), radial-gradient(1px 1px at 56% 62%, #fff5, transparent),
+    var(--bg);
+  background-size: 640px 640px;
+}
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(90rem 42rem at 50% -12rem, #1c2460 0%, #12173a55 45%, transparent 70%);
+}
+a { color: var(--gold); text-decoration-color: #d8b25a66; text-underline-offset: .18em; }
+a:hover { color: #fff; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.15; text-wrap: balance; }
+::selection { background: var(--red); color: #fff; }
+
+.top {
+  position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  padding: .7rem clamp(1rem, 4vw, 2.5rem); background: #090a12d9; backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line); font-size: .92rem;
+}
+.top a { text-decoration: none; color: var(--dim); }
+.top a:hover, .top a[aria-current] { color: var(--ink); }
+.top a[aria-current] { box-shadow: 0 2px 0 var(--red); }
+.top div { display: flex; gap: clamp(.8rem, 2.5vw, 1.8rem); }
+.home { display: flex; align-items: center; gap: .6rem; font-family: var(--serif); font-size: 1.1rem; color: var(--ink) !important; white-space: nowrap; }
+.mark { width: 1.5rem; height: 1.5rem; fill: none; stroke: var(--gold); stroke-width: 7; stroke-linejoin: round; }
+.mark circle { stroke: var(--red); stroke-width: 4; }
+
+main { max-width: 76rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem) 5rem; }
+footer { border-top: 1px solid var(--line); padding: 2.5rem 1rem 4rem; text-align: center; color: var(--dim); font-size: .9rem; }
+footer p:first-child { font-family: var(--serif); font-style: italic; color: var(--old); font-size: 1.05rem; }
+
+/* front page */
+.hero { text-align: center; padding: clamp(3rem, 9vw, 6.5rem) 0 2.5rem; max-width: 46rem; margin: 0 auto; }
+.hero .mark { width: 7.5rem; height: 7.5rem; stroke-width: 2.5; filter: drop-shadow(0 0 22px #d8b25a55); }
+.hero .mark circle { stroke-width: 1.2; }
+.hero h1 { font-size: clamp(2.8rem, 9vw, 5.6rem); margin: 1.6rem 0 1rem; letter-spacing: -.02em; }
+.hero p { font-size: 1.25rem; color: var(--dim); margin: 0 auto; max-width: 34rem; }
+.hero .law { font-family: var(--serif); font-style: italic; color: var(--gold); margin-top: 2rem; font-size: 1.35rem; }
+.doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.2rem; margin: 2rem 0 4rem; }
+.door {
+  display: block; padding: 1.8rem 1.6rem 1.5rem; border: 1px solid var(--line); border-radius: 4px; text-decoration: none;
+  color: var(--ink); background: linear-gradient(160deg, #161a33, var(--panel) 60%); transition: transform .2s, border-color .2s;
+}
+.door:hover { transform: translateY(-4px); border-color: var(--gold); color: var(--ink); }
+.door b { font: 500 3.4rem/1 var(--serif); color: var(--red); }
+.door h2 { margin: .7rem 0 .5rem; font-size: 1.6rem; color: var(--gold); }
+.door p { margin: 0; color: var(--dim); font-size: .97rem; }
+.about { max-width: 42rem; margin: 0 auto; }
+.about h2 { font-size: 1.9rem; margin: 3rem 0 .8rem; color: var(--old); }
+.about li { margin: .6rem 0; }
+.about ul { padding-left: 1.2rem; }
+.about li::marker { color: var(--red); }
+
+/* book pages */
+.book { text-align: center; padding: clamp(2.5rem, 7vw, 5rem) 0 1rem; max-width: 46rem; margin: 0 auto; }
+.book h1 { font-size: clamp(2.4rem, 7vw, 4.4rem); margin: 0 0 1.2rem; letter-spacing: -.015em; }
+.book p { color: var(--dim); text-align: left; }
+.book p:first-of-type { text-align: center; color: var(--old); font-family: var(--serif); font-size: 1.1rem; }
+.jump { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin: 2rem 0 0; }
+.jump a {
+  text-decoration: none; padding: .4rem .9rem; border: 1px solid var(--line); border-radius: 99px;
+  font-size: .9rem; color: var(--ink); background: var(--panel);
+}
+.jump a:hover { border-color: var(--gold); color: var(--gold); }
+.nums { gap: .3rem; }
+.nums a { padding: 0; width: 2.3rem; line-height: 2.3rem; text-align: center; border-radius: 3px; font-variant-numeric: tabular-nums; }
+.chapter { text-align: center; max-width: 40rem; margin: 5rem auto 0; }
+.chapter h2 { font-size: clamp(1.9rem, 5vw, 3rem); color: var(--gold); margin: 0 0 .8rem; }
+.chapter p { color: var(--dim); }
+.cols {
+  display: grid; grid-template-columns: 1fr 1fr; column-gap: 5rem; margin: 2.5rem 0 0; padding-bottom: .6rem;
+  border-bottom: 1px solid var(--line); font-size: .85rem; color: var(--dim);
+}
+.cols span:first-child { text-align: right; color: var(--old); }
+
+.v {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 5rem;
+  padding: 0 0 1.4rem; scroll-margin-top: 5rem;
+}
+.v::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 1px solid var(--line); }
+.v header { grid-column: 1 / -1; text-align: center; position: relative; padding: 1.3rem 0 .5rem; }
+.n {
+  display: inline-block; min-width: 3.4rem; padding: .1rem .7rem; background: var(--bg); border: 1px solid var(--line); border-radius: 99px;
+  font: 500 .88rem/1.7 var(--serif); color: var(--red); text-decoration: none; font-variant-numeric: tabular-nums; letter-spacing: .03em;
+}
+.n:hover { border-color: var(--red); color: var(--red); }
+.v h3 { margin: .7rem auto .2rem; padding: 0 .8rem; font-size: 1.55rem; color: var(--gold); background: var(--bg); display: table; max-width: 34rem; }
+.o { font: 1.13rem/1.62 var(--serif); color: var(--old); text-align: right; }
+.o p, .d p { margin: 0 0 .8rem; overflow-wrap: anywhere; }
+.o em { color: var(--dim); }
+.d { color: var(--ink); }
+.d a { color: var(--blue); text-decoration-color: #7aa7ff55; }
+.lies .o { text-align: left; }
+.lies .v { padding-bottom: 2.6rem; }
+.v:target .n { background: var(--red); color: #fff; border-color: var(--red); }
+.v:target .o { color: #fff; }
+.t { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .2rem !important; }
+.t a, .refs a {
+  font-size: .8rem; padding: .12rem .65rem; border: 1px solid #d8b25a55; border-radius: 99px;
+  color: var(--gold); text-decoration: none; white-space: nowrap;
+}
+.t a::before { content: "✦ "; color: var(--red); }
+.t a:hover, .refs a:hover { background: var(--gold); color: var(--bg); }
+.t a:hover::before { color: var(--bg); }
+
+/* tarot */
+.tarot h2 { text-align: center; font-size: clamp(1.8rem, 5vw, 2.6rem); color: var(--gold); margin: 4.5rem 0 1.6rem; }
+.deck { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1rem; }
+.card {
+  padding: 1.2rem 1.2rem 1rem; border: 1px solid var(--line); border-radius: 6px; scroll-margin-top: 5rem;
+  background: linear-gradient(170deg, #171b36, var(--panel) 55%);
+}
+.card b { font: 500 2rem/1 var(--serif); color: var(--red); }
+.card h3 { margin: .5rem 0 .1rem; font-size: 1.35rem; color: var(--old); }
+.card p { margin: .4rem 0; font-size: .95rem; }
+.card .sub { color: var(--gold); font-size: .82rem; }
+.card:target { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold), 0 0 40px #d8b25a33; }
+.refs { display: flex; flex-wrap: wrap; gap: .3rem; padding-top: .5rem; border-top: 1px solid var(--line); }
+.refs a { color: var(--blue); border-color: #7aa7ff44; font-size: .76rem; }
+
+@media (max-width: 52rem) {
+  .top span { display: none; }
+  .top { font-size: .84rem; }
+  .top div { gap: .9rem; white-space: nowrap; }
+  .v, .cols { grid-template-columns: 1fr; }
+  .v::before, .cols span + span { display: none; }
+  .cols span:first-child { text-align: left; }
+  .cols span:first-child::after { content: ", then in plain words"; color: var(--dim); }
+  .v header { text-align: left; }
+  .v h3 { margin-left: 0; padding-left: 0; }
+  .o, .lies .o { text-align: left; border-left: 2px solid var(--gold); padding-left: 1rem; margin-bottom: .9rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .door { transition: none; } }

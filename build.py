@@ -1,0 +1,274 @@
+#!/usr/bin/env python3
+# Thelema, decoded: https://github.com/bboxy450/thelema-decoded
+# Builds docs/*.html from books/*.md. No dependencies. Run: python3 build.py
+# Released under CC0. If you reuse this, please keep a credit and a link:
+# https://github.com/bboxy450/thelema-decoded/blob/main/ATTRIBUTION.md
+"""
+The whole site is four Markdown files and this script.
+
+books/law.md, books/lies.md   one entry per verse or chapter:
+    ### I:57                  heading: the reference (Lies: "36 · Title")
+    > original text           blockquote: the text as published; a trailing
+    > next line\\              backslash keeps a line break, a bare ">" starts
+    >                         a new paragraph
+    Plain words.              everything else: the decoded reading
+    Tarot: The Star, Lust     optional: Thoth cards, named as in tarot.md
+books/tarot.md                tables of the 78 cards
+books/about.md                the front page
+
+The build fails (exit 1) if a verse is missing either column, if the verse
+counts are wrong, or if a Tarot line names a card that is not in tarot.md.
+"""
+import html, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+SRC, OUT = ROOT / 'books', ROOT / 'docs'
+REPO = 'https://github.com/bboxy450/thelema-decoded'
+CREDIT = ('<!-- Thelema, decoded. Source and credit: ' + REPO +
+          '/blob/main/ATTRIBUTION.md. CC0; a credit and link back are asked for. -->')
+errors = []
+
+
+def slug(s):
+    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+
+
+def inline(s, page=''):
+    """Escape, curl the quotes, then *em*, **strong**, [text](url), verse refs."""
+    s = html.escape(s, quote=False)
+    s = re.sub(r'"([^"]*)"', r'“\1”', s).replace("'", '’')
+    s = re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', r'<a href="\2">\1</a>', s)
+    s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
+    s = re.sub(r'\*(.+?)\*', r'<em>\1</em>', s)
+    law = '' if page == 'law' else 'law.html'
+    lies = '' if page == 'lies' else 'lies.html'
+    s = re.sub(r'\b(I{1,3}):(\d+)\b', rf'<a href="{law}#\1-\2">\1:\2</a>', s)
+    if page != 'law':
+        s = re.sub(r'\b([Cc]hapter) (\d+)\b', rf'<a href="{lies}#c\2">\1 \2</a>', s)
+    return s
+
+
+def prose(lines, page=''):
+    """Paragraphs, ## headings and - lists."""
+    out, para, items = [], [], []
+
+    def flush():
+        if para:
+            out.append('<p>' + inline(' '.join(para), page) + '</p>')
+            para.clear()
+        if items:
+            out.append('<ul>' + ''.join(f'<li>{inline(i, page)}</li>' for i in items) + '</ul>')
+            items.clear()
+
+    for l in lines:
+        if l.startswith('## '):
+            flush()
+            out.append(f'<h2 id="{slug(l[3:])}">{inline(l[3:], page)}</h2>')
+        elif l.startswith('- '):
+            items.append(l[2:])
+        elif not l.strip():
+            flush()
+        else:
+            para.append(l.strip())
+    flush()
+    return '\n'.join(out)
+
+
+def read_book(name):
+    """-> title, subtitle, intro lines, sections [(title, intro lines, entries)]."""
+    title, intro, sections, entry = '', [], [], None
+    target = intro
+    for l in (SRC / f'{name}.md').read_text(encoding='utf-8').split('\n'):
+        if l.startswith('# '):
+            title = l[2:]
+        elif l.startswith('## '):
+            sections.append((l[3:], [], []))
+            target, entry = sections[-1][1], None
+        elif l.startswith('### '):
+            if not sections:
+                sections.append(('', [], []))
+            entry = {'head': l[4:], 'quote': [], 'body': [], 'cards': []}
+            sections[-1][2].append(entry)
+        elif entry is None:
+            target.append(l)
+        elif l.startswith('>'):
+            entry['quote'].append(l[1:].strip())
+        elif l.startswith('Tarot:'):
+            entry['cards'] = [c.strip() for c in l[6:].split(',') if c.strip()]
+        else:
+            entry['body'].append(l)
+    return title, intro, sections
+
+
+def read_tarot():
+    """-> intro lines, suits [(heading, [card dict])], cards by name."""
+    intro, suits, cards, cols = [], [], {}, None
+    for l in (SRC / 'tarot.md').read_text(encoding='utf-8').split('\n'):
+        if l.startswith('## '):
+            suits.append((l[3:], []))
+            cols = None
+        elif l.startswith('|'):
+            cells = [c.strip() for c in l.strip().strip('|').split('|')]
+            if cols is None:
+                cols = [c.lower() for c in cells]
+            elif not set(cells[0]) <= set('-: '):
+                card = dict(zip(cols, cells))
+                card['refs'] = []
+                suits[-1][1].append(card)
+                cards[card['card']] = card
+        elif not suits and not l.startswith('# '):
+            intro.append(l)
+    return intro, suits, cards
+
+
+def quote_html(lines):
+    paras, cur = [], []
+    for l in lines + ['']:
+        if not l:
+            if cur:
+                paras.append('<p>' + '<br>'.join(cur) + '</p>')
+                cur = []
+        else:
+            cur.append(inline(l[:-1].rstrip() if l.endswith('\\') else l))
+    return '\n'.join(paras)
+
+
+def entry_html(e, page, cards):
+    head = e['head']
+    if page == 'law':
+        title = ''
+        if ':' in head:
+            ident, num, label = head.replace(':', '-'), head, 'AL ' + head
+        else:
+            ident, num, label = 'comment', '✦', 'AL, the Comment'
+    else:
+        n, _, title = head.partition(' · ')
+        ident, num, label = 'c' + n, n, 'Lies ' + n
+    body = prose(e['body'], page)
+    if not e['quote'] or not body:
+        errors.append(f'{page} {head}: needs both the original and the reading')
+    chips = ''
+    for c in e['cards']:
+        if c not in cards:
+            errors.append(f'{page} {head}: unknown card "{c}"')
+            continue
+        cards[c]['refs'].append((f'{page}.html#{ident}', label))
+        chips += f'<a href="tarot.html#{slug(c)}">{html.escape(c)}</a>'
+    if chips:
+        body += f'\n<p class="t">{chips}</p>'
+    t = f'<h3>{inline(title)}</h3>' if title else ''
+    return (f'<article class="v" id="{ident}">\n<header><a class="n" href="#{ident}">{num}</a>{t}</header>\n'
+            f'<div class="o">\n{quote_html(e["quote"])}\n</div>\n<div class="d">\n{body}\n</div>\n</article>')
+
+
+MARK = ('<svg class="mark" viewBox="-110 -110 220 220" aria-hidden="true"><circle r="104"/>'
+        '<path d="M0-100 87 50-87-50 0 100 87-50-87 50Z"/></svg>')
+ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-110 -110 220 220'%3E"
+        "%3Crect x='-110' y='-110' width='220' height='220' rx='40' fill='%23090a12'/%3E"
+        "%3Cpath d='M0-100 87 50-87-50 0 100 87-50-87 50Z' fill='none' stroke='%23d8b25a' stroke-width='10'/%3E%3C/svg%3E")
+
+
+def page(name, title, desc, main):
+    nav = ''.join(f'<a href="{f}.html"{" aria-current=page" if f == name else ""}>{t}</a>'
+                  for f, t in (('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
+    doc = f'''<!doctype html>
+<html lang="en">
+{CREDIT}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{html.escape(desc)}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{html.escape(desc)}">
+<link rel="icon" href="{ICON}">
+<link rel="stylesheet" href="style.css">
+<nav class="top"><a class="home" href="index.html">{MARK}<span>Thelema, decoded</span></a><div>{nav}</div></nav>
+<main class="{name}">
+{main}
+</main>
+<footer><p>Do what thou wilt shall be the whole of the Law. Love is the law, love under will.</p>
+<p>Original texts are in the public domain. Readings, code and design are CC0. <a href="{REPO}">Source on GitHub</a></p></footer>
+</html>
+'''
+    (OUT / f'{name}.html').write_text(doc, encoding='utf-8')
+
+
+def build_book(name, cards, desc):
+    title, intro, sections = read_book(name)
+    entries = [e for s in sections for e in s[2]]
+    if name == 'law':
+        index = '<nav class="jump">' + ''.join(
+            f'<a href="#{slug(s[0])}">{html.escape(s[0])}</a>' for s in sections) + '</nav>'
+    else:
+        index = '<nav class="jump nums">' + ''.join(
+            f'<a href="#c{e["head"].split(" ")[0]}" title="{html.escape(e["head"].partition(" · ")[2])}">'
+            f'{e["head"].split(" ")[0]}</a>' for e in entries) + '</nav>'
+    out = [f'<header class="book"><h1>{html.escape(title)}</h1>\n{prose(intro, name)}\n{index}</header>']
+    for stitle, sintro, ents in sections:
+        if stitle:
+            out.append(f'<section class="chapter" id="{slug(stitle)}"><h2>{html.escape(stitle)}</h2>\n{prose(sintro, name)}</section>')
+        out.append('<div class="cols"><span>The text</span><span>In plain words</span></div>')
+        out += [entry_html(e, name, cards) for e in ents]
+    page(name, f'{title}, decoded', desc, '\n'.join(out))
+    return sections
+
+
+def build_tarot(intro, suits):
+    out = [f'<header class="book"><h1>The Thoth Tarot</h1>\n{prose(intro, "tarot")}\n<nav class="jump">'
+           + ''.join(f'<a href="#{slug(h)}">{html.escape(h.split(" · ")[0])}</a>' for h, _ in suits) + '</nav></header>']
+    for heading, cs in suits:
+        out.append(f'<h2 id="{slug(heading)}">{html.escape(heading)}</h2>\n<div class="deck">')
+        for c in cs:
+            no = c.get('no.') or c['card'].split(' ')[0]
+            sub = ' · '.join(x for x in (c.get('title'), c.get('letter'), c.get('rules')) if x)
+            refs = ''.join(f'<a href="{h}">{html.escape(l)}</a>' for h, l in c['refs'])
+            refs = f'<p class="refs">{refs}</p>' if refs else ''
+            out.append(f'<article class="card" id="{slug(c["card"])}"><b>{html.escape(no)}</b>'
+                       f'<h3>{html.escape(c["card"])}</h3><p class="sub">{html.escape(sub)}</p>'
+                       f'<p>{inline(c["in plain words"], "tarot")}</p>{refs}</article>')
+        out.append('</div>')
+    page('tarot', 'The Thoth Tarot in the Book of the Law and the Book of Lies',
+         'All 78 Thoth cards in plain words, with every verse of the Book of the Law and chapter of the Book of Lies that points at them.',
+         '\n'.join(out))
+
+
+def build_index():
+    lines = (SRC / 'about.md').read_text(encoding='utf-8').split('\n')
+    title = lines[0][2:]
+    cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
+    doors = ''.join(f'<a class="door" href="{f}.html"><b>{n}</b><h2>{t}</h2><p>{d}</p></a>' for f, n, t, d in (
+        ('law', '220', 'The Book of the Law', 'Liber AL vel Legis, 1904. Three chapters on love, joy and force. Every verse, with a plain reading beside it.'),
+        ('lies', '93', 'The Book of Lies', 'Liber 333, 1913. Paradoxes, rituals, dirty jokes and love letters, one page each, with the joke explained.'),
+        ('tarot', '78', 'The Thoth Tarot', 'Every card in plain words, and every verse in both books that points at it.')))
+    main = (f'<header class="hero">{MARK}<h1>{html.escape(title)}</h1>\n{prose(lines[1:cut])}'
+            f'<p class="law">Do what thou wilt shall be the whole of the Law.</p></header>\n'
+            f'<div class="doors">{doors}</div>\n<div class="about">\n{prose(lines[cut:])}\n</div>')
+    page('index', 'Thelema, decoded: the Book of the Law and the Book of Lies in plain words',
+         'Aleister Crowley\'s Book of the Law and Book of Lies, complete, with a plain-words reading beside every verse and the Thoth Tarot tied in.', main)
+
+
+def main():
+    OUT.mkdir(exist_ok=True)
+    intro, suits, cards = read_tarot()
+    if len(cards) != 78:
+        errors.append(f'tarot: {len(cards)} cards, expected 78')
+    law = build_book('law', cards, 'Liber AL vel Legis, complete, with a plain-words reading beside each of its 220 verses.')
+    lies = build_book('lies', cards, 'Aleister Crowley\'s Book of Lies, all 92 chapters, each with a plain-words reading beside it.')
+    counts = [len(s[2]) for s in law]
+    if counts != [66, 79, 75, 1]:
+        errors.append(f'law: verse counts {counts}, expected [66, 79, 75, 1]')
+    heads = [e['head'].split(' ')[0] for s in lies for e in s[2]]
+    if heads != [str(n) for n in range(92)]:
+        errors.append('lies: chapters are not exactly 0 to 91 in order')
+    build_tarot(intro, suits)
+    build_index()
+    for e in errors:
+        print('ERROR', e, file=sys.stderr)
+    used = sum(1 for c in cards.values() if c['refs'])
+    print(f'law {sum(counts)} entries, lies {len(heads)} chapters, tarot {len(cards)} cards ({used} cited), errors {len(errors)}')
+    return 1 if errors else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
