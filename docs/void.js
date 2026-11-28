@@ -25,6 +25,7 @@ function start() {
   const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   const canvas = renderer.domElement;
+  canvas.setAttribute('aria-hidden', 'true');
   stage.append(canvas);
   stage.classList.add('live');
 
@@ -36,8 +37,8 @@ function start() {
   const mats = [];
   let pal;
   const palette = () => (pal = light.matches
-    ? { uv: 0x5a2be6, gold: 0xa16800, red: 0xc9184a, green: 0x0b7a52, blue: 0x1c5fc4, blend: THREE.NormalBlending, k: 0.9 }
-    : { uv: 0xa585ff, gold: 0xf5c451, red: 0xff5a7a, green: 0x4be0a4, blue: 0x6cb6ff, blend: THREE.AdditiveBlending, k: 1 });
+    ? { uv: 0x4a1fd0, gold: 0x744900, red: 0xa80e3c, green: 0x06603f, blue: 0x134fa8, blend: THREE.NormalBlending, k: 0.9 }
+    : { uv: 0xbca4ff, gold: 0xf7c95c, red: 0xff6f8b, green: 0x5fe6ae, blue: 0x86c3ff, blend: THREE.AdditiveBlending, k: 1 });
   palette();
   const tint = (m, name, opacity) => { mats.push([m, name, opacity]); m.color.setHex(pal[name]); m.opacity = opacity * pal.k; m.blending = pal.blend; return m; };
   const lineMat = (name, opacity) => tint(new THREE.LineBasicMaterial({ transparent: true, depthWrite: false }), name, opacity);
@@ -80,7 +81,7 @@ function start() {
   const label = (text) => {
     const c = document.createElement('canvas'); c.width = 256; c.height = 80;
     const g = c.getContext('2d');
-    g.font = '300 44px Sora, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff';
+    g.font = '500 46px Garamond, Georgia, serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff';
     g.letterSpacing = '10px'; g.fillText(text, 133, 42);
     return new THREE.CanvasTexture(c);
   };
@@ -178,7 +179,7 @@ function start() {
 }
 
 if (stage) {
-  (document.fonts ? document.fonts.load('300 44px Sora').catch(() => {}) : Promise.resolve()).then(() => {
+  (document.fonts ? document.fonts.load('500 46px Garamond').catch(() => {}) : Promise.resolve()).then(() => {
     try { start(); } catch (e) { stage.classList.remove('live'); console.warn('void: WebGL unavailable, keeping the still sigil', e); }
   });
 }

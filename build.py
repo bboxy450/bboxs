@@ -158,14 +158,14 @@ def entry_html(e, page, cards):
     if chips:
         body += f'\n<p class="t">Tarot: {", ".join(chips)}</p>'
     t = f'<h3>{inline(title)}</h3>' if title else ''
-    return (f'<article class="v" id="{ident}">\n<header><a class="n" href="#{ident}">{num}</a>{t}</header>\n'
-            f'<div class="o">\n{quote_html(e["quote"])}\n</div>\n<div class="d">\n{body}\n</div>\n</article>')
+    return (f'<article class="v" id="{ident}">\n<header><a class="n" href="#{ident}" aria-label="{html.escape(label)}, link to this place">{num}</a>{t}</header>\n'
+            f'<blockquote class="o">\n{quote_html(e["quote"])}\n</blockquote>\n<div class="d">\n{body}\n</div>\n</article>')
 
 
 MARK = ('<svg class="mark" viewBox="-110 -110 220 220" aria-hidden="true"><circle r="104"/>'
         '<path d="M0-100 87 50-87-50 0 100 87-50-87 50Z"/></svg>')
 ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-110 -110 220 220'%3E"
-        "%3Crect x='-110' y='-110' width='220' height='220' rx='40' fill='%230c0726'/%3E"
+        "%3Crect x='-110' y='-110' width='220' height='220' rx='40' fill='%2305030f'/%3E"
         "%3Cpath d='M0-100 87 50-87-50 0 100 87-50-87 50Z' fill='none' stroke='%23f5c451' stroke-width='10'/%3E%3C/svg%3E")
 
 
@@ -207,14 +207,15 @@ def page(name, title, desc, main):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0c0726" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f4f1ff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#05030f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fdfcff" media="(prefers-color-scheme: light)">
 <link rel="icon" href="{ICON}">
-<link rel="preload" href="fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{stamp("style.css")}">{script}
-<nav class="top"><a class="home" href="index.html">{MARK}<span>Thelema, decoded</span></a><div>{nav}</div></nav>
-<main class="{name}">
+<a class="skip" href="#main">Skip to the text</a>
+<nav class="top" aria-label="Site"><a class="home" href="index.html" aria-label="Thelema, decoded: home">{MARK}<span>Thelema, decoded</span></a><div>{nav}</div></nav>
+<main id="main" class="{name}">
 {main}
 </main>
 <footer><p>Do what thou wilt shall be the whole of the Law. Love is the law, love under will.</p>
@@ -240,7 +241,7 @@ def build_book(name, cards, desc):
             of, _, big = stitle.rpartition(' · ')
             of = f'<p class="of">{html.escape(of)}</p>' if of else ''
             out.append(f'<section class="chapter" id="{slug(stitle)}"><h2>{html.escape(big)}</h2>{of}\n{prose(sintro, name)}</section>')
-        out.append('<div class="cols"><span>The text</span><span>What it means</span></div>')
+        out.append('<div class="cols" aria-hidden="true"><span>The text</span><span>What it means</span></div>')
         out += [entry_html(e, name, cards) for e in ents]
     page(name, f'{title}, decoded', desc, '\n'.join(out))
     return sections
