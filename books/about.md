@@ -1,31 +1,37 @@
 # Thelema, decoded
 
-Aleister Crowley's two strangest books, with a plain-words reading beside every verse.
+Aleister Crowley's two strangest books, with a straight reading beside every verse. Magick for adults.
 
-## Why they were written in code
+## Magick is a technique
 
-Crowley was not being obscure for fun. He had three reasons, and none of them applies now.
+Crowley defined magick as "the Science and Art of causing Change to occur in conformity with Will". Nothing in that sentence is supernatural, and he knew it. In 1904 he wrote that the spirits of the grimoires "are portions of the human brain". In 1909 he told his students that gods, spirits and planes "may or may not exist. It is immaterial whether these exist or not. By doing certain things certain results will follow", and warned them against "attributing objective reality or philosophic validity to any of them".
 
-- **The law.** He loved men as well as women. In the England he wrote in, that was a prison sentence, and the trial of Oscar Wilde was nine years old when the Book of the Law was written. Describing sex of any kind in print could get a book seized.
+So read everything here as method. A ritual is a hard, deliberate mental exercise: breath, posture, repetition, symbol, arousal and total attention, pointed at one purpose. It changes the person who does it, and a changed person changes their life. The gods are names for parts of you. The visions are real experiences, and they happen in your head.
+
+He was not consistent about this. He insisted all his life that Aiwass, the voice that dictated the Book of the Law, was an intelligence outside himself. Both views are on these pages, and the practice works the same under either.
+
+## Why it was written in code
+
+- **The law.** He fucked men as well as women. In the England he wrote in, that meant prison, and Oscar Wilde's trial was nine years old when the Book of the Law was written. Describing any sex in print could get a book seized.
 - **The oaths.** He had sworn to keep the methods of the Golden Dawn secret, and later those of the O.T.O. So he published them as puns, number games and Greek.
-- **The method.** Some chapters are hard on purpose. A paradox is a tool for stopping the reasoning mind, and it does not work if it is explained first. Those are decoded here anyway. Read the left column first.
+- **The method.** Some chapters are hard on purpose. A paradox is a tool for stopping the reasoning mind, and it does nothing if it is explained first. Those are decoded here anyway. Read the left column first.
 
-What is under the code is short. You are a star, with your own orbit. Find what you are actually here to do, and do it. Love is the force and will is the steering. Your body and its pleasures are not shameful. No priest stands between you and any of this.
+Under the code the teaching is short. You are a star, on your own orbit. Find what your whole nature is aimed at, and do it. Love is the force and will steers it. Your body and its pleasures carry no shame. No priest stands between you and any of this.
 
 ## How to read these pages
 
-The left column is the original text, as first published. The right column says it in plain words. Under some verses are tarot cards from the Thoth deck. Follow one to see every other place in both books where the same card turns up.
+The left column is the original, as first published. The right column says what it means and what it is for. Some verses carry tarot cards from the Thoth deck; follow one to find every other place in both books where it turns up.
 
-Where a verse is a riddle nobody has solved, the right column says "unsolved" and does not make something up. Where a verse is cruel, it is printed whole and the right column says it is cruel.
+Where a verse is a riddle nobody has solved, the right column says unsolved. Where a verse is cruel, it is printed whole and called cruel. Where Crowley set himself up as the one authority, that is named too. He was a brilliant technician and a bad guru, and the books are worth more than the man.
 
 ## What this is
 
-The readings were written with an AI model, Claude, working from the public-domain texts and from what Crowley himself said about them in his commentaries and his autobiography. They are one reading. The Book of the Law ends by telling every reader to settle its meaning "each for himself", and that covers this site too.
+The readings were written with an AI model, Claude, from the public-domain texts and from what Crowley himself said about them in his commentaries and autobiography. They are one reading. The Book of the Law ends by telling every reader to settle its meaning "each for himself", and that covers this site.
 
-This is not an official publication of any Thelemic order, and it is not a substitute for the practices the books describe.
+No Thelemic order has approved any of it. Reading about a practice is also not the practice.
 
 ## Sources and rights
 
 The Book of the Law was first published in 1909 and the Book of Lies in 1913. Crowley died in 1947. Both texts are in the public domain. The commentary he added to the Book of Lies was first printed in 1952 and is not reproduced here. The Thoth Tarot paintings by Lady Frieda Harris are still in copyright and are not shown.
 
-Everything new here (the plain-words readings, the tarot notes, the code and the design) is released under CC0. Copy it, fix it, translate it. If you reuse it, a credit and a link back are asked for, not required. The Markdown source is at [github.com/bboxy450/bboxs](https://github.com/bboxy450/bboxs).
+Everything new here (the readings, the tarot notes, the code and the design) is released under CC0. Copy it, fix it, translate it. If you reuse it, a credit and a link back are asked for, not required. The Markdown source is at [github.com/bboxy450/bboxs](https://github.com/bboxy450/bboxs).

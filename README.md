@@ -1,6 +1,6 @@
 # Thelema, decoded
 
-Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete, with a plain-words reading beside every verse and the Thoth Tarot tied in.
+Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete, with a straight adult reading beside every verse and the Thoth Tarot tied in.
 
 **Read it: https://bboxy450.github.io/bboxs/**
 
@@ -12,8 +12,9 @@ Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete,
 | `books/lies.md` | Liber 333: chapters 0 to 91, each with its reading |
 | `books/tarot.md` | The 78 Thoth cards in plain words |
 | `books/about.md` | The front page |
+| `AGENTS.md` | The rules the readings were written under. Read it before adding or changing one |
 | `build.py` | Turns the four files above into `docs/*.html`. Python 3, no dependencies |
-| `docs/` | The built site, served by GitHub Pages. `docs/style.css` is written by hand |
+| `docs/` | The built site, served by GitHub Pages. `docs/style.css` is written by hand; light and dark themes follow the device |
 
 The Markdown is the source. Each entry is a heading, the original as a blockquote, the reading as ordinary paragraphs, and an optional `Tarot:` line:
 

@@ -2,9 +2,11 @@
 
 *Liber 333. "The Book of Lies, which is also falsely called Breaks: the wanderings or falsifications of the one thought of Frater Perdurabo, which thought is itself untrue." London, 1913.*
 
-Ninety-two short chapters, numbered 0 to 91, each printed on a single page, each built around its own number. Some are paradoxes meant to jam the reasoning mind. Some are working rituals. Some are dirty jokes, and a good many are love letters to one woman. The left column is the 1913 text. The right column says what the chapter is doing.
+Ninety-two chapters, numbered 0 to 91, one page each, each built on its own number. Some are paradoxes built to jam the reasoning mind, and those are exercises, not doctrine. Some are complete working rituals. Some are sex jokes that hide real instructions, and a good many are love letters to one woman. The left column is the 1913 text. The right column says what each chapter is doing.
 
-The first edition opens with two pages that hold one character each, a question mark and an exclamation mark. Crowley counted them in to make 93, the number of Thelema.
+Chapter 39 is the manual: force the brain through contradictions and it grows a new function. The book is meant to be used as a training device.
+
+The first edition opens with two pages holding one character each, a question mark and an exclamation mark. Crowley counted them in to make 93, the number of Thelema.
 
 ### 0 · The Chapter that is not a Chapter
 
@@ -40,11 +42,11 @@ The first edition opens with two pages that hold one character each, a question 
 > THE TENTH EMANATION\
 > The world.
 
-The Greek heading means "the chapter that is not a chapter". It is the whole Tree of Life, the Qabalists' map of how nothing becomes everything, in thirty lines.
+The Greek heading says "the chapter that is not a chapter". It is the Tree of Life, the Qabalists' map of how nothing becomes everything, in thirty lines.
 
-Start with zero: nothing is, nothing becomes, nothing is not. From zero comes a first three, which is plain self-awareness: I am, I speak, I hear myself. Then the break. Once there is a word there is knowing, knowing means comparing one thing with another, and the comparing shatters the whole into pieces. Those pieces are the world. "God" only shows up further down, hidden in sex, in nature's energy and in the heart, and the physical world is the tenth and last step.
+Zero comes first: nothing is, nothing becomes, nothing is not. Then self-awareness as a triad: I am, I speak, I hear myself. Then the break. A word means knowing, knowing means comparing, and comparing shatters the whole into parts. The parts are the world. "God" shows up only lower down, hidden in sex, in nature's energy and in the heart. Matter is the tenth and last step.
 
-The "O!" at the top is zero, and also a gasp. Crowley says it stands for wonder, which he calls the real nature of things.
+The "O!" at the top is zero, and a gasp. Crowley glosses it as wonder or ecstasy, "the ultimate nature of things", and elsewhere as cunt, cock and sperm. He means all of them at once.
 
 Tarot: The Fool, The Universe
 
@@ -60,9 +62,9 @@ Tarot: The Fool, The Universe
 > Kill thyself.\
 > Neither of these alone is enough.
 
-Sex and death are one act seen from two sides. To father something is to spend yourself, and whatever dies feeds what comes next. PAN is spelled out by its Greek letters: two pillars for duality, a star for energy, and N, which in the tarot is the Death card.
+Sex and death are one act seen from two sides. To beget is to spend yourself, and what dies feeds what comes next. PAN is spelled by its Greek letters: two pillars for duality, a star for energy, and N, which in the tarot is Death.
 
-"Cast the Seed into the Field of Night" and "Kill thyself" are the same instruction given twice. Pour yourself completely into something outside yourself, and let the "I" who was holding back die in the act. "Thyself" means the ego, not the body. The last line says you need both halves: giving without dying is just effort, and dying without giving is just loss.
+"Cast the Seed into the Field of Night" and "Kill thyself" are one instruction given twice. Pour yourself completely into something outside you, and let the "I" that was holding back die in the act. The self meant is the ego, not the body. You need both halves: giving without dying is only effort, and dying without giving is only loss.
 
 Tarot: Death, The Devil, The Magus
 
@@ -83,9 +85,9 @@ Tarot: Death, The Devil, The Magus
 > ABRAHADABRA.\
 > These ten words are four, the Name of the One.
 
-The Lord's Prayer, rewritten for a god who is a child and lives in you. Each petition becomes a statement. The name is holy, the kingdom is here, the will is done, the bread and blood are on the table. "Lead us not into temptation" becomes "bring us through it", and "deliver us from evil" becomes "deliver us from Good and Evil", the whole habit of judging.
+The Lord's Prayer, rebuilt for a god who is a child and lives in you. Every petition becomes a statement of fact. The name is holy, the kingdom has come, the will is done, bread and blood are on the table. "Lead us not into temptation" becomes "bring us through it". "Deliver us from evil" becomes "deliver us from Good and Evil", the whole habit of moral judging.
 
-The secret fourfold name of Horus is four words: Do What Thou Wilt.
+A prayer that asks for nothing is an affirmation. Said daily, it reprograms the one saying it. The fourfold name of Horus is four words: Do What Thou Wilt.
 
 Tarot: The Aeon, The Magus
 
@@ -104,9 +106,9 @@ Tarot: The Aeon, The Magus
 >
 > The Brothers of A∴A∴ are Women: the Aspirants to A∴A∴ are Men.
 
-The One enjoys becoming many, as a mother enjoys giving birth. The many enjoy melting back into one, as lovers do. Run both ways together and the name for it is bliss, with nothing behind it.
+The One enjoys becoming many, as a mother enjoys giving birth. The many enjoy dissolving into one, as lovers do in orgasm. Run both directions together and the result is bliss, with nothing behind it.
 
-Then the riddle: the Brothers of the A∴A∴ (Crowley's teaching order) "are Women". A Master of the Temple has emptied out the ego and become receptive, pregnant with whatever comes. Those still climbing are "Men": still pushing, still wanting to arrive. An oyster is something that shuts round an irritation and makes a pearl of it.
+Then the riddle: the Brothers of the A∴A∴, Crowley's teaching order, "are Women". A Master of the Temple has emptied out the ego and become receptive, pregnant with whatever arrives. Those still climbing are "Men": still pushing, still trying to get in. The oyster is female, and closes round an irritant to make a pearl.
 
 Tarot: The Priestess, The Empress
 
@@ -125,9 +127,9 @@ Tarot: The Priestess, The Empress
 >
 > This child shall be the heir of Fate the Father.
 
-Soft beats hard. The peach is the vulva, and the chapter says so almost openly: what is hollow and yielding takes in what is hard and full, and is the one that ends up with the fruit.
+Soft beats hard. The peach is the cunt, barely disguised: the hollow, yielding thing takes in the hard, full one, drains it, and keeps the fruit.
 
-Then it turns into a meditation method. Treat every experience the way the womb treats seed. Don't fight impressions off, and don't let them take you over. Take them in and let them grow. Any single thing, followed all the way down, turns into everything ("Pan"). Take a thousand lovers, a thousand experiences, and you still give birth to one child, which is yourself, completed.
+Then he turns it into a meditation method. Treat every impression the way the womb treats seed. Don't fight it off and don't let it take you over. Take it in and let it grow. Any single thing followed to its root becomes everything ("Pan"). Take a thousand lovers, a thousand experiences, and you still bear one child: yourself, finished.
 
 Tarot: The Empress
 
@@ -147,9 +149,9 @@ Tarot: The Empress
 > Foundation implies war.\
 > Alas! for the Kingdom wherein all these are at war.
 
-"That is not which is": the world you take for real is not the real one. The only true word is silence, and thoughts are false.
+"That is not which is": the world you take as real isn't the real one. The only true word is silence, and thoughts are false.
 
-Then the lower spheres of the Tree of Life are named by their titles (Fatherhood, Peace, Power, Harmony, Victory, Glory, Foundation), and each one "implies war". Every quality exists only by contrast with its opposite, so even peace has a fight built into it. The sorry kingdom where all of them are at war is this world, and your head.
+The lower spheres of the Tree of Life are then called by their titles (Fatherhood, Peace, Power, Harmony, Victory, Glory, Foundation), and each "implies war". Every quality exists only against its opposite, so even peace has a fight inside it. The kingdom where they are all at war is this world, and your head.
 
 Tarot: The Tower
 
@@ -176,9 +178,9 @@ Tarot: The Tower
 >
 > Of all this did the Ipsissimus know Nothing.
 
-Scale. The One blows up into numbers past counting. Out of all that the reasoner picks six things, calls them the whole, and preens. Caviar is a spoonful of eggs out of the ocean.
+Scale. The One explodes into numbers past counting. From all of it the reasoner picks six things, calls them everything, and preens. Caviar is a spoonful of eggs out of an ocean.
 
-Then four grades of attainment deal with the same six. The Adept makes them into a harmony. The Master of the Temple destroys them and says nothing. The Magus burns even the ash and makes it a Word. The Ipsissimus, the highest, "knows Nothing", and the capital letter matters.
+Four grades of attainment then handle the same six. The Adept harmonises them. The Master of the Temple destroys them and says nothing. The Magus burns the ash into a Word. The Ipsissimus "knows Nothing", capital N. The higher you go, the less you hold.
 
 Tarot: The Lovers
 
@@ -207,9 +209,9 @@ Tarot: The Lovers
 >
 > Amen.
 
-A list of the great teachers: Lao-tzu, the Buddha, Krishna, Thoth, Moses, Dionysus, Mohammed. Each one changed an age with one word. Crowley adds himself at the end as "the Seventh", though the list now has eight names, under his motto Perdurabo, "I will endure to the end", and then makes the joke that at the end there was nothing left to endure.
+The founders: Lao-tzu, the Buddha, Krishna, Thoth, Moses, Dionysus, Mohammed. Each rewrote an age with one word. Crowley adds himself last as "the Seventh" (the miscount is his), under his motto Perdurabo, "I will endure to the end", and admits that at the end there was nothing left to endure.
 
-Dinosaurs: enormous, and extinct. The chapter praises the founders and files them under fossils in the same breath.
+Dinosaurs are huge and extinct. He honours the founders and files them as fossils, himself included.
 
 Tarot: The Magus, The Hermit
 
@@ -228,9 +230,9 @@ Tarot: The Magus, The Hermit
 >
 > Therefore is man only himself when lost to himself in The Charioting.
 
-"Mind is a disease of semen." The thinking self is a by-product, a squeak in the machinery. A healthy organ is silent. Only what is unwell makes itself felt, and the mind never shuts up saying "I".
+"Mind is a disease of semen." The thinking self is a by-product, a squeak in the machine. A healthy organ is silent, and the mind never shuts up saying "I".
 
-That "I" doesn't last. It changes minute by minute and then dies. What is passed on and carries everything a person is, is the seed. So a man is most himself when he is lost to himself in "the Charioting": rapture, sexual first of all, where the driver vanishes and only the driving is left. Chapter 8 belongs to the letter Cheth and its card, The Chariot. Steeped horsehair is an old trick for breeding "worms" out of nothing.
+That "I" doesn't last. It changes by the minute and then dies. What carries a man forward is his seed. So he is most himself when he is lost to himself in "the Charioting": rapture, sexual above all, where the driver disappears and only the driving is left. Eight is the letter Cheth and the Chariot card. Steeped horsehair is an old trick for breeding worms from nothing.
 
 Tarot: The Chariot
 
@@ -263,9 +265,9 @@ Tarot: The Chariot
 >
 > Aum.
 
-A branks is a scold's bridle, an iron cage for the tongue. Here grammar is the cage. Noun, verb, adjective, pronoun, adverb, conjunction, preposition, article: each part of speech is one way language cuts up something seamless and then mistakes the cuts for reality.
+A branks is a scold's bridle, an iron cage for the tongue. Here grammar is the cage. Each part of speech is a way language cuts something seamless into pieces and then takes the cuts for reality.
 
-"Why does anything exist?" is a question that only works inside grammar. There, there is no "wherefore". The ninth part of speech, the interjection, the bare "Oh!", comes closest to the truth. That goes too before silence.
+"Why does anything exist?" only works as a question inside grammar. Outside it there is no "wherefore". The bare interjection, the "Oh!", comes closest to truth, and that goes too before silence. This is a real exercise: watch language build your world as you think.
 
 Tarot: The Magus
 
@@ -286,9 +288,9 @@ Tarot: The Magus
 >
 > But THAT which neither is silent, nor speaks, rejoices therein.
 
-Reason and natural law are real enough, but they are properties of the dream, not of what is dreaming. A windlestraw is a dry stalk blown about. The mind's "Truth! Truth!" is the noise of that wind.
+Reason and natural law are real, but they belong to the dream and not to the dreamer. A windlestraw is a dry stalk in the wind. The mind's cry of "Truth! Truth!" is the noise of that wind.
 
-What people call consciousness, the universe, even inner silence, is all the same chatter. Behind it is something that is neither quiet nor speaking, and it is enjoying the show.
+Consciousness, the universe, even inner silence: all of it is the same chatter. Behind it is something that neither speaks nor keeps quiet, and it is enjoying itself.
 
 Tarot: The Moon
 
@@ -319,9 +321,9 @@ Tarot: The Moon
 >
 > Blessed, unutterably blessed, is this last of the illusions; let me play the man, and thrust it from me! Amen.
 
-A theology lesson that keeps cancelling itself. Above the gap are the three figures of the Book of the Law. Below it they appear as a pair, Chaos and Babalon, whom people call father and mother, brother and sister, husband and wife, "but it is not so". No family word fits.
+A theology lesson that cancels itself as it goes. Above the gap stand the three figures of the Book of the Law. Below it they appear as a pair, Chaos and Babalon, called father and mother, brother and sister, husband and wife, "but it is not so". No family word fits.
 
-Everything said about the absolute is a broken mirror, and Crowley says so about his own sentences as he writes them. Then he catches the last trap: it now seems that whatever he didn't say must be the truth. That is an illusion as well, the final one and the most pleasant, and he pushes it away. A glow-worm is a very small light in a very large dark.
+Everything said about the absolute is a broken mirror, and he says so of his own sentences as he writes them. Then he catches the last trap: now it seems the unsaid must be the truth. That is the final illusion and the sweetest, and he pushes it away. A glow-worm is a small light in a large dark.
 
 Tarot: The Aeon, Lust
 
@@ -334,9 +336,9 @@ Tarot: The Aeon, Lust
 >
 > For when all is equilibrated, when all is beheld from without all, there is joy, joy, joy that is but one facet of a diamond, every other facet whereof is more joyful than joy itself.
 
-IO is the old Greek shout of ecstasy, as in "Io Pan!" It is also I and O, the line and the circle, male and female, one and zero. Shouted upward it is IO. Heard from the other side it is OI. Put the letters together and you nearly have "joy".
+IO is the Greek shout of ecstasy, as in "Io Pan!" It is also I and O: the stroke and the ring, cock and cunt, one and zero. From below it is IO, and from above OI. Add the letters and you nearly have "joy".
 
-When everything is balanced and you see it from outside, what is left is joy, and that is only one face of the diamond.
+When everything is balanced and seen from outside, what remains is joy, and that is only one face of the stone.
 
 
 ### 13 · Pilgrim-Talk
@@ -353,9 +355,9 @@ When everything is balanced and you see it from outside, what is left is joy, an
 >
 > For there is not Thou upon That Path: thou hast become The Way.
 
-Three stages of any real path. At the start you chase a prize that isn't real, and getting it will taste of ashes. The lie is useful, because without bait the road would have frightened you off. In the middle there is no prize and no mockery, only walking for the sake of walking. Near the end the effort drops away and you fall forward faster and faster into rest.
+Three stages of any real practice. At first you chase a prize that isn't real, and winning it will taste of ash. The lie is necessary, because without bait the road would have scared you off. In the middle there is no prize, only the walking for its own sake. At the end effort stops and you fall forward into rest.
 
-At that point nobody is on the path. You have become it.
+By then nobody is on the path. You are the path.
 
 Tarot: The Fool, The Hermit, The Universe
 
@@ -386,9 +388,9 @@ Tarot: The Fool, The Hermit, The Universe
 >
 > Nor did He mean what He said.
 
-The universe is a practical joke played by the whole on its parts. Crowley laughs. The disciples closest to him see the suffering in it and weep. The next ring gets the joke and laughs, the next weeps, and so on outward, layer after layer like an onion.
+The universe is a practical joke played by the whole on its parts. Crowley laughs. The disciples nearest him see the suffering and weep. The next ring gets the joke and laughs, the next weeps, and so on outward, like the skins of an onion.
 
-The outermost ring only copies: some cry because they don't get it, some laugh so nobody will notice they don't. The teacher laughs in public and weeps in private, and underneath does neither. Then the last line pulls the rug: he didn't mean what he said.
+The outermost only copy: some cry because they don't get it, and some laugh so nobody will notice. The teacher laughs in public, weeps in private, and underneath does neither. Then the last line: he didn't mean what he said. Every disciple, at every layer, was reacting to the teacher and not to the thing itself.
 
 Tarot: Fortune
 
@@ -405,9 +407,9 @@ Tarot: Fortune
 >
 > This is The Night wherein I am lost, the Love through which I am no longer I.
 
-The phallus as the picture of will: upright, on fire, its top lost in heaven. He names it in Greek so the printer wouldn't have to. Fifteen is the number of the Devil card, which in the Thoth deck is drawn as exactly this.
+The cock as the image of will: erect, on fire, its tip lost in heaven. He puts the word in Greek to get it past the printer. Fifteen is the Devil card, which the Thoth deck draws as exactly this.
 
-The point is the third verse. "I am not I; I am but an hollow tube to bring down Fire from Heaven." Will is not something the ego pushes. It passes through you when you get out of its way, like a shot through a gun-barrel. And all that force exists to be lost in its opposite: the night, the womb, the love "through which I am no longer I".
+The point is the third verse: "I am not I; I am but an hollow tube to bring down Fire from Heaven." Will is not something the ego pushes. It moves through you when you get out of its way, like a shot through a barrel. And all that force exists to be lost in its opposite: the night, the womb, the love "through which I am no longer I".
 
 Tarot: The Devil, The Tower
 
@@ -424,9 +426,9 @@ Tarot: The Devil, The Tower
 >
 > Die Daily.
 
-Death needs someone to die. If you are the thing that has no "someone" in it, death has nothing to work on.
+Death needs someone to die. If you are what has no someone in it, death has nothing to grip.
 
-Being born a separate self is ecstasy and so is ending as one. Love already kills the separate self for a moment, and everybody likes that. So treat death as you treat love, and practise: "Die Daily." The stag-beetle is the Egyptian scarab, the sun that goes under at night and comes back.
+Being born as a separate self is ecstasy and so is ending as one. Sex already kills the self for a moment, and nobody objects. So treat death as you treat love, and rehearse it: "Die Daily." The stag-beetle is the Egyptian scarab, the sun that goes under at night and returns.
 
 Tarot: The Tower, Death
 
@@ -445,9 +447,9 @@ Tarot: The Tower, Death
 >
 > Thus and not otherwise I came to the Temple of the Graal.
 
-The swan is ecstasy. It appears to fly across the world, but it is the one thing that never moves. Everything else moves around it, as the sun only seems to cross the sky.
+The swan is ecstasy. It seems to fly across the world, and it is the one thing that never moves. Everything else moves round it, as the sun only seems to cross the sky.
 
-The second half is the opening of Wagner's Parsifal. The young fool shoots the sacred swan, the knights seize him, see that he is only a "pure fool" who knows nothing, and let him pass, and that is how he reaches the Grail. You can't reason or behave your way in. You blunder in, innocent, with blood on your hands.
+The second half is the opening of Wagner's Parsifal. The young fool shoots the sacred swan, the knights seize him, see he is a "pure fool" who knows nothing, and let him through. That is how he reaches the Grail. You don't reason or behave your way in. You blunder in, ignorant, with blood on your hands.
 
 Tarot: The Fool, The Star
 
@@ -466,9 +468,9 @@ Tarot: The Fool, The Star
 >
 > Let this go free, even as It will; thou art not its master, but the vehicle of It.
 
-The dewdrop is semen, described with reverence. One drop holds every tendency of a man's body, mind and soul, and all the fathers behind him. It is the "Elixir" and "Quintessence" the alchemists wrote about in code.
+The dewdrop is semen, and he writes about it with reverence. One drop carries every tendency of a man's body, mind and soul, and every father behind him. It is the "Elixir" and "Quintessence" the alchemists coded.
 
-A father doesn't live on in his child. A new life goes forward that is not his, yet is more him than anything he calls "me". The instruction comes last: let it go free as it will. You are the carrier, not the owner.
+A father doesn't live on in his child. A new life goes forward that isn't his, and is more him than anything he calls "me". The instruction: let it go free as it will. You are the vehicle and not the owner. This is the physical basis of his sex magick.
 
 Tarot: Art, The Star
 
@@ -481,9 +483,9 @@ Tarot: Art, The Star
 >
 > This is that which is written—Lurk!—in The Book of The Law.
 
-Camouflage as a spiritual rule. The leopard's spots and the deer's dapple are the same patches of sunlight. Hunter or hunted, blend in.
+Camouflage as doctrine. The leopard's spots and the deer's dapple are the same patches of sunlight. Hunter or hunted, you blend in.
 
-Look like everything around you, and be completely yourself underneath. Crowley ties it to the one-word order "Lurk!" in the Book of the Law (III:9). It reads, too, as advice for living as a man who loved men in 1913.
+Look like your surroundings, and be entirely yourself underneath. He ties it to the order "Lurk!" in the Book of the Law (III:9). It is also how a bisexual man lived in England in 1913.
 
 Tarot: The Sun
 
@@ -494,9 +496,9 @@ Tarot: The Sun
 >
 > Be not caught within that web, O child of Freedom! Be not entangled in the universal lie, O child of Truth!
 
-The universe is a balanced scale. If you stand inside it you are part of the balance and can move nothing. If you stand outside it, a feather is enough to tip the whole thing.
+The universe is a balanced scale. Inside it you are part of the balance and can move nothing. Outside it, a feather tips the whole thing.
 
-So don't get caught in the web. The freedom to change anything comes from not being tangled up in everything.
+So don't get caught in the web. The leverage comes from not being entangled. This is the working definition of detachment.
 
 Tarot: Adjustment
 
@@ -513,9 +515,9 @@ Tarot: Adjustment
 >
 > Let us create therefore without fear; for we can create nothing that is not GOD.
 
-Devotion works whether or not you understand it. Worship a god made of clay and the worshipping makes it divine. We ignore whatever made us and adore what we make, so make nothing but the highest.
+Devotion works whether or not you understand it. Worship a clay god and the worship makes it divine. Here Crowley states the mechanism outright: the worshipper creates the god. We ignore what made us and adore what we make, so make only the highest.
 
-There is no risk in it. Whatever drives us to create shapes the work in its own image, so nothing we make can fall outside the divine. "Webster" is an old word for weaver: a blind one, weaving anyway.
+There is no risk in it. Whatever drives us to create shapes the work in its own image, so nothing we make falls outside the divine. A webster is a weaver: blind, and weaving anyway.
 
 Tarot: The Universe, The Hierophant
 
@@ -534,9 +536,9 @@ Tarot: The Universe, The Hierophant
 >
 > It is Pure Chance that rules the Universe; therefore, and only therefore, life is good.
 
-Good waiters size up every customer exactly, because they serve everyone and have no stake in any of them. Crowley knows this is true, he says, because they treat him so well. The vanity is the joke.
+Good waiters size up every customer exactly, because they serve everyone and have a stake in none. Crowley knows it's true, he says, because they treat him so well. The vanity is deliberate.
 
-The serious point: clear judgment comes from having no personal interest. A ruler with none would be perfectly wise, but no human being is that strong. So the best possible king is pure chance, and since chance is what actually runs the universe, life is good.
+The serious point is that clear judgment needs no personal interest. A ruler without any would be perfectly wise, and no human is that strong. So the best king would be pure chance. Chance does run the universe, and for that reason only, life is good.
 
 Tarot: Fortune
 
@@ -569,9 +571,9 @@ Tarot: Fortune
 >
 > And so at last get OUT.
 
-"Twenty-three, skidoo!" was American slang of the day for "clear out". Nobody is comfortable in an inn, a temporary stop, so leave. Becoming an in-itiate just means you got in. Now get out. You can't leave by the door you came through; the way out is the Way itself.
+"Twenty-three, skidoo" was American slang for "get lost". Nobody is at home in an inn, a temporary stop, so leave. Being an in-itiate only means you got in. Now get out. You can't leave by the door you came in. The way out is the Way.
 
-OUT is then taken apart letter by letter as three stages of the work, and you earn them back to front: first T, then UT, then the O, which is the zero.
+OUT is then taken letter by letter as three stages of the work, earned back to front: first T, then UT, then O, the zero. Any system you join is a room, and the point is to leave it. That goes for this one too.
 
 Tarot: Lust, The Hierophant, The Devil
 
@@ -596,9 +598,9 @@ Tarot: Lust, The Hierophant, The Devil
 >
 > And the laughter of the Death-rattle is akin.
 
-The book explains its own difficulty. It is trying to say what lies beyond reason in the words of reason, which is like explaining snow to islanders in the tropics. Language was built for eating, trading, courting and dying, so of course it breaks under this load.
+The book explains its own difficulty. It is trying to put what lies past reason into the words of reason, like explaining snow to tropical islanders. Language was built for eating, trading, fucking and dying, and it breaks under this load.
 
-That is why the wise recommend silence. Silence at least doesn't mislead. But silence is only the absence of error, and the truth is past that too. The living thing still cries out anyway. "Hriliu" is Crowley's word for the cry at orgasm.
+So the adepts praise silence, which at least doesn't mislead. But silence is only the absence of error, and the truth is past that too. The body cries out regardless. "Hriliu" is Crowley's word for the cry at orgasm.
 
 Tarot: The Magus
 
@@ -623,11 +625,11 @@ Tarot: The Magus
 >
 > Repeat the Cross Qabalistic, as above, and end as thou didst begin.
 
-A working ritual, printed in full: the Star Ruby, Crowley's rewrite of the Golden Dawn's standard banishing rite. It clears a space and sets you at the centre of it.
+A working ritual, printed whole: the Star Ruby, Crowley's rewrite of the Golden Dawn's standard banishing. Functionally it clears your attention and puts you at the centre of a defined space. Breath, gesture and shouted words do the work.
 
-The Greek, in order. You throw the hand out and shout "Away, every evil spirit!" Touching forehead, genitals and each shoulder, you say "Thine, O Phallus, the strong, the gracious: IAO." At the four quarters you fling out a pentagram and call Chaos, Babalon, Eros and Psyche. The closing speech comes from the Chaldean Oracles: "Before me the Iunges, behind me the Teletarchs, on my right the Synoches, on my left the Daimones; for about me flames the star of five, and in the pillar stands the star of six."
+The Greek, in order. Throw the hand out and shout "Away, every evil spirit!" Touch forehead, cock and each shoulder and say "Thine, O Phallus, the strong, the gracious: IAO." At the four quarters throw a pentagram and call Chaos, Babalon, Eros and Psyche. The closing lines are from the Chaldean Oracles: "Before me the Iunges, behind me the Teletarchs, on my right the Synoches, on my left the Daimones; for about me flames the star of five, and in the pillar stands the star of six."
 
-The old rite named four Hebrew archangels and blessed the Kingdom. This one names the creative force in the body.
+The old rite named four Hebrew archangels and blessed the Kingdom. This one names the creative force in your own body.
 
 Tarot: The Tower, The Star
 
@@ -646,9 +648,9 @@ Tarot: The Tower, The Star
 >
 > The All-Mighty, the All-Ruler, the All-Knower, the All-Father, adored by all men and by me abhorred, be thou accursed, be thou abolished, be thou annihilated, Amen!
 
-Twenty-six is the number of the Hebrew name of God, YHVH. The chapter is about that God, the creator and father that "all nations of men call the First", and it calls him a lie multiplied by a lie: a second-hand maker mistaken for the source.
+Twenty-six is the number of YHVH, the Hebrew name of God. The chapter is about that God, the creator-father "whom all nations of men call the First", and it calls him a lie multiplied by a lie: a secondary maker mistaken for the source.
 
-The elephant and tortoise are the Hindu picture of what holds up the world. Four and six make ten, and ten is one come back to zero. The last verse is a formal curse on the All-Father, "adored by all men and by me abhorred". This is the God of Crowley's childhood among the Plymouth Brethren.
+Elephant and tortoise are the Hindu picture of what holds the world up. Four and six make ten, and ten is one returned to zero. The last verse is a formal curse on the All-Father, "adored by all men and by me abhorred". This is the God of Crowley's Plymouth Brethren childhood, and the hatred is personal.
 
 Tarot: The Hierophant, The Emperor
 
@@ -667,9 +669,9 @@ Tarot: The Hierophant, The Emperor
 >
 > Alas!
 
-A sorcerer gets every power there is. He can fly faster than the stars, and every pleasure obeys him on every plane of every world.
+A sorcerer gets every power. He outflies the stars and every pleasure obeys him on every plane.
 
-"And with all this he was but himself. Alas!" Power is not the goal. He still has not got out of being him, which was the only problem to begin with.
+"And with all this he was but himself. Alas!" Power doesn't touch the problem. He is still stuck being him. This is Crowley's own verdict on magic done for results.
 
 Tarot: The Magus, Seven of Cups
 
@@ -696,9 +698,9 @@ Tarot: The Magus, Seven of Cups
 >
 > . . . . . . . May be: I write it but to write Her name.
 
-A hymn to love that is nearly straight. Love's pleasure and pain are both love, it grows in absence and in presence, it doesn't tire, and it dissolves the self into the other. Then the reader is checked: you don't agree? Then you haven't been lost in love, so don't discuss it.
+A hymn to love, nearly straight. Its pleasure and its pain are both love, it grows in absence and presence alike, it doesn't tire, and it dissolves the self into the other. Then he checks the reader: you don't agree? Then you've never been lost in it, so be quiet.
 
-The second-last line is the giveaway. Read the capitals: Love Alway Yieldeth, Love Alway Hardeneth. L.A.Y.L.A.H. He admits it: "I write it but to write Her name." Laylah is Leila Waddell, the Australian violinist Crowley was in love with while he wrote this book. The name also means "night" in Arabic.
+The second-last line gives it away. Read the capitals: Love Alway Yieldeth, Love Alway Hardeneth. L.A.Y.L.A.H. "I write it but to write Her name." Laylah is Leila Waddell, the Australian violinist Crowley was in love with as he wrote this book. The word is also Arabic for night. "Yieldeth" and "hardeneth" are meant bodily as well.
 
 Tarot: The Star, Two of Cups
 
@@ -713,9 +715,9 @@ Tarot: The Star, Two of Cups
 >
 > N.O.X. the night of Pan; and Laylah, the night before His threshold!
 
-A love poem with nothing hidden in it. The lover is the night, with no stars but her eyes, and he wants to vanish into it: "let me be neither Thou nor I".
+A love poem with nothing hidden. She is the night, and her eyes are its only stars. He wants to disappear in her: "let me be neither Thou nor I".
 
-N.O.X., the Night of Pan, is the highest mystical state in his system, the dissolving of the self. Laylah, the woman, is "the night before His threshold". Loving one actual person is the porch of the temple. The Southern Cross is her sky, since she was Australian.
+N.O.X., the Night of Pan, is his name for the highest mystical state, the dissolution of the self. Laylah, a woman, is "the night before His threshold". Losing yourself in one actual person is the porch of the temple. The Southern Cross is her sky.
 
 Tarot: The Star, The Moon
 
@@ -730,9 +732,9 @@ Tarot: The Star, The Moon
 >
 > Awake from dream, the truth is known: awake from waking, the Truth is—The Unknown.
 
-Dreams are faults in sleep. In the same way, ordinary waking consciousness is a fault in something larger, a kind of illness that life has.
+Dreams are flaws in sleep. Ordinary waking consciousness is likewise a flaw in something larger, a disorder of life.
 
-When you wake from a dream you know what's true. When you wake from waking, the truth is the Unknown, with a capital. John-a-dreams is Hamlet's word for a man who mopes and does nothing.
+Wake from a dream and you know what's true. Wake from waking and the truth is the Unknown, capital U. John-a-dreams is Hamlet's word for a man who mopes and does nothing.
 
 Tarot: The Moon
 
@@ -749,9 +751,9 @@ Tarot: The Moon
 >
 > Strain forth thine Intelligence, O man, O worthy one, O chosen of IT, to apprehend the discourse of THE MASTER; for thus thy reason shall at last break down, as the fetter is struck from a slave’s throat.
 
-A garotte strangles, and the victim here is the reasoning mind. "IT" moves from motion into rest and from rest into motion, always, so it does neither. Its doing is not-doing; it is simple and complex, neither free nor bound. All of that is true and false, and so is saying so.
+A garotte strangles, and the victim is the reasoning mind. "IT" moves from motion to rest and from rest to motion, always, so it does neither. Its doing is not-doing. It is simple and complex, neither free nor bound. All of that is true and false, and so is saying so.
 
-The last verse gives the purpose. Strain your intelligence at this until reason breaks, "as the fetter is struck from a slave's throat". The paradoxes aren't decoration. They are the tool.
+The last verse states the purpose. Strain your intelligence on this until reason breaks, "as the fetter is struck from a slave's throat". He is using paradox as a tool, the way Zen uses the koan.
 
 Tarot: The Fool, The Aeon
 
@@ -768,9 +770,9 @@ Tarot: The Fool, The Aeon
 >
 > Thus spoke FRATER PERDURABO as he leapt from rock to rock of the moraine without ever casting his eyes upon the ground.
 
-"All that moves well moves without will." Effort and self-consciousness are signs that something isn't working yet.
+"All that moves well moves without will." Effort and self-consciousness are signs the thing isn't working yet.
 
-Practise a thousand times and it gets hard. A million, and it gets easy. Beyond that it is no longer you doing it. It does itself through you, and only then is it done well. Crowley was a serious mountaineer, on K2 in 1902 and Kangchenjunga in 1905, and he gives the lesson while hopping down loose rock without looking at his feet.
+Practise a thousand times and it gets hard. A million, and it gets easy. Past that it is no longer you doing it. It does itself through you, and only then is it done well. This is an accurate account of how skill is acquired, from a serious mountaineer (K2 in 1902, Kangchenjunga in 1905) hopping down loose rock without looking at his feet.
 
 Tarot: The Hermit, Art
 
@@ -783,9 +785,9 @@ Tarot: The Hermit, Art
 >
 > So spake IACOBUS BURGUNDUS MOLENSIS the Grand Master of the Temple; and of the GOD that is Ass-headed did he dare not speak.
 
-Baphomet is the idol the Knights Templar were accused of worshipping. The chapter is spoken by their last Grand Master, Jacques de Molay, burned in 1314, under his Latin name. The double-headed eagle with a sword is the badge of the 33rd degree of Freemasonry, and this is chapter 33.
+Baphomet is the idol the Knights Templar were accused of worshipping. The speaker is their last Grand Master, Jacques de Molay, burned in 1314, under his Latin name. The two-headed eagle with a sword is the badge of Freemasonry's 33rd degree, and this is chapter 33.
 
-The eagle is what can be said openly: a god that passes through fire and sea untouched. What de Molay "dared not speak" of is the ass-headed god, an ancient slur thrown at Jews, Christians and heretics in turn, and here a nod to the sexual side of the mystery. Crowley took Baphomet as his own name in the O.T.O.
+The eagle is what can be said in public: a god that passes through fire and sea untouched. What de Molay "dared not speak" of is the ass-headed god, an old slur thrown at Jews, Christians and heretics in turn, and here a pointer to the sexual core of the mystery. Crowley took Baphomet as his own name in the O.T.O.
 
 Tarot: The Devil
 
@@ -808,9 +810,9 @@ Tarot: The Devil
 >
 > Thus shall His laughter be thrilled through with Ecstasy.
 
-Everything a man does is a hare dodging two greyhounds, love and death. He thinks he is the hunter. That is the comedy.
+Everything a man does is a hare dodging two greyhounds, sex and death. He thinks he's the hunter. That is the comedy.
 
-The tragedy, and it is meant as praise, is when he stops running, turns and faces them, and becomes a boar instead of a hare. So stop being the joke: live and die in the full savagery of love and death. "The Smoking Dog" is a Paris restaurant, Le Chien qui Fume.
+The tragedy, meant as praise, is when he stops running, turns and faces them, and becomes a boar. So stop being the joke. Live and die in the full savagery of love and death. "The Smoking Dog" is a Paris restaurant, Le Chien qui Fume.
 
 Tarot: The Lovers, Death
 
@@ -829,9 +831,9 @@ Tarot: The Lovers, Death
 >
 > Take me, who will!
 
-Opens with a wisecrack about bodies, life as the female one and death as the male, and then goes past it: the soul is neither male nor female. Lingam and yoni are two developments of one organ, as life and death are two phases of one state.
+It opens with a crack about bodies, life as the female one and death as the male, then drops it: the soul is neither. Cock and cunt are two developments of one organ, as life and death are two phases of one state.
 
-Then the personal part. "What do I love? There is no form, no being, to which I do not give myself wholly up. Take me, who will!" In plain terms: he desires men and women both, and offers himself as the one who is taken.
+Then the personal statement. "What do I love? There is no form, no being, to which I do not give myself wholly up. Take me, who will!" He wants men and women both, and he is offering to be the one who gets fucked.
 
 Tarot: The Lovers, Art
 
@@ -860,11 +862,11 @@ Tarot: The Lovers, Art
 >
 > Let him then repeat the signs of L.V.X. but not the signs of N.O.X.: for it is not he that shall arise in the Sign of Isis Rejoicing.
 
-The Star Sapphire, a ritual of the hexagram, and the best-known "secret" in the book. The adept needs his "Magick Rood", his rod, and his "Mystic Rose". It is a rite for lovers. The four Latin phrases marry Father, Mother, Son and Daughter in every combination ("Father and Mother are one God", and so on round the circle). The "Sacrament" he drinks and shares is the mingled fluids of the act.
+The Star Sapphire, a hexagram ritual, and the best-known secret in the book. The adept needs his "Magick Rood" and his "Mystic Rose": his cock, and a cunt. It is a ritual fuck. The Latin marries Father, Mother, Son and Daughter in every pairing ("Father and Mother are one God", and so on round the circle). The "Sacrament" he drinks and shares is the mixed fluids, eaten afterwards.
 
-In 1912 Theodor Reuss, head of the O.T.O., called on Crowley and accused him of printing the order's central secret. Crowley said he didn't know it. Reuss opened this book to this page. Crowley tells the story himself, and says that was the moment he understood what he had written. Reuss made him head of the order in Britain. (The dates in his telling don't quite fit, since the book is dated 1913, but the appointment was real.)
+Crowley's story is that in 1912 Theodor Reuss, head of the O.T.O., turned up and accused him of publishing the order's central secret. Crowley said he didn't know it. Reuss opened this book at this page, and Crowley says that was when he understood what he'd written. Reuss made him head of the order in Britain. The dates in his telling don't fit, since the book is dated 1913, but the appointment was real.
 
-The "secret" is that sex, done with full attention as an act of worship, is the sacrament.
+The secret itself: sex done with total attention, as a deliberate act aimed at one purpose, is the most powerful ritual there is. Arousal is the state, orgasm is the moment of projection, and the fluids are the token. No part of it is supernatural, and it works on the person doing it.
 
 Tarot: The Lovers, Art, Lust
 
@@ -879,9 +881,9 @@ Tarot: The Lovers, Art, Lust
 >
 > Both eclipses are darkness; both are exceeding rare; the Universe itself is Light.
 
-An eclipse image. When the earth (the ego) gets between sun and moon, its shadow on the moon is thought. When the moon gets between sun and earth, the brief darkness is samadhi, mystical union.
+An eclipse diagram. When the earth (ego) gets between sun and moon, its shadow on the moon is thought. When the moon gets between sun and earth, the short darkness is samadhi, mystical union.
 
-Both are darkness and both are rare. The ordinary condition of the universe is light. Enlightenment is not the special event. The shadow is.
+Both are shadows and both are rare. The normal condition of the universe is light. The trance is not the goal, any more than the thinking is.
 
 Tarot: The Sun, The Moon
 
@@ -912,9 +914,9 @@ Tarot: The Sun, The Moon
 >
 > Cowan, skidoo!
 
-Freemasonry in ten lines. The lambskin is the Mason's apron. A cowan is an outsider, to tyle is to guard the door, and to hele is to conceal. The lodge is closed, the oath taken, and the "mystery" stated between the words Life and Death.
+Freemasonry in ten lines. The lambskin is the Mason's apron. A cowan is an outsider, to tyle is to guard the door, to hele is to conceal. The lodge closes, the oath is taken, and the mystery is stated between the words Life and Death.
 
-It is: mind is the traitor. Kill it and leave the body unburied, as in the Masonic legend of the murdered master. Then the door is opened again. There are fourteen words of secret, and none of them is a password.
+It is this: mind is the traitor. Kill it and leave the corpse unburied, as in the Masonic legend of the murdered master. Then the lodge opens again. Fourteen words of secret, and none is a password.
 
 Tarot: The Hanged Man, Death
 
@@ -937,9 +939,9 @@ Tarot: The Hanged Man, Death
 >
 > Yet a Looby to thee, and a Booby to me, a Balassius Ruby to GOD, may be!
 
-A looby is a lout, and only a lout would admire this book. Then Crowley explains how it works. You can think "A is not-A". Make the brain swallow pairs of statements where one is absurd and the other obvious, and it grows a new function.
+A looby is a lout, and only a lout would admire this book. Then he explains how it works. You can think "A is not-A". Force the brain to swallow pairs of statements, one absurd and one obvious, and it grows a new function.
 
-What that function perceives is vague at first and sharpens with use: "Unreason becomes Experience." Without the experience the words stay lies. With it, they are a ruby to God.
+What that function perceives is vague at first and sharpens with use: "Unreason becomes Experience." This is the manual for the whole book. It is a training device and not a doctrine, and without the experience the words stay lies.
 
 Tarot: The Fool
 
@@ -964,9 +966,9 @@ Tarot: The Fool
 >
 > But thyself Ex-tinguish: HIMOG art thou, and HIMOG shalt thou be.
 
-A red rose soaks up every colour but red. Red is what it throws back. So the one colour we see is the one it isn't. All we know of people, nature or God is what they reject.
+A red rose absorbs every colour except red, which it throws back. So the colour we see is the one it isn't. All we know of people, nature or God is what they reject.
 
-HIMOG, "Holy Illuminated Man of God", is a title Crowley made up to laugh at. A perfect one would be invisible, since only flaws show. So how do you tell the hidden saint from an ordinary dull man? You don't. Stop distinguishing, and put yourself out.
+HIMOG, "Holy Illuminated Man of God", is a title Crowley invented to mock. A perfect one would be invisible, since only flaws show. So how do you tell the hidden saint from a dull man? You can't. Stop sorting, and extinguish yourself.
 
 Tarot: The Hermit
 
@@ -983,9 +985,9 @@ Tarot: The Hermit
 >
 > Also, since below the Abyss Reason is Lord, let men seek by experiment, and not by Questionings.
 
-Housekeeping, under a silly title. V.V.V.V.V. is the motto Crowley took as a Master of the Temple: Vi Veri Vniversum Vivus Vici, "by the force of truth I have conquered the universe while living". The chapter says his order's authority comes from that level, and that this is nobody's business but the senior members'.
+Administration under a silly title. V.V.V.V.V. is the motto Crowley took as a Master of the Temple: Vi Veri Vniversum Vivus Vici, "by the force of truth I have conquered the universe while living". The chapter claims his order's authority comes from that level and is nobody's business below senior rank.
 
-The useful line is the last one. Below the highest levels reason still rules, so find things out by experiment, not by asking questions.
+The line worth keeping is the last: below the Abyss reason rules, so find out by experiment, not by asking. His method was a lab notebook, and he made his students keep one.
 
 Tarot: The Magus
 
@@ -1008,9 +1010,9 @@ Tarot: The Magus
 >
 > See! five footprints of a Camel! V.V.V.V.V.
 
-The "I" is a dust-devil, a spiral the wind throws up. It collapses and drops dry thoughts on everything. That desert is the Abyss, and our whole known universe is in it, the stars no more than thistles.
+The "I" is a dust-devil, a spiral thrown up by the wind of the mind. It collapses and drops dry thoughts on everything. That desert is the Abyss, and the whole known universe sits in it, the stars no more than thistles.
 
-But the desert is one bad patch in a world of bliss. Travellers cross it and spill a little water as they go, and one day it will flower. The five footprints of a camel are the five V's of his motto. The camel is the Hebrew letter Gimel and the Priestess card, the path that crosses the Abyss.
+But the desert is one bad patch in a world of bliss. Travellers cross it and spill water as they go, and one day it will flower. The five camel-prints are the five V's of his motto. The camel is the letter Gimel and the Priestess card, the path across the Abyss.
 
 Tarot: The Priestess
 
@@ -1027,9 +1029,9 @@ Tarot: The Priestess
 >
 > The blood is the life of the individual: offer then blood!
 
-A prelude to the next chapter. The "black blood" is first of all juice: the fruit of the title, crushed. Behind that image is blood offered on an altar, and behind that a sexual one, "the bruised, the violated bloom" that sets the wheel spinning.
+A prelude to the next chapter. The "black blood" is juice first, the fruit of the title crushed. Behind that is blood on an altar, and behind that a sexual image: "the bruised, the violated bloom" that sets the wheel spinning.
 
-Life and death veil each other, and both are gods. He quotes the Book of the Law on a feast for life and a greater feast for death (II:41). "Offer then blood": your own, as chapter 44 shows.
+Life and death veil each other and both are gods. He quotes the Book of the Law on a feast for life and a greater one for death (II:41). "Offer then blood": your own, as chapter 44 shows.
 
 Tarot: Fortune
 
@@ -1094,11 +1096,11 @@ Tarot: Fortune
 >
 > *He goeth forth.*
 
-A complete daily ritual, the Mass of the Phoenix, to be done alone at sunset. You face west, ring a bell eleven times, light a fire and say a prayer that is the Lord's Prayer of chapter 2 in rhyme.
+A complete daily ritual, the Mass of the Phoenix, done alone at sunset. Face west, ring a bell eleven times, light a fire, say the prayer of chapter 2 in rhyme.
 
-You burn one small cake as incense. Then you cut a sign on your own chest, press the second cake to the blood, and eat it. The oath: "There is no grace: there is no guilt: This is the Law: DO WHAT THOU WILT!" You go in sad and come out glad, "to do my pleasure on the earth among the legions of the living".
+Burn one small cake as incense. Cut a sign on your own chest, press the second cake to the blood, and eat it. The oath: "There is no grace: there is no guilt: This is the Law: DO WHAT THOU WILT!" You go in sad and come out glad, "to do my pleasure on the earth among the legions of the living".
 
-It is a communion with no priest, no church and no saviour. The body and blood are yours. Chapter 62 explains it line by line.
+It is a communion with no priest, church or saviour: you are the god, the priest and the meal. The pain and the blood make the oath stick. Chapter 62 explains it line by line.
 
 Tarot: The Sun, The Aeon
 
@@ -1125,9 +1127,9 @@ Tarot: The Sun, The Aeon
 >
 > I slept with Faith, and found a corpse in my arms on awaking; I drank and danced all night with Doubt, and found her a virgin in the morning.
 
-On explanations. "It must be natural" and "it must be supernatural" are two donkeys on the same treadmill. The hedging words (probably, we may safely assume) are worn-out horses. Only mathematics has proof, and mathematics is agreed rules.
+On explanation. "It must be natural" and "it must be supernatural" are two donkeys on one treadmill. The hedging words (probably, we may safely assume) are worn-out horses. Only mathematics has proof, and mathematics is agreed convention.
 
-Doubt is a good servant and a bad master. Whatever feels necessary to the mind only marks where the mind stops: the Chinese ear takes five notes to the octave as natural law. And the best line: he slept with Faith and woke with a corpse; he danced all night with Doubt and found her a virgin in the morning.
+Doubt is a good servant and a bad master. What feels necessary to the mind only marks where the mind stops. And the best line in the book: he slept with Faith and woke beside a corpse; he drank and danced all night with Doubt and found her a virgin in the morning.
 
 Tarot: The Magus
 
@@ -1150,9 +1152,9 @@ Tarot: The Magus
 >
 > Do this by virtue of THAT in thyself before which law and nature are but shadows.
 
-Wanting the infinite causes both sorrow and joy. Wanting another finite thing is only sorrow: it starts as hunger and ends as being full and bored. The moth that loves a star is at least spared the boredom.
+Wanting the infinite causes sorrow and joy both. Wanting another finite thing causes only sorrow: it starts as hunger and ends as being full and bored. The moth that wants a star is at least spared the boredom.
 
-So stay hungry on purpose, for the infinite, and even for finite things without limit, greedier than a shark. The tired pilgrim keeps walking and the satisfied one stops. The power to overcome law and nature is in you already.
+So stay hungry on purpose, for the infinite and for finite things without limit, greedier than a shark. The tired pilgrim keeps going and the sated one stops. What overcomes law and nature is already in you.
 
 Tarot: The Fool, Ten of Cups
 
@@ -1178,9 +1180,9 @@ Tarot: The Fool, Ten of Cups
 > Homard à la Thermidor destroys the digestion.\
 > The last of these facts is the one of which I am most certain.
 
-The eight limbs of yoga as a table of what each removes. Posture gets rid of the body's fidgeting, breath control of its inner noise, the ethical rules of moral noise, and so on up through withdrawal, concentration and meditation to samadhi. The second list matches each to a Buddhist term for what it destroys.
+The eight limbs of yoga as a table of what each removes. Posture stops the body's fidgeting, breath control its inner noise, the ethical rules the moral noise, and so on up through withdrawal, concentration and meditation to samadhi. The second list matches each to the Buddhist term for what it destroys.
 
-These interruptions are the "Breaks" of the book's other title. Then the last two lines: lobster thermidor destroys the digestion, and that is the fact he is surest of. Trust what you have tested.
+Those interruptions are the "Breaks" of the book's other title. Then the close: lobster thermidor destroys the digestion, and that is the fact he is surest of. Trust what you have tested yourself.
 
 Tarot: The Hanged Man
 
@@ -1202,9 +1204,9 @@ Tarot: The Hanged Man
 >
 > Neglect not the dawn-meditation!
 
-The lesson is the refrain: do your meditation at dawn. What's first and fresh is worth most, and the day's first attention goes furthest.
+The instruction is the refrain: meditate at dawn. First attention is the strongest of the day.
 
-The similes around it are chosen to offend. The second half of the opening line is an ugly one about the sex trade in his day, set there so that pious advice arrives in bad company. The title, from Carroll's Jabberwocky, tells you nonsense is coming.
+The similes around it are built to offend. The opening line uses the child prostitution of his day as an example of the fresh being prized. It is an ugly line, used so that pious advice arrives in the worst company. The title is from Jabberwocky and warns that nonsense is coming.
 
 Tarot: The Sun
 
@@ -1229,9 +1231,9 @@ Tarot: The Sun
 >
 > He is Wisdom. Let Him that hath Understanding count the Number of Our Lady; for it is the Number of a Woman; and Her Number is An Hundred and Fifty and Six.
 
-Forty-nine is seven sevens, and everything here is in sevens. It is a hymn to Babalon, Crowley's name for the woman of Revelation riding the seven-headed Beast, turned from a figure of horror into the holiest thing in his system. Her name has seven letters and adds to 156.
+Forty-nine is seven sevens, and everything here comes in sevens. It is a hymn to Babalon, Crowley's name for the Whore of Revelation riding the seven-headed Beast, turned from Christianity's nightmare into the holiest figure he has. Her name has seven letters and adds to 156.
 
-She is the dancer behind seven veils, and no man reaches her. That means no one who is still "a man", a separate self, since her cup takes every drop of whoever comes. The Beast's seven heads are seven human types, from angel and saint to satyr and lion-serpent. The Lust card of the Thoth deck is a painting of this chapter. The waratah is a red Australian flower, for Laylah.
+She is the dancer behind seven veils, and no man reaches her: nobody who is still a separate self does, because her cup takes every drop of whoever comes. Read her as desire with no shame and no limit, to which you give up everything. The Beast's seven heads are seven human types, from angel to satyr. The Lust card of the Thoth deck is a painting of this chapter. The waratah is a red Australian flower, for Laylah.
 
 Tarot: Lust, The Star
 
@@ -1250,9 +1252,9 @@ Tarot: Lust, The Star
 >
 > Said Wind and Wood: “They neither of them know anything!”
 
-God meets a stag-beetle and demands worship, listing his greatness. The beetle agrees with all of it, devoutly. So why not worship? "Because I am real and you are only imaginary."
+God meets a stag-beetle and demands worship, listing his greatness. The beetle agrees with every word. So why not worship? "Because I am real and you are only imaginary."
 
-A lesser book would end there. This one lets the wind and the wood laugh at both: "They neither of them know anything!" The believer's god and the sceptic's solid self are both fictions.
+A lesser book stops there. This one has the wind and the wood laugh at both: "They neither of them know anything!" The believer's God and the sceptic's solid self are both fictions.
 
 Tarot: The Devil
 
@@ -1277,9 +1279,9 @@ Tarot: The Devil
 >
 > Then, wind the Mort!
 
-Doubt, then doubt yourself, then doubt your doubting, and keep going. Under all the doubt you will seem to find something certain. That is the last hiding place: "O kill it!"
+Doubt. Doubt yourself. Doubt the doubt. Keep going. Underneath it all you'll seem to hit something certain. That is the last hiding place: "O kill it!"
 
-A terrier goes down the hole after the fox. The quarry is THAT, the absolute, and the method is to hunt it to the very bottom of the mind. "Wind the Mort" is the horn call when the quarry is dead.
+A terrier goes down the hole after the fox. The quarry is THAT, the absolute, and the method is to hunt it to the floor of the mind. "Wind the Mort" is the horn call at the kill.
 
 Tarot: The Devil, Seven of Swords
 
@@ -1296,9 +1298,9 @@ Tarot: The Devil, Seven of Swords
 >
 > O Babblers, Prattlers, Talkers, Loquacious Ones, Tatlers, Chewers of the Red Rag that inflameth Apis the Redeemer to fury, learn first what is Work! and THE GREAT WORK is not so far beyond!
 
-He wrote ninety-one books, he says, each one explaining the Great Work from start to finish. Then people came and asked him to explain the Great Work. He said nothing.
+He wrote ninety-one books, he says, each explaining the Great Work from start to finish. Then people came and asked him to explain the Great Work. He said nothing.
 
-The reason follows: you are talkers. Learn what work is first, and the Great Work is not far past that. Apis the bull is the Hierophant's animal, and the chatter is the red rag.
+His reason: you are talkers. Learn what work is first, and the Great Work is not far past it. The practice is the teaching, and discussion is a way of avoiding it. Apis the bull is the Hierophant's animal, and chatter is the red rag.
 
 Tarot: The Hierophant, Three of Disks
 
@@ -1319,9 +1321,9 @@ Tarot: The Hierophant, Three of Disks
 >
 > Also this PADDOCK is the Toad that hath the jewel between his eyes—Aum Mani Padme Hum! (Keep us from Evil!)
 
-A nursery rhyme with a secret in it. The dowser goes round the field with his hazel twig until it dips. Then the plain horse in the paddock turns out to have wings.
+A nursery rhyme with a secret in it. The dowser circles the field with his hazel twig until it dips. Then the plain horse in the paddock turns out to have wings.
 
-Whoever finds the spring under the ground makes the earth-walkers fly. The spring is three things: water, the steel coil that stores force, and the season when everything rises. It is the life-force itself, found low down, in the body. A paddock is also an old word for a toad, the ugly creature with the jewel in its head.
+Whoever finds the spring under the earth makes earth-walkers fly. The spring is three things: water, the steel coil that stores force, and the season when everything rises. It is the sexual energy, found low in the body, and the twig that dips and rises is the obvious one. A paddock is also an old word for a toad, the ugly animal with a jewel in its head.
 
 Tarot: The Hanged Man, Art
 
@@ -1346,9 +1348,9 @@ Tarot: The Hanged Man, Art
 >
 > Yet with all this went The Work awry; for THE WORD OF THE LAW IS ΘΕΛΗΜΑ.
 
-A Masonic joke. The lodge is out of work because the Master's Word is lost. The report comes back that the word was LOVE, and by his arithmetic that makes 111. So do AMO ("I love"), LAP and NINA, and each mason acts on the hint in his own way. The joke is a dirty one.
+A Masonic joke. The lodge is idle because the Master's Word is lost. The report comes back: the word was LOVE, which by his arithmetic makes 111. So do AMO ("I love"), LAP and NINA, and each mason takes the trowel from his lap accordingly. Read plainly, they are wanking.
 
-It still goes wrong. Love with no direction is not the word. The word of the law is Thelema, will, which is love with a direction. "Love is the law, love under will."
+It still goes wrong. Love without direction is not the word. The word of the law is Thelema, will. "Love is the law, love under will."
 
 Tarot: The Hierophant
 
@@ -1365,9 +1367,9 @@ Tarot: The Hierophant
 >
 > O my darling! We should not have spent Ninety Pounds in that Three Weeks in Paris! . . . Slash the Breaks on thine arm with a pole-axe!
 
-The mask comes off. Laylah has gone, to America with her career, and he can't work or think. His mind, he says, has been pulped and had the daily paper printed on it.
+The mask comes off. Laylah has left for America and her career, and he can't work or think. His mind has been pulped, he says, and the daily paper printed on it.
 
-So this is a diary page: he needs money for the fare, they shouldn't have spent ninety pounds in three weeks in Paris. The magician who has just explained the universe is a man with a broken heart and no cash. He prints it on purpose.
+So this is a diary page. He needs money for the fare, and they shouldn't have blown ninety pounds in three weeks in Paris. The magician who has just explained the universe is a man with a broken heart and no cash, and he prints it on purpose.
 
 Tarot: Five of Cups, Three of Swords
 
@@ -1388,9 +1390,9 @@ Tarot: Five of Cups, Three of Swords
 >
 > And yet who knoweth which is Crowley, and which is FRATER PERDURABO?
 
-Three verses of praise in the high style: to Nuit, to Babalon, to Isis of the million names. Then: holier than all of them, to me, is Laylah, a woman.
+Three verses of high praise: to Nuit, to Babalon, to Isis of the million names. Then: holier than all of them, to me, is Laylah, a woman.
 
-A voice cuts in. That wasn't Frater Perdurabo, the Master. That was "the Imp Crowley" forging his signature, and the sentence for forgery is seven years, or at least breathing exercises all the way home. The chapter ends on an honest question: who can tell which one is which? The saint and the man in love are twins, and they share a pen.
+A voice cuts in. That wasn't Frater Perdurabo, the Master. That was "the Imp Crowley" forging his signature, and the penalty is seven years, or at least breathing exercises all the way home. He closes on an honest question: who can tell which is which? The adept and the man in love are twins, and they share a pen.
 
 Tarot: The Lovers, The Star
 
@@ -1415,9 +1417,9 @@ Tarot: The Lovers, The Star
 >
 > I am glad that LAYLAH is afar; no doubt clouds love.
 
-A neat argument: dirt is matter in the wrong place, thought is mind in the wrong place, therefore thought is dirt. The comeback is that every place is wrong, until something is added.
+A tidy argument: dirt is matter in the wrong place, thought is mind in the wrong place, so thought is dirt. The reply is that every place is wrong until something is added.
 
-Add a T to PLACE and you get PLACET, Latin for "it pleases". The T is the cross. A rose alone drops its petals and a cross alone is a dry stick; together they are the Rosy Cross, female and male, two-in-one. Nothing is in its right place until it is joined to its opposite. The last line is the man again: he is glad Laylah is away, and doesn't believe it.
+Add a T to PLACE and you get PLACET, Latin for "it pleases". The T is the cross, and the cock. A rose alone drops its petals and a cross alone is a dry stick. Together they are the Rosy Cross: cunt and cock, two-in-one. Nothing is in its right place until it is joined to its opposite. The last line is the man again, glad Laylah is away and not believing it.
 
 Tarot: The Lovers, Art
 
@@ -1440,9 +1442,9 @@ Tarot: The Lovers, Art
 >
 > O sublime tragedy and comedy of THE GREAT WORK!
 
-The teacher's despair. He howls like a hyena and people take it for laughing. Nothing in heaven or earth will do to write on, and no word will carry even the first whisper of what he was shown. The light in him "breeds veils"; whatever he says hides it.
+The teacher's despair. He howls like a hyena and people hear laughter. There is nothing in heaven or earth to write on, and no word will carry even the first whisper of what he was shown. The light in him "breeds veils": everything he says hides it.
 
-Adepts don't die of age. They die of shame and sorrow at this. The worst of it comes last: he holds the keystone, and his students, who should be making bricks, put straws in their hair and think they are Jesus Christ.
+Adepts don't die of age. They die of shame and sorrow at this. The worst part comes last: he holds the keystone, and his students, who should be making bricks, stick straws in their hair and think they are Jesus Christ. He knew exactly what kind of follower he attracted.
 
 Tarot: The Hermit, Nine of Swords
 
@@ -1464,9 +1466,9 @@ Tarot: The Hermit, Nine of Swords
 > Were I a drunkard, I should think I had\
 > Good evidence that fate was “bloody bad.”
 
-Comic couplets on evolution. Every step up costs something. A man has a spine and hopes of heaven and has lost the amoeba's knack of never dying. In the end nature sends the bill.
+Comic couplets on evolution. Every step up costs something. Man has a spine and hopes of heaven and has lost the amoeba's trick of never dying. In the end nature sends the bill.
 
-The sharp part is the close. He calls destiny "good" only because it picked him for Buddhahood. If it had made him a drunk he would have equal evidence that fate is "bloody bad". His optimism is his luck talking, and he knows it.
+The sharp part is the close. He calls destiny "good" only because it picked him for Buddhahood. Had it made him a drunk, he'd have equal proof that fate is "bloody bad". His optimism is his luck talking, and he knows it.
 
 Tarot: Fortune
 
@@ -1491,9 +1493,9 @@ Tarot: Fortune
 >
 > O if every man did No Matter What, provided that it is the one thing that he will not and cannot do!
 
-Amfortas is the Grail king whose wound won't heal. The wound here is morality that has outlived its use. Percival's self-mastery has become the respectable man's self-abuse, and "virtue", once the Latin for manly strength, is now a word for not doing things.
+Amfortas is the Grail king whose wound won't close. Here the wound is morality that has outlived its use. Percival's self-mastery has become the bourgeois habit of wanking and calling it purity, and "virtue", once the Latin for manly force, now means not doing things.
 
-The rule: the qualities that made a man or a nation great must be thrown away once they have done their work, or they kill. Every moral code is worthless in itself, yet a new one always brings hope, provided the old was dropped because it was fulfilled, not because it was hard. The last line is the test: do the one thing you will not and cannot do.
+The rule: the qualities that made a man or a nation must be thrown off once they've done their work, or they kill. Every moral code is worthless in itself, yet a new one brings hope, provided the old was dropped because it was fulfilled and not because it was hard. The last line is the test: do the one thing you will not and cannot do.
 
 Tarot: The Hanged Man, Lust
 
@@ -1510,11 +1512,11 @@ Tarot: The Hanged Man, Lust
 >
 > Thou Naughty Boy, thou openest THE EYE OF HORUS to the Blind Eye that weeps! The Upright One in thine Uprightness rejoiceth—Death to all Fishes!
 
-All puns, and every one sexual. "I" is the upright stroke and "O" is the round opening. Together they make IO, the shout of rapture, and the word IAO. The Fool of the tarot, numbered zero, begets both the I and the Naught.
+Every pun here is sexual. "I" is the upright stroke, the cock. "O" is the hole. Together they make IO, the shout of rapture, and IAO. The Fool of the tarot, numbered zero, begets both.
 
-The Hebrew letters carry it on. Ayin means "eye" and is the Devil card. Pé means "mouth" and is the Tower, the "House of God" that gets blown apart. The Eye of Horus, the "Blind Eye that weeps" and "the Upright One" name body parts and what they do. "Opus", the Great Work, is turned into "the OP-ening of the Eye".
+The Hebrew letters carry it on. Ayin means "eye" and is the Devil card. Pé means "mouth" and is the Tower, the "House of God" blown apart. The Eye of Horus that gets opened is, in Crowley's private usage, the arsehole. The "Blind Eye that weeps" is the slit of the cock, and "the Upright One" needs no gloss. "Opus", the Great Work, becomes "the OP-ening of the Eye". This is the anal-sex chapter, the working he later made the O.T.O.'s eleventh degree, written by a man who could have been jailed for the act.
 
-Under the giggling is a real claim, the same as chapter 36: the Great Work is done with the body, and the mystery kept from the uninitiated is anatomical.
+Under the giggling is the same claim as chapter 36: the Great Work is done with the body.
 
 Tarot: The Fool, The Devil, The Tower
 
@@ -1537,9 +1539,9 @@ Tarot: The Fool, The Devil, The Tower
 >
 > Burning up in the Flame of his Prayer, and born again—the Phoenix!
 
-"Twig?" is slang for "do you get it?" This is chapter 44 over again in prose, with the code removed, and it is the nearest thing in the book to an answer key.
+"Twig?" is slang for "get it?" This is chapter 44 again in prose with the code removed, the nearest thing in the book to an answer key.
 
-The bell, fire, knife and two cakes are the five senses. Sunset is the end of ordinary life. The magician replaces natural light with his own. The burnt cake is what he gets from having a body at all. The cake mixed with his blood and eaten is the lower life feeding the higher. He takes the oath, burns up in his own prayer and is reborn.
+Bell, fire, knife and two cakes are the five senses. Sunset is the end of ordinary life. The magician swaps natural light for his own. The burnt cake is the profit of having a body at all. The cake mixed with his blood and eaten is the lower life feeding the higher. He takes the oath, burns up in his own prayer and comes out new. Crowley is showing that a ritual is a diagram of a change you intend to make in yourself, acted out so the body believes it.
 
 Tarot: The Sun, The Aeon
 
@@ -1564,9 +1566,9 @@ Tarot: The Sun, The Aeon
 >
 > I am the Master of the Universe; then give me a heap of straw in a hut, and LAYLAH naked! Amen.
 
-"I love Laylah. I lack Laylah." Someone asks where his mystic grace has gone. He answers: who told you she isn't the infinite, and I the point at its centre? The human affair is the cosmic one.
+"I love Laylah. I lack Laylah." Someone asks where his mystic grace has gone. His answer: who told you she isn't the infinite, and I the point at its centre? The human affair is the cosmic one.
 
-He gave up everything for the One, and the One has turned back into everything. He reversed DOG to find GOD, and now God barks. So he is not fallen. He is master of the universe, and what he wants is a heap of straw in a hut, and her. The title is the nursery rhyme: Margery Daw sold her bed and lay upon straw.
+He gave up all for the One, and the One has turned back into everything. He reversed DOG to find GOD, and now God barks. So he hasn't fallen. He is master of the universe, and what he wants is a heap of straw in a hut and her naked on it. The title is the nursery rhyme: Margery Daw sold her bed and lay upon straw.
 
 Tarot: The Star, Princess of Disks
 
@@ -1596,9 +1598,9 @@ Tarot: The Star, Princess of Disks
 > I turned upon my friend, and, breaking bounds,\
 > Borrowed a trifle of two hundred pounds.
 
-Light verse about misery. Two angels tell him a man of spirit wouldn't breakfast every day at Lapérouse, a grand Paris restaurant. He says he only eats there to drown his grief, and that the last stage of being consoled is refusing consolation.
+Light verse about misery. Two angels tell him a man of spirit wouldn't breakfast every day at Lapérouse, a grand Paris restaurant. He says he only eats there to drown his grief, and that the last stage of consolation is refusing to be consoled.
 
-Then he says, flatly, that he is sleeping with Jane and Eleanor, and with Julian, and that the only lesson Julian has taught him is a preference in positions. A man admitting to a male lover in print, as a throwaway joke, in 1913. None of it helps. He asks the spirits to return him to Laylah, and when they leave he borrows two hundred pounds from his friend.
+Then, flatly: he is fucking Jane and Eleanor, and Julian, and all Julian has taught him is that from the front feels better than from behind. A man admitting to a male lover in print, as a throwaway joke, in 1913. None of it helps. He asks the spirits to put him back in Laylah's arms, and when they leave he borrows two hundred pounds from his friend.
 
 Tarot: Seven of Cups
 
@@ -1611,9 +1613,9 @@ Tarot: Seven of Cups
 >
 > Thus the disciples that watched found a dead body kneeling at the altar. Amen!
 
-A vision told in quotation marks. The violet flames thin to mist, and in a silver pool stands a lily of white and gold that holds all honey, perfume and music. It folds round the one who sees it.
+A vision in quotation marks. The violet flames thin to mist, and in a silver pool stands a lily of white and gold holding all honey, perfume and music. It folds round the one who sees it.
 
-Then the camera pulls back: "Thus the disciples that watched found a dead body kneeling at the altar." He never came out. The title is a wish: sic transeat, "so may he pass".
+Then the view pulls back: "Thus the disciples that watched found a dead body kneeling at the altar." He didn't come out. The title is a wish: sic transeat, "so may he pass". The best death he can imagine is one in full trance.
 
 Tarot: Death, The Priestess
 
@@ -1628,9 +1630,9 @@ Tarot: Death, The Priestess
 >
 > “Yea! the night shall cover all; the night shall cover all.”
 
-In the Sahara, Crowley did a real Sufi practice: repeating "Say: God is One", from the Qur'an, 1001 times a night. He reports it here in the style of the Arabian Nights.
+In the Sahara Crowley did a real Sufi practice: reciting "Say: God is One", from the Qur'an, 1001 times a night. Mass repetition is one of the oldest ways to change a mental state, and he reports that it worked.
 
-Then the turn. Night in Arabic is laylah, and God and Unity "are not worth even her blemishes". The numbers agree, by his count: Allah adds to 66, this chapter's number, and Laylah to 77. The woman outranks the deity by eleven. A praying mantis is devout in posture and eats her mate.
+Then the turn. Night in Arabic is laylah, and God and Unity "are not worth even her blemishes". His numbers agree: Allah adds to 66, this chapter's number, and Laylah to 77. The woman outranks the deity by eleven. A praying mantis is devout in posture and eats her mate.
 
 Tarot: The Star, The Moon
 
@@ -1647,9 +1649,9 @@ Tarot: The Star, The Moon
 >
 > O ye who dwell in the City of the Pyramids beneath the Night of PAN, remember that ye shall see no more light but That of the great fire that shall consume your dust to ashes!
 
-He has been shopping, to take his mind off her. His wallet is lighter and so, for an hour, is his heart. He knows the clouds will close in worse after this false clearing.
+He has been shopping to take his mind off her. His wallet is lighter and so, for an hour, is his heart. He knows the clouds will close in worse after the false clearing.
 
-Then the general rule. In the dark night of the soul, distrust every sign of dawn. A mirage makes the desert thirstier. For those in the deepest stage, the only light ahead is the fire that burns what's left of them to ash. The Sodom-apple looks fine and is full of dust.
+Then the general rule. In the dark night of the soul, distrust every sign of dawn. A mirage makes the desert thirstier. For those in the deepest stage the only light ahead is the fire that burns what's left of them. A Sodom-apple looks good and is full of dust.
 
 Tarot: Seven of Cups, The Moon
 
@@ -1676,9 +1678,9 @@ Tarot: Seven of Cups, The Moon
 >
 > Nay, rejoice exceedingly; for after all the babble of the apes the Silence of the Night.
 
-Four o'clock at Rumpelmayer's, a smart tea-room in Paris. It is nearly empty. He has his pick of the tables, and the chattering crowd hasn't come in yet.
+Four o'clock at Rumpelmayer's, a smart Paris tea-room, nearly empty. He has his pick of tables and the chattering crowd hasn't arrived.
 
-He thinks of the prophets alone: Elijah under the juniper, Mohammed abandoned in Mecca, Jesus in Gethsemane. They were sad. But the chocolate here is very good, and there are little meringues with chestnut cream. And he sails to Laylah in a week. So cheer up, prophet: the apes will be here soon, and after the apes, the silence of the night.
+He thinks of the prophets alone: Elijah under the juniper, Mohammed abandoned in Mecca, Jesus in Gethsemane. They were sad. But the chocolate here is excellent, and there are little meringues with chestnut cream. And he sails to Laylah within the week. So cheer up, prophet. The apes will be in soon, and after the apes comes the silence of the night.
 
 Tarot: The Hermit, Nine of Cups
 
@@ -1699,9 +1701,9 @@ Tarot: The Hermit, Nine of Cups
 >
 > Little children, love one another!
 
-The number is the diagram. A 6 and a 9, head to tail, are two lovers pleasuring each other with their mouths. Crowley calls it the Holy Hexagram, the two interlocked triangles, the tongue of grace coming down and the tongue of prayer going up.
+The number is the diagram. A 6 and a 9, head to tail: two lovers with their mouths on each other. Crowley calls it the Holy Hexagram, two interlocked triangles, the tongue of grace coming down and the tongue of prayer going up.
 
-"The Double Gift of Tongues." "The Great Work is accomplished in Silence": naturally, since both mouths are busy. The sign of Cancer, ♋, is the same picture, and belongs to the letter Cheth and the Chariot card. The act "leaves no seed" and "eats up itself", being complete with nothing left over. The title is a schoolboy pun, and the last line comes from St John.
+"The Double Gift of Tongues." "The Great Work is accomplished in Silence", since both mouths are full. The sign of Cancer, ♋, is the same picture, and belongs to the letter Cheth and the Chariot card. The act "leaves no seed" because it is swallowed, and "eats up itself". The title is a schoolboy pun. The last line is St John's, turned to a new purpose.
 
 Tarot: The Lovers, The Chariot, Art
 
@@ -1722,9 +1724,9 @@ Tarot: The Lovers, The Chariot, Art
 >
 > Skip, witches! Hop, toads! Take your pleasure!—for the play of the Universe is the pleasure of FRATER PERDURABO.
 
-Seventy is the letter Ayin, "eye", and the Devil card. Men say Crowley is a master of the witches' sabbath. Women say he is the Old Goat in person. So everybody adores him, and the more they hate him the more they do.
+Seventy is the letter Ayin, "eye", and the Devil card. Men say Crowley runs the witches' sabbath. Women say he is the Old Goat himself. So everyone adores him, and the more they hate him the more they do.
 
-He goes along with it: offer the obscene kiss, bring the babies, dance. Then the correction. He is "nothing but an eye", a point of seeing with no person behind it. The devil the public wants is a costume. So have your fun, witches. The universe at play is his pleasure too.
+He plays along: offer the obscene kiss (on the Devil's arse), bring the babies, dance. Then the correction. He is "nothing but an eye", a point of seeing with nobody behind it. The devil the public wants is a costume, and he knows what a reputation is worth as theatre. Enjoy yourselves, witches. The universe at play is his pleasure too.
 
 Tarot: The Devil
 
@@ -1737,9 +1739,9 @@ Tarot: The Devil
 >
 > AMEN.
 
-One sentence, that nothing cleans mind and body like pranayama (yogic breath control), set out the way a cathedral choir sings an anthem, with the words repeated and broken up until they are pure sound.
+One sentence, that nothing purges mind and body like pranayama (yogic breath control), laid out the way a cathedral choir sings an anthem, repeated and broken up until the words are pure sound.
 
-It is a joke about church music. It is also a breathing exercise, if you read it aloud.
+It is a joke on church music. Read aloud, it is also a breathing exercise. He is demonstrating how liturgy works.
 
 Tarot: The Hanged Man
 
@@ -1758,9 +1760,9 @@ Tarot: The Hanged Man
 > Of that most “high” and that most holy game,\
 > Shemhamphorash!
 
-Shemhamphorash is the legendary 72-part Name of God, said to destroy the universe if it were spoken correctly. The poem is in a tidy French form, with the name as its refrain.
+Shemhamphorash is the legendary 72-fold Name of God, said to destroy the universe if pronounced correctly. The poem is in a tidy French form with the name as its refrain.
 
-He treats it lightly. Say it and everything goes up in flames, nothing stays as it was, the world goes "to everlasting smash". If creation had a purpose (it doesn't), it would be to make hash of that most holy name. The title makes the same pun: pheasant is "high" game.
+He treats it lightly. Say it and everything burns, nothing stays as it was, the world goes "to everlasting smash". If creation had a purpose (it doesn't), it would be to make hash of that most holy name. The title has the same pun: pheasant is "high" game.
 
 Tarot: The Universe, The Tower
 
@@ -1779,9 +1781,9 @@ Tarot: The Universe, The Tower
 >
 > The Infinite Snake Ananta that surroundeth the Universe is but the Coffin-Worm!
 
-Addressed to the beginner aching in his meditation posture. He is the camel, humped, stiff-necked and groaning, and the Hebrew for camel, gamal, adds to 73. Death rides him. The cure for the pain of practice is that the one who is practising dies.
+Addressed to the beginner aching in his meditation posture. He is the camel, humped, stiff-necked and groaning, and the Hebrew for camel, gamal, adds to 73. Death rides him. The cure for the pain of practice is that the one practising dies.
 
-The puns pile up. "Unt" is Hindustani for camel, and also the Latin ending for "they", the plural the self really is. The Hanged Man of the tarot is hanged by a cord of moonlight. The great serpent that circles the universe is only a coffin-worm.
+The puns pile up. "Unt" is Hindustani for camel and the Latin ending for "they", the plural the self really is. The Hanged Man is hanged by a cord of moonlight. The great serpent that circles the universe is only a coffin-worm.
 
 Tarot: The Priestess, The Hanged Man, Death
 
@@ -1804,9 +1806,9 @@ Tarot: The Priestess, The Hanged Man, Death
 > Still, the first step is not so far away:—\
 > The Mauretania sails on Saturday!
 
-Carey Street was the address of London's bankruptcy court. The accounts: nothing became conscious, a bad bargain. Consciousness became somebody, worse. The hermit wanted love, worst of all. And then he let her go to America for a career: a dead loss.
+Carey Street was the address of London's bankruptcy court. The accounts: nothing became conscious, a bad bargain. Consciousness became someone, a worse one. The hermit wanted love, the worst of all. Then he let her go to America for a career: a dead loss.
 
-The verses after it are the same grief in rhyme. He ends with a practical remark: the Mauretania sails on Saturday. He is going after her.
+The verses that follow are the same grief in rhyme. He ends on a practical note: the Mauretania sails on Saturday. He is going after her.
 
 Tarot: Five of Disks, Three of Swords
 
@@ -1831,7 +1833,7 @@ Tarot: Five of Disks, Three of Swords
 
 If he really knew what he wanted he could give Laylah up, or give up everything for her. But "what I want" changes by the hour.
 
-That wavering is the root of compromise, and so of common sense, and with it a man can get through seventy years in peace. Is that good or bad? Say the sentence again, stressing a different word each time, and it means the opposite each time. He'd demonstrate, but he would sooner think about her.
+That wavering is the root of compromise, and so of common sense, and with it a man can get through seventy years in peace. Is that good or bad? Repeat the sentence stressing a different word each time and the meaning reverses each time. He'd show you, but he would sooner think about her. The man who preached one true will couldn't find his own that month, and says so.
 
 Tarot: Two of Disks
 
@@ -1853,9 +1855,9 @@ Tarot: Two of Disks
 > How? Not by speed, nor strength, nor power to stay,\
 > But by the Silence that succeeds the Neigh!
 
-Nine words, to be said aloud: No, Yes, Perhaps, O, Eye, I, Hi, Y, No. The mind's whole range, from denial through assent and doubt down to bare sound, and back to no.
+Nine words to say aloud: No, Yes, Perhaps, O, Eye, I, Hi, Y, No. That is the mind's whole range, from denial through assent and doubt down to bare sound, and back to no.
 
-Then a couplet to the broken horses, meaning us. We will outrun the planets, not by speed or strength, "but by the Silence that succeeds the Neigh". Neigh is also "nay". After the last no, silence. Phaeton drove the sun's chariot and couldn't hold the horses.
+Then a couplet to the broken horses, meaning us. We will outrun the planets, not by speed or strength, "but by the Silence that succeeds the Neigh". Neigh is also "nay". After the final no comes silence. Phaeton drove the sun's chariot and couldn't hold the horses.
 
 Tarot: The Fool, The Chariot
 
@@ -1866,9 +1868,9 @@ Tarot: The Fool, The Chariot
 >
 > L.A.Y.L.A.H.
 
-The longest title in the book and the shortest chapter. In the first edition the page is a photograph of Leila Waddell. Under it her name is written out as a holy word, like a divine name on a talisman.
+The longest title in the book and the shortest chapter. In the first edition the page is a photograph of Leila Waddell. Under it her name is spelled out like a divine name on a talisman.
 
-Seventy-seven is what Laylah adds to in his arithmetic. It is also the number of the Hebrew word for goat, hence the "he-goat" of the title. Seven is the number of Venus, doubled. The whole metaphysical machine, pointed at one woman's face.
+Seventy-seven is what Laylah adds to in his arithmetic. It is also the number of the Hebrew word for goat, hence the "he-goat" of the title. Seven is the number of Venus, doubled. The whole metaphysical machine is pointed at one woman's face.
 
 Tarot: The Devil, The Star
 
@@ -1895,9 +1897,9 @@ Tarot: The Devil, The Star
 >
 > And lo! thou art past through the Abyss.
 
-There are 78 cards in the tarot and this is chapter 78. The wheel of rebirth, the Buddha's wheel of the law, the zodiac, the wheel of life: one wheel. Only the tarot is one you can pick up and work with on purpose.
+There are 78 cards in the tarot and this is chapter 78. The wheel of rebirth, the Buddha's wheel of the law, the zodiac, the wheel of life: one wheel. The tarot is the only one you can hold in your hands and work on deliberately.
 
-So the practice is this. Lay the cards out and think about them until you see how each one follows necessarily from the one before, from The Fool to the Ten of Disks. When you hold the whole wheel in mind you may catch sight of what first turned it. Then the correction in brackets: there is no first or last. That's the Abyss crossed.
+So the practice is to lay out the cards and think until you see how each follows necessarily from the one before, from The Fool to the Ten of Disks. The deck is a complete model of the mind in 78 pictures. Hold the whole wheel at once and you may glimpse what first turned it. Then the bracket corrects that: there is no first or last. That's the Abyss crossed.
 
 Tarot: Fortune, The Fool, Ten of Disks
 
@@ -1926,11 +1928,11 @@ Tarot: Fortune, The Fool, Ten of Disks
 >
 > Viens, beau nègre! Donne-moi tes lèvres encore!
 
-Aimed at the preachers of renunciation. Some men look inside and find only pain and shame, and then announce "the Good Law" to everyone else: give things up, be virtuous, be afraid. Coote was a real purity campaigner of the day. The Buddha gets the same treatment.
+Against the preachers of renunciation. Some men look inside, find only pain and shame, and then announce "the Good Law" to everyone else: give things up, be virtuous, be afraid. Coote was a real purity campaigner of the day. The Buddha gets the same treatment.
 
-Crowley's answer is to plead guilty for nature. She is wasteful, false, useless and cruel, and so is he, and she is beautiful. The game may have been too rough for the Buddha. For him it is, if anything, too dull.
+Crowley pleads guilty on nature's behalf. She is wasteful, false, useless and cruel. So is he, and she is beautiful. The game may have been too rough for the Buddha. For him it is, if anything, too dull.
 
-The Bal Bullier was a Paris dance hall. The last line is French: "Come, beautiful black man! Give me your lips again!" That is the trick for silencing them. He kisses a man in public.
+The Bal Bullier was a Paris dance hall. The last line is French: "Come, beautiful black man! Give me your lips again!" That is the trick that silences them: he kisses a man on the dance floor.
 
 Tarot: Lust, The Devil
 
@@ -1949,9 +1951,9 @@ Tarot: Lust, The Devil
 >
 > “D’ye want a clip on the jaw?”
 
-Eighty is the letter Pé, Mars, and the Tower card: war. "The price of existence is eternal warfare." He prefers it the Irish way round: the price of eternal warfare is existence, and well worth paying.
+Eighty is the letter Pé, Mars, the Tower card: war. "The price of existence is eternal warfare." He prefers it the Irish way round: the price of eternal warfare is existence, and well worth paying.
 
-Then the stage Irishman, against any government going. A prim voice calls these sentiments unworthy of a Master, and the Master offers to hit him. Crowley wasn't Irish. A blackthorn is the stick.
+Then the stage Irishman, against any government going. A prim voice calls this unworthy of a Master, and the Master offers to punch him. Crowley wasn't Irish. A blackthorn is the stick.
 
 Tarot: The Tower
 
@@ -1966,9 +1968,9 @@ Tarot: The Tower
 >
 > Every “emancipator” has enslaved the free.
 
-Louis Lingg was a Chicago anarchist who killed himself in prison in 1887. Crowley is not an anarchist "in your sense": handing freedom to people as they are would be like letting a policeman loose on society.
+Louis Lingg was a Chicago anarchist who killed himself in jail in 1887. Crowley is not an anarchist "in your sense": freeing people as they are would be like turning a policeman loose on society.
 
-As long as people have smaller ideals than Shelley and less discipline than Loyola, he is for feudalism. Freedom is for those who can rule themselves, which is the Book of the Law's "kings" again. The closing line still stands: every liberator has enslaved the free.
+While people have smaller ideals than Shelley and less discipline than Loyola, he is for feudalism. Freedom is for those who can rule themselves, the "kings" of the Book of the Law. The exemption he writes in for himself is the tell. The closing line still stands: every liberator has enslaved the free.
 
 Tarot: The Emperor
 
@@ -2001,9 +2003,9 @@ Tarot: The Emperor
 >
 > This chapter is called Imperial Purple and A Punic War.
 
-A formal oath in three stanzas, sworn under a blood-red moon beside a blasted oak. The offence he swears against is the Buddhist summary of existence: no self, no joy, no permanence.
+A formal oath in three stanzas, sworn under a blood-red moon by a blasted oak. What he swears against is the Buddhist summary of existence: no self, no joy, no permanence.
 
-Life, he says, is fiercer than the leopards and vampires, because it keeps coming back. And the oath itself: he who endures to the end (Perdurabo) swears that love, even dead and in its coffin, will spend all the force of its old pain "in now annihilating Nothingness". Love beats the void. Bortsch is a soup the colour of that moon.
+Life, he says, is fiercer than leopards and vampires, because it keeps coming back. The oath itself: he who endures to the end (Perdurabo) swears that love, even dead in its coffin, will spend all the force of its old pain "in now annihilating Nothingness". Love beats the void. Bortsch is a soup the colour of that moon.
 
 Tarot: The Moon, Death
 
@@ -2022,9 +2024,9 @@ Tarot: The Moon, Death
 >
 > Beware, O my brother, lest this chapter deceive thee!
 
-The many reduce to two, two to one, one to nothing. Then what? Then the adept may give up being a hermit and go out eating, drinking and making merry.
+The many reduce to two, two to one, one to nothing. Then what? Then the adept can quit being a hermit and go out eating, drinking and enjoying himself.
 
-The reason is that nothing, taken all the way, turns back into the many. They are not two sides of some deeper thing. They are the same. So he enjoys the world as the void, and the void as the world. A "blind pig" is American slang for an illegal bar. And the last line warns you that this doctrine is exactly the one a lazy man would invent.
+The reason is that nothing, taken all the way, turns back into the many. They are not two sides of something deeper. They are the same thing. So he enjoys the world as the void and the void as the world. A "blind pig" is an illegal bar. And the last line warns you that this is exactly the doctrine a lazy man would invent.
 
 Tarot: The Fool, The Universe
 
@@ -2039,9 +2041,9 @@ Tarot: The Fool, The Universe
 >
 > Therefore is he glad indeed; for he hath finished THE WORK; and the reward concerneth him no whit.
 
-You can only understand this book by devotion to its author, he says, and then turns it on himself: how much more must he devote himself to Aiwass to understand the holy books of Thelema.
+Only through devotion to its author can this book be understood, he says. That is the guru's oldest move, and he makes it openly. Then he turns it on himself: how much more must he devote himself to Aiwass to understand the holy books of Thelema.
 
-The rest is the Master's working life. He labours underground. The sun, flowers and birdsong are not for him, and he is often tired. He is glad anyway, because the work is finished and the reward is no concern of his. That is "delivered from the lust of result", lived out.
+The rest is the Master's working life. He labours underground. Sun, flowers and birdsong are not for him, and he is often tired. He is glad anyway, because the work is done and the reward doesn't interest him. That is "delivered from the lust of result", lived out.
 
 Tarot: The Hermit, The Hanged Man
 
@@ -2062,9 +2064,9 @@ Tarot: The Hermit, The Hanged Man
 >
 > We like it; this only proves that our tastes also are depraved and debauched by our disease.
 
-He distrusts any thought from a man in poor health. But the healthiest men say nothing at all: they eat, drink, sleep and make love in silence. So all thought is a symptom. Dis-ease.
+He distrusts any thought from a man in poor health. But the healthiest men say nothing at all: they eat, drink, sleep and fuck in silence. So all thought is a symptom. Dis-ease.
 
-We are force-fed geese, and our conversation is foie gras: delicious because the liver is diseased. That we enjoy it proves only that our taste is sick too. This includes the book in your hands. Borborygmi are stomach rumbles.
+We are force-fed geese, and our conversation is foie gras, delicious because the liver is diseased. That we like it only proves our taste is sick too. The book in your hands is included. Borborygmi are stomach rumbles.
 
 Tarot: Seven of Swords
 
@@ -2089,9 +2091,9 @@ Tarot: Seven of Swords
 >
 > Above the water hangs air; and above air, but also below fire—and in all—the fabric of all being woven on Its invisible design, is ΑΙΘΗΡ
 
-"Nothing comes of nothing", with nothing, NIHIL, spelled out. Each letter is given an element: fire, water, spirit, air, earth. So the word for nothing contains the whole world, and the world is nothing, itemised.
+"Nothing comes of nothing", with nothing, NIHIL, spelled out and each letter given an element: fire, water, spirit, air, earth. The word for nothing contains the whole world. The world is nothing, itemised.
 
-The fires hold up the bleeding earth, water lies on it, air hangs over the water, and woven through all of it is the fifth, written in Greek at the end: aithēr, ether, spirit. Tat is Sanskrit for "That".
+The fires hold up the bleeding earth, water lies on it, air hangs above, and woven through all of it is the fifth, written in Greek at the end: aithēr, spirit. Tat is Sanskrit for "That".
 
 Tarot: The Universe, The Aeon
 
@@ -2108,9 +2110,9 @@ Tarot: The Universe, The Aeon
 >
 > March 22, 1912. E.V.
 
-A gourmet's list: sharks' fins, sea-slug, birds' nests, a soufflé. These he invented.
+A gourmet's list: sharks' fins, sea-slug, birds' nests, a soufflé. These he devised.
 
-"But I have never tasted anything to match the ———— which she gave me before She went away." The word is left blank in the original. It may be a kiss. The date is his: 22 March 1912.
+"But I have never tasted anything to match the ———— which she gave me before She went away." The word is blank in the original. It could be a kiss. Given the rest of the book, my guess is her cunt. The date is his: 22 March 1912.
 
 Tarot: The Lovers
 
@@ -2133,9 +2135,9 @@ Tarot: The Lovers
 >
 > A SUCKER IS BORN EVERY MINUTE.
 
-His students beg for his secret, and he teaches them magick. They are disappointed. They want the real secret: how to turn invisible, get love, and above all make gold.
+His students beg for his secret, so he teaches them magick. They're disappointed. They want the real secret: invisibility, love on demand, and above all gold.
 
-So he asks what they'll pay for the secret of infinite riches. One hands over a hundred thousand pounds, and gets it whispered in his ear: a sucker is born every minute. It is a true secret, about people who shop for power.
+So he asks what they'll pay for the secret of infinite riches. One hands over a hundred thousand pounds and gets it whispered in his ear: a sucker is born every minute. The secret is true, and he is telling you that he knows how the guru business works. Real magick was the first thing he offered, and they turned it down.
 
 Tarot: Seven of Disks
 
@@ -2163,9 +2165,9 @@ He is annoyed with the number 89 and takes revenge by writing nothing in its cha
 >
 > And at THE END is SHE that was LAYLAH, and BABALON, and NUIT, being . . .
 
-The summing up, in the voice of an old traveller giving evidence. On earth all is vanity except the love of a good woman, Laylah. In heaven, except the love of Babalon. Beyond both is the love of Nuit, infinite space.
+The summing-up, in the voice of an old traveller giving evidence. On earth all is vanity except the love of a good woman, Laylah. In heaven, except the love of Babalon. Beyond both is the love of Nuit, infinite space.
 
-Being old, he calls for the end, "for I am youth eternal and force infinite". At the end is one She, who was the woman, the goddess and the sky in turn. One love at three sizes. The sentence then trails off into dots.
+Being old, he calls for the end, "for I am youth eternal and force infinite". At the end is one She, who was the woman, the goddess and the sky in turn: one love at three scales. The sentence trails off into dots.
 
 Tarot: The Star, Lust, The Universe
 
@@ -2174,9 +2176,9 @@ Tarot: The Star, Lust, The Universe
 
 > A.M.E.N.
 
-The Heikle is a word Crowley made up for a made-up thing: the last word. Here it is AMEN, each letter set apart like initials.
+The Heikle is a word Crowley invented for an invented thing: the last word. Here it is AMEN, each letter set apart like initials.
 
-Ninety-one is what Amen adds to in Hebrew, and it is also the sum of 26 and 65, the two great names of God. So the book of lies ends on "so be it", after 91 chapters built to break the mind that reads them. If it worked, you've stopped reading.
+Ninety-one is what Amen adds to in Hebrew, and also the sum of 26 and 65, the two great names of God. So the book of lies ends on "so be it", after ninety-one chapters built to break the mind reading them. If it worked, you've stopped reading and started practising.
 
 Tarot: The Universe, The Fool
 

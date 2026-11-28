@@ -165,8 +165,26 @@ def entry_html(e, page, cards):
 MARK = ('<svg class="mark" viewBox="-110 -110 220 220" aria-hidden="true"><circle r="104"/>'
         '<path d="M0-100 87 50-87-50 0 100 87-50-87 50Z"/></svg>')
 ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-110 -110 220 220'%3E"
-        "%3Crect x='-110' y='-110' width='220' height='220' rx='40' fill='%23090a12'/%3E"
-        "%3Cpath d='M0-100 87 50-87-50 0 100 87-50-87 50Z' fill='none' stroke='%23d8b25a' stroke-width='10'/%3E%3C/svg%3E")
+        "%3Crect x='-110' y='-110' width='220' height='220' rx='40' fill='%230c0726'/%3E"
+        "%3Cpath d='M0-100 87 50-87-50 0 100 87-50-87 50Z' fill='none' stroke='%23f5c451' stroke-width='10'/%3E%3C/svg%3E")
+
+
+def sigil():
+    """The front-page instrument: 78 ticks for the cards, 22 for the trumps,
+    the unicursal hexagram drawn in one stroke, and a point at the centre."""
+    import math
+
+    def ticks(n, r1, r2):
+        return ''.join(
+            f'<line x1="{r1 * math.sin(a):.1f}" y1="{-r1 * math.cos(a):.1f}" x2="{r2 * math.sin(a):.1f}" y2="{-r2 * math.cos(a):.1f}"/>'
+            for a in (2 * math.pi * i / n for i in range(n)))
+    return ('<svg class="sigil" viewBox="-212 -212 424 424" aria-hidden="true">'
+            '<defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="s1"/><stop offset="1" class="s2"/></linearGradient></defs>'
+            f'<g class="r78">{ticks(78, 196, 208)}<circle r="190"/></g>'
+            f'<g class="r22">{ticks(22, 150, 168)}<circle r="146"/></g>'
+            '<circle class="ring" r="124"/>'
+            '<path class="hex" pathLength="1" d="M0-120 104 60-104-60 0 120 104-60-104 60Z"/>'
+            '<circle class="had" r="4"/></svg>')
 
 
 def page(name, title, desc, main):
@@ -181,7 +199,12 @@ def page(name, title, desc, main):
 <meta name="description" content="{html.escape(desc)}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{html.escape(desc)}">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0c0726" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f1ff" media="(prefers-color-scheme: light)">
 <link rel="icon" href="{ICON}">
+<link rel="preload" href="fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <nav class="top"><a class="home" href="index.html">{MARK}<span>Thelema, decoded</span></a><div>{nav}</div></nav>
 <main class="{name}">
@@ -199,7 +222,7 @@ def build_book(name, cards, desc):
     entries = [e for s in sections for e in s[2]]
     if name == 'law':
         index = '<nav class="jump">' + ''.join(
-            f'<a href="#{slug(s[0])}">{html.escape(s[0])}</a>' for s in sections) + '</nav>'
+            f'<a href="#{slug(s[0])}">{html.escape(s[0].replace("Chapter ", "").replace(" · ", " "))}</a>' for s in sections) + '</nav>'
     else:
         index = '<nav class="jump nums">' + ''.join(
             f'<a href="#c{e["head"].split(" ")[0]}" title="{html.escape(e["head"].partition(" · ")[2])}">'
@@ -207,8 +230,10 @@ def build_book(name, cards, desc):
     out = [f'<header class="book"><h1>{html.escape(title)}</h1>\n{prose(intro, name)}\n{index}</header>']
     for stitle, sintro, ents in sections:
         if stitle:
-            out.append(f'<section class="chapter" id="{slug(stitle)}"><h2>{html.escape(stitle)}</h2>\n{prose(sintro, name)}</section>')
-        out.append('<div class="cols"><span>The text</span><span>In plain words</span></div>')
+            of, _, big = stitle.rpartition(' · ')
+            of = f'<p class="of">{html.escape(of)}</p>' if of else ''
+            out.append(f'<section class="chapter" id="{slug(stitle)}"><h2>{html.escape(big)}</h2>{of}\n{prose(sintro, name)}</section>')
+        out.append('<div class="cols"><span>The text</span><span>What it means</span></div>')
         out += [entry_html(e, name, cards) for e in ents]
     page(name, f'{title}, decoded', desc, '\n'.join(out))
     return sections
@@ -218,10 +243,13 @@ def build_tarot(intro, suits):
     out = [f'<header class="book"><h1>The Thoth Tarot</h1>\n{prose(intro, "tarot")}\n<nav class="jump">'
            + ''.join(f'<a href="#{slug(h)}">{html.escape(h.split(" · ")[0])}</a>' for h, _ in suits) + '</nav></header>']
     for heading, cs in suits:
-        out.append(f'<h2 id="{slug(heading)}">{html.escape(heading)}</h2>\n<div class="deck">')
+        suit, _, rules = heading.partition(' · ')
+        rules = f'<p class="of">{html.escape(rules.replace(" · ", ", ").capitalize())}</p>' if rules else ''
+        out.append(f'<section class="suit" id="{slug(heading)}"><h2>{html.escape(suit)}</h2>{rules}</section>\n'
+                   f'<div class="deck {slug(suit.replace("The ", ""))}">')
         for c in cs:
             no = c.get('no.') or c['card'].split(' ')[0]
-            sub = ' · '.join(x for x in (c.get('title'), c.get('letter'), c.get('rules')) if x)
+            sub = ', '.join(x for x in (c.get('title'), c.get('letter'), c.get('rules')) if x)
             refs = ''.join(f'<a href="{h}">{html.escape(l)}</a>' for h, l in c['refs'])
             refs = f'<p class="refs">{refs}</p>' if refs else ''
             out.append(f'<article class="card" id="{slug(c["card"])}"><b>{html.escape(no)}</b>'
@@ -237,15 +265,15 @@ def build_index():
     lines = (SRC / 'about.md').read_text(encoding='utf-8').split('\n')
     title = lines[0][2:]
     cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
-    doors = ''.join(f'<a class="door" href="{f}.html"><b>{n}</b><h2>{t}</h2><p>{d}</p></a>' for f, n, t, d in (
-        ('law', '220', 'The Book of the Law', 'Liber AL vel Legis, 1904. Three chapters on love, joy and force. Every verse, with a plain reading beside it.'),
-        ('lies', '93', 'The Book of Lies', 'Liber 333, 1913. Paradoxes, rituals, dirty jokes and love letters, one page each, with the joke explained.'),
-        ('tarot', '78', 'The Thoth Tarot', 'Every card in plain words, and every verse in both books that points at it.')))
-    main = (f'<header class="hero">{MARK}<h1>{html.escape(title)}</h1>\n{prose(lines[1:cut])}'
-            f'<p class="law">Do what thou wilt shall be the whole of the Law.</p></header>\n'
-            f'<div class="doors">{doors}</div>\n<div class="about">\n{prose(lines[cut:])}\n</div>')
+    rows = ''.join(f'<a class="row" href="{f}.html"><span class="rt">{t}</span><span class="rd">{d}</span><span class="rc">{n}</span></a>' for f, n, t, d in (
+        ('law', '220 verses', 'The Book of the Law', 'Liber AL vel Legis, 1904. Three chapters on love, joy and force.'),
+        ('lies', '92 chapters', 'The Book of Lies', 'Liber 333, 1913. Paradoxes, working rituals, sex jokes and love letters.'),
+        ('tarot', '78 cards', 'The Thoth Tarot', 'Every card in plain words, and every verse that points at it.')))
+    main = (f'<header class="hero"><div><h1>{html.escape(title)}</h1>\n{prose(lines[1:cut])}'
+            f'<p class="law">Do what thou wilt shall be the whole of the Law.</p></div>{sigil()}</header>\n'
+            f'<nav class="rows">{rows}</nav>\n<div class="about">\n{prose(lines[cut:])}\n</div>')
     page('index', 'Thelema, decoded: the Book of the Law and the Book of Lies in plain words',
-         'Aleister Crowley\'s Book of the Law and Book of Lies, complete, with a plain-words reading beside every verse and the Thoth Tarot tied in.', main)
+         'Aleister Crowley\'s Book of the Law and Book of Lies, complete, with a straight adult reading beside every verse and the Thoth Tarot tied in.', main)
 
 
 def main():
