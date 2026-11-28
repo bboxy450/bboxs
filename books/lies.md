@@ -2,11 +2,11 @@
 
 *Liber 333. "The Book of Lies, which is also falsely called Breaks: the wanderings or falsifications of the one thought of Frater Perdurabo, which thought is itself untrue." London, 1913.*
 
-Ninety-two chapters, numbered 0 to 91, one page each, each built on its own number. Some are paradoxes built to jam the reasoning mind, and those are exercises, not doctrine. Some are complete working rituals. Some are sex jokes that hide real instructions, and a good many are love letters to one woman. The left column is the 1913 text. The right column says what each chapter is doing.
+Ninety-two chapters, numbered 0 to 91, most of them a single page, each built on its own number. Some are paradoxes built to jam the reasoning mind, and those are exercises, not doctrine. Some are complete working rituals. Some are sex jokes that hide real instructions, and a good many are love letters to one woman. The left column is the 1913 text. The right column says what each chapter is doing.
 
-Chapter 39 is the manual: force the brain through contradictions and it grows a new function. The book is meant to be used as a training device.
+Chapter 39 is the manual: force the brain through contradictions and, Crowley says, it grows a new function. The book is meant to be used as a training device.
 
-The first edition opens with two pages holding one character each, a question mark and an exclamation mark. Crowley counted them in to make 93, the number of Thelema.
+The first edition opens with two pages holding one character each, a question mark and an exclamation mark. Crowley counted the pair as one more chapter to make 93, the number of Thelema. The endnotes of the 1913 edition are not reproduced here; where one explains a chapter, the reading says so.
 
 ### 0 · The Chapter that is not a Chapter
 
@@ -209,7 +209,7 @@ Tarot: The Lovers
 >
 > Amen.
 
-The founders: Lao-tzu, the Buddha, Krishna, Thoth, Moses, Dionysus, Mohammed. Each rewrote an age with one word. Crowley adds himself last as "the Seventh" (the miscount is his), under his motto Perdurabo, "I will endure to the end", and admits that at the end there was nothing left to endure.
+The founders: Lao-tzu, the Buddha, Krishna, Thoth, Moses, Dionysus, Mohammed. Each rewrote an age with one word. Crowley adds himself last as "the Seventh" (an endnote in the original explains the count, so it is no slip), under his motto Perdurabo, "I will endure to the end", and admits that at the end there was nothing left to endure.
 
 Dinosaurs are huge and extinct. He honours the founders and files them as fossils, himself included.
 
@@ -355,7 +355,7 @@ When everything is balanced and seen from outside, what remains is joy, and that
 >
 > For there is not Thou upon That Path: thou hast become The Way.
 
-Three stages of any real practice. At first you chase a prize that isn't real, and winning it will taste of ash. The lie is necessary, because without bait the road would have scared you off. In the middle there is no prize, only the walking for its own sake. At the end effort stops and you fall forward into rest.
+Three stages of any real practice. At first you chase a prize that isn't real, and winning it will taste of ash. The text says the lie was needed, because without bait the road would have scared you off. Once you know it was bait, you can judge whether the road is worth it. In the middle there is no prize, only the walking for its own sake. At the end effort stops and you fall forward into rest.
 
 By then nobody is on the path. You are the path.
 
@@ -428,7 +428,7 @@ Tarot: The Devil, The Tower
 
 Death needs someone to die. If you are what has no someone in it, death has nothing to grip.
 
-Being born as a separate self is ecstasy and so is ending as one. Sex already kills the self for a moment, and nobody objects. So treat death as you treat love, and rehearse it: "Die Daily." The stag-beetle is the Egyptian scarab, the sun that goes under at night and returns.
+Being born as a separate self is ecstasy and so is ending as one. Sex already kills the self for a moment, and nobody objects. So treat death as you treat love, and rehearse it: "Die Daily." The stag-beetle of the title stands in for Khephra, the Egyptian scarab that carries the sun through the night.
 
 Tarot: The Tower, Death
 
@@ -817,7 +817,7 @@ The tragedy, meant as praise, is when he stops running, turns and faces them, an
 Tarot: The Lovers, Death
 
 
-### 35 · Venus de Milo
+### 35 · Venus of Milo
 
 > Life is as ugly and necessary as the female body.
 >
@@ -831,7 +831,7 @@ Tarot: The Lovers, Death
 >
 > Take me, who will!
 
-It opens with a crack about bodies, life as the female one and death as the male, then drops it: the soul is neither. Cock and cunt are two developments of one organ, as life and death are two phases of one state.
+He calls the female body ugly and the male body beautiful, and then says the soul is neither. The insult stays on the page. Cock and cunt are two developments of one organ, as life and death are two phases of one state.
 
 Then the personal statement. "What do I love? There is no form, no being, to which I do not give myself wholly up. Take me, who will!" He wants men and women both, and he is offering to be the one who gets fucked.
 
@@ -852,7 +852,7 @@ Tarot: The Lovers, Art
 >
 > Let him go round to the North, make the Holy Hexagram, and then say: FILIA ET PATER UNUS DEUS ARARITA.
 >
-> Let him return to the Centre, and so The Centre of All [making the ROSY CROSS as he may know how] saying: ARARITA ARARITA ARARITA.
+> Let him then return to the Centre, and so to The Centre of All [making the ROSY CROSS as he may know how] saying: ARARITA ARARITA ARARITA.
 >
 > [In this the Signs shall be those of Set Triumphant and of Baphomet. Also shall Set appear in the Circle. Let him drink of the Sacrament and let him communicate the same.]
 >
@@ -864,9 +864,9 @@ Tarot: The Lovers, Art
 
 The Star Sapphire, a hexagram ritual, and the best-known secret in the book. The adept needs his "Magick Rood" and his "Mystic Rose": his cock, and a cunt. It is a ritual fuck. The Latin marries Father, Mother, Son and Daughter in every pairing ("Father and Mother are one God", and so on round the circle). The "Sacrament" he drinks and shares is the mixed fluids, eaten afterwards.
 
-Crowley's story is that in 1912 Theodor Reuss, head of the O.T.O., turned up and accused him of publishing the order's central secret. Crowley said he didn't know it. Reuss opened this book at this page, and Crowley says that was when he understood what he'd written. Reuss made him head of the order in Britain. The dates in his telling don't fit, since the book is dated 1913, but the appointment was real.
+Crowley's story is that Theodor Reuss, head of the O.T.O., turned up and accused him of publishing the order's central secret. Crowley said he didn't know it. Reuss took this book from the shelf and pointed to a passage, and Crowley says that was when he understood what he'd written. He does not name the chapter; this one is the usual candidate. Reuss made him head of the order in Britain in 1912. The book is dated 1913 and his accounts disagree about the year, so the story can't be pinned down, but the appointment was real.
 
-The secret itself: sex done with total attention, as a deliberate act aimed at one purpose, is the most powerful ritual there is. Arousal is the state, orgasm is the moment of projection, and the fluids are the token. No part of it is supernatural, and it works on the person doing it.
+The secret itself: sex done with total attention, as a deliberate act aimed at one purpose, is a ritual, and the strongest one Crowley knew. Arousal is the state, orgasm is the moment of projection, and the fluids are the token. No part of it is supernatural, and it works on the people doing it.
 
 Tarot: The Lovers, Art, Lust
 
@@ -939,7 +939,7 @@ Tarot: The Hanged Man, Death
 >
 > Yet a Looby to thee, and a Booby to me, a Balassius Ruby to GOD, may be!
 
-A looby is a lout, and only a lout would admire this book. Then he explains how it works. You can think "A is not-A". Force the brain to swallow pairs of statements, one absurd and one obvious, and it grows a new function.
+A looby is a lout, and only a lout would admire this book. Then he explains how it works. You can think "A is not-A". Force the brain to accept pairs of statements, one absurd and one obvious, and, he says, a new function of brain is established. You can test the first half: hold both until you can argue for either and settle on neither.
 
 What that function perceives is vague at first and sharpens with use: "Unreason becomes Experience." This is the manual for the whole book. It is a training device and not a doctrine, and without the experience the words stay lies.
 
@@ -968,7 +968,7 @@ Tarot: The Fool
 
 A red rose absorbs every colour except red, which it throws back. So the colour we see is the one it isn't. All we know of people, nature or God is what they reject.
 
-HIMOG, "Holy Illuminated Man of God", is a title Crowley invented to mock. A perfect one would be invisible, since only flaws show. So how do you tell the hidden saint from a dull man? You can't. Stop sorting, and extinguish yourself.
+HIMOG, "Holy Illuminated Man of God", is a title Crowley invented to mock. A perfect one would be invisible, since only flaws show. So how do you tell the hidden saint from a dull man? You can't. Stop sorting, and extinguish yourself. Notice that the same answer shields any teacher from being judged by how he behaves.
 
 Tarot: The Hermit
 
@@ -1096,7 +1096,7 @@ Tarot: Fortune
 >
 > *He goeth forth.*
 
-A complete daily ritual, the Mass of the Phoenix, done alone at sunset. Face west, ring a bell eleven times, light a fire, say the prayer of chapter 2 in rhyme.
+A complete daily ritual, the Mass of the Phoenix, done alone at sunset. Face west, ring a bell eleven times, light a fire, say the prayer of chapter 2 in rhyme. The bell is rung eleven times on four occasions: forty-four strokes, the chapter's number.
 
 Burn one small cake as incense. Cut a sign on your own chest, press the second cake to the blood, and eat it. The oath: "There is no grace: there is no guilt: This is the Law: DO WHAT THOU WILT!" You go in sad and come out glad, "to do my pleasure on the earth among the legions of the living".
 
@@ -1204,9 +1204,9 @@ Tarot: The Hanged Man
 >
 > Neglect not the dawn-meditation!
 
-The instruction is the refrain: meditate at dawn. First attention is the strongest of the day.
+The instruction is the refrain: meditate at dawn.
 
-The similes around it are built to offend. The opening line uses the child prostitution of his day as an example of the fresh being prized. It is an ugly line, used so that pious advice arrives in the worst company. The title is from Jabberwocky and warns that nonsense is coming.
+To sell it, the opening line makes a joke of a twelve-year-old being prostituted. It is cruel, and it is printed here as he wrote it. The title is from Jabberwocky and warns that nonsense is coming.
 
 Tarot: The Sun
 
@@ -1233,7 +1233,7 @@ Tarot: The Sun
 
 Forty-nine is seven sevens, and everything here comes in sevens. It is a hymn to Babalon, Crowley's name for the Whore of Revelation riding the seven-headed Beast, turned from Christianity's nightmare into the holiest figure he has. Her name has seven letters and adds to 156.
 
-She is the dancer behind seven veils, and no man reaches her: nobody who is still a separate self does, because her cup takes every drop of whoever comes. Read her as desire with no shame and no limit, to which you give up everything. The Beast's seven heads are seven human types, from angel to satyr. The Lust card of the Thoth deck is a painting of this chapter. The waratah is a red Australian flower, for Laylah.
+She is the dancer behind seven veils, and no man reaches her: nobody who is still a separate self does, because her cup takes every drop of whoever comes. Read her as desire with no shame and no limit, to which you give up everything. The Beast's seven heads run from an angel and a saint to a satyr, and the last is a lion-serpent. The Lust card of the Thoth deck is a painting of this chapter. The waratah is a red Australian flower, for Laylah.
 
 Tarot: Lust, The Star
 
@@ -1254,7 +1254,7 @@ Tarot: Lust, The Star
 
 God meets a stag-beetle and demands worship, listing his greatness. The beetle agrees with every word. So why not worship? "Because I am real and you are only imaginary."
 
-A lesser book stops there. This one has the wind and the wood laugh at both: "They neither of them know anything!" The believer's God and the sceptic's solid self are both fictions.
+A lesser book stops there. This one has the wind and the wood laugh at both: "They neither of them know anything!" The beetle thought it had the last word.
 
 Tarot: The Devil
 
@@ -1348,7 +1348,7 @@ Tarot: The Hanged Man, Art
 >
 > Yet with all this went The Work awry; for THE WORD OF THE LAW IS ΘΕΛΗΜΑ.
 
-A Masonic joke. The lodge is idle because the Master's Word is lost. The report comes back: the word was LOVE, which by his arithmetic makes 111. So do AMO ("I love"), LAP and NINA, and each mason takes the trowel from his lap accordingly. Read plainly, they are wanking.
+A Masonic joke. The lodge is idle because the Master's Word is lost. The report comes back: the word was LOVE, which by his arithmetic makes 111. So do AMO ("I love"), LAP and NINA, and each mason takes the trowel from his lap accordingly. I read a wanking joke in the hands and laps; Crowley's notes give only the arithmetic.
 
 It still goes wrong. Love without direction is not the word. The word of the law is Thelema, will. "Love is the law, love under will."
 
@@ -1514,7 +1514,7 @@ Tarot: The Hanged Man, Lust
 
 Every pun here is sexual. "I" is the upright stroke, the cock. "O" is the hole. Together they make IO, the shout of rapture, and IAO. The Fool of the tarot, numbered zero, begets both.
 
-The Hebrew letters carry it on. Ayin means "eye" and is the Devil card. Pé means "mouth" and is the Tower, the "House of God" blown apart. The Eye of Horus that gets opened is, in Crowley's private usage, the arsehole. The "Blind Eye that weeps" is the slit of the cock, and "the Upright One" needs no gloss. "Opus", the Great Work, becomes "the OP-ening of the Eye". This is the anal-sex chapter, the working he later made the O.T.O.'s eleventh degree, written by a man who could have been jailed for the act.
+The Hebrew letters carry it on. Ayin means "eye" and is the Devil card. Pé means "mouth" and is the Tower, the "House of God" blown apart. The Eye of Horus that gets opened is, in Crowley's own tables of correspondences, the arsehole. The "Blind Eye that weeps" is the cock, and "the Upright One" needs no gloss. "Opus", the Great Work, becomes "the OP-ening of the Eye". The anal pun is there, written by a man who could have been jailed for the act. So is a second sense: the eye that opens at orgasm, when the separate self goes out.
 
 Under the giggling is the same claim as chapter 36: the Great Work is done with the body.
 
@@ -1899,7 +1899,7 @@ Tarot: The Devil, The Star
 
 There are 78 cards in the tarot and this is chapter 78. The wheel of rebirth, the Buddha's wheel of the law, the zodiac, the wheel of life: one wheel. The tarot is the only one you can hold in your hands and work on deliberately.
 
-So the practice is to lay out the cards and think until you see how each follows necessarily from the one before, from The Fool to the Ten of Disks. The deck is a complete model of the mind in 78 pictures. Hold the whole wheel at once and you may glimpse what first turned it. Then the bracket corrects that: there is no first or last. That's the Abyss crossed.
+So the practice is to lay out the cards and think until you see how each one springs from each of the others, and then follow the whole sequence from The Fool to the Ten of Disks. The deck is a complete model of the mind in 78 pictures. Hold the whole wheel at once and you may glimpse what first turned it. Then the bracket corrects that: there is no first or last. That's the Abyss crossed.
 
 Tarot: Fortune, The Fool, Ten of Disks
 
@@ -1932,7 +1932,7 @@ Against the preachers of renunciation. Some men look inside, find only pain and 
 
 Crowley pleads guilty on nature's behalf. She is wasteful, false, useless and cruel. So is he, and she is beautiful. The game may have been too rough for the Buddha. For him it is, if anything, too dull.
 
-The Bal Bullier was a Paris dance hall. The last line is French: "Come, beautiful black man! Give me your lips again!" That is the trick that silences them: he kisses a man on the dance floor.
+The Bal Bullier was a Paris dance hall. The last line is French: "Come, beautiful black man! Give me your lips again!" Crowley's commentary treats it as a line overheard there, not a confession, and it turns the man into a type. As an answer to the preachers it is desire said out loud, with no shame in it.
 
 Tarot: Lust, The Devil
 
@@ -2106,13 +2106,13 @@ Tarot: The Universe, The Aeon
 >
 > These did I devise.
 >
-> But I have never tasted anything to match the ———— which she gave me before She went away.
+> But I have never tasted anything to match the [here stands a sigil] which she gave me before She went away.
 >
 > March 22, 1912. E.V.
 
 A gourmet's list: sharks' fins, sea-slug, birds' nests, a soufflé. These he devised.
 
-"But I have never tasted anything to match the ———— which she gave me before She went away." The word is blank in the original. It could be a kiss. Given the rest of the book, my guess is her cunt. The date is his: 22 March 1912.
+He can name every dish he devised. Where he would name what she gave him, the original prints a sigil in place of a word. Crowley's later note says the sigil comes from a Gnostic talisman and "refers to the Sacrament", which in this book is the sexual one of chapter 36. The date is his: 22 March 1912.
 
 Tarot: The Lovers
 

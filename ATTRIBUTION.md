@@ -16,9 +16,9 @@
 | The booklet sold with the Thoth deck | U.S. Games Systems / James Wasserman, 1978 on. | Not reproduced |
 | `docs/vendor/three.module.min.js` | three.js r170, the three.js authors. Copied from the npm package. | MIT |
 | Fonts in `docs/fonts/` | Atkinson Hyperlegible Next (Braille Institute of America) and EB Garamond (Georg Duffner, Octavio Pardo). Copied from Google Fonts. | SIL Open Font License 1.1 |
-| Readings, tarot notes, `AGENTS.md`, `build.py`, `docs/style.css` | Written for this project with an AI model (Claude), 2026. | CC0 1.0 |
+| Readings, tarot notes, `AGENTS.md`, `build.py`, `docs/style.css` | Written for this project with an AI model (Claude), 2026, and reviewed by a second (GPT-6.2-Astra). | CC0 1.0 |
 
-Two small departures from the 1913 pages of *The Book of Lies*: the endnotes are left out, and three things that are pictures or typesetting in the original (the seal in chapter 49, the photograph in chapter 77, the braces in chapter 47) are described in square brackets.
+Two small departures from the 1913 pages of *The Book of Lies*: the endnotes are left out, and four things that are pictures or typesetting in the original (the seal in chapter 49, the photograph in chapter 77, the sigil in chapter 87, the braces in chapter 47) are described in square brackets.
 
 ## Respectful slop
 

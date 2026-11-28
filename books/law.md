@@ -67,7 +67,7 @@ The source names itself: Aiwass. Crowley took dictation for an hour a day on 8, 
 
 > The Khabs is in the Khu, not the Khu in the Khabs.
 
-Khabs is the star, the core. Khu is the body-and-personality it wears. The light is inside the costume, not the other way round. You are not a body that owns a soul. You are the light, wearing a person.
+Khabs is the star, the core. Khu is the body-and-personality it wears. The light is inside the costume, not the other way round. The claim is that you are not a body that owns a soul. You are the light, wearing a person. Try it as a stance and see what changes.
 
 
 ### I:9
@@ -81,7 +81,7 @@ So respect the core, in yourself and in others, and not the costume.
 
 > Let my servants be few & secret: they shall rule the many & the known.
 
-A prediction, not an admissions policy. Few will do this work. People who govern themselves end up steering those who don't.
+Nuit promises her few, hidden servants rule over the many. Crowley took it as adepts governing unseen. Nothing in the practice requires that: you can do this work in private and claim authority over nobody.
 
 
 ### I:11
@@ -183,7 +183,7 @@ She is all of space and every star in it, so act like it. Tie nothing down. Stop
 
 > But whoso availeth in this, let him be the chief of all!
 
-Whoever can actually live without those rankings is fit to lead.
+She has just forbidden ranking one thing above another, and now names a chief. The verse leaves that contradiction standing: the only rank is for whoever needs none.
 
 
 ### I:24
@@ -204,7 +204,7 @@ Work it: 5 + 6 = 11, the number of magick. 6 ÷ 50 = 0.12, which Crowley read as
 
 > Then saith the prophet and slave of the beauteous one: Who am I, and what shall be the sign? So she answered him, bending down, a lambent flame of blue, all-touching, all penetrant, her lovely hands upon the black earth, & her lithe body arched for love, and her soft feet not hurting the little flowers: Thou knowest! And the sign shall be my ecstasy, the consciousness of the continuity of existence, the omnipresence of my body.
 
-Crowley asks who he is and what proof he gets. Answer: you already know. And the proof is not a miracle. It is a state you can enter: "the consciousness of the continuity of existence", the direct sense that nothing is separate from anything else. Mystics in every tradition report the same state.
+Crowley asks who he is and what proof he gets. Answer: you already know. And the proof is not a miracle. It is a state you can enter: "the consciousness of the continuity of existence", the direct sense that nothing is separate from anything else. Many contemplative traditions describe a state like it.
 
 
 ### I:27
@@ -248,7 +248,7 @@ Don't soak in other people's misery. Most feel faintly and get faint comfort. Th
 
 > Obey my prophet! follow out the ordeals of my knowledge! seek me only! Then the joys of my love will redeem ye from all pain. This is so: I swear it by the vault of my body; by my sacred heart and tongue; by all I can give, by all I desire of ye all.
 
-Follow the method, do the hard practice, want only the infinite, and the joy outweighs the pain. She swears it on her body. "Obey my prophet" is the line Crowley leaned on for the rest of his life, and the book's later rule, "each for himself", cancels it.
+Follow the method, do the hard practice, want only the infinite, and the joy outweighs the pain. She swears it on her body. "Obey my prophet" is the line Crowley leaned on for the rest of his life. His own Comment later says every question is to be decided "each for himself". Both are in the book, and you decide what weight each gets.
 
 
 ### I:33
@@ -313,7 +313,7 @@ Tarot: The Hermit, The Lovers, The Universe
 
 > The word of Sin is Restriction. O man! refuse not thy wife, if she will! O lover, if thou wilt, depart! There is no bond that can unite the divided but love: all else is a curse. Accursed! Accursed be it to the aeons! Hell.
 
-The only sin is restriction: blocking a nature, yours or someone else's. The examples are sexual on purpose. Don't refuse a partner who wants you, and don't hold a lover who wants to go. Love is the only honest bond. Every other tie, whether duty, ownership, vows or shame, is cursed here in so many words.
+The only sin is restriction: blocking a nature, yours or someone else's. The examples are sexual on purpose. Don't deny your wife what she wills, and don't hold a lover who wants to go. Freedom here means each person can say yes, say no, or leave. Love is the only honest bond. Every other tie, whether duty, ownership, vows or shame, is cursed here in so many words.
 
 
 ### I:42
@@ -327,7 +327,7 @@ Let people who love their cages keep them. You have no right but to do your will
 
 > Do that, and no other shall say nay.
 
-Do it, and nobody has standing to refuse you.
+Do it, and nobody has standing to forbid you. The person you want something from has a will too, and the same rule covers it.
 
 
 ### I:44
@@ -467,7 +467,7 @@ Tarot: The Star
 
 > But to love me is better than all things: if under the night stars in the desert thou presently burnest mine incense before me, invoking me with a pure heart, and the Serpent flame therein, thou shalt come a little to lie in my bosom. For one kiss wilt thou then be willing to give all; but whoso gives one particle of dust shall lose all in that hour. Ye shall gather goods and store of women and spices; ye shall wear rich jewels; ye shall exceed the nations of the earth in splendour & pride; but always in the love of me, and so shall ye come to my joy. I charge you earnestly to come before me in a single robe, and covered with a rich headdress. I love you! I yearn to you! Pale or purple, veiled or voluptuous, I who am all pleasure and purple, and drunkenness of the innermost sense, desire you. Put on the wings, and arouse the coiled splendour within you: come unto me!
 
-The core practice of the chapter. Go out under the night sky, burn incense, and call to the infinite with a clear heart and the "Serpent flame", your full sexual energy, raised. You will rest in it for a moment. For that one kiss you'll want to give everything, and if you hold back a speck you lose it. Total commitment is the technique. Then permission for wealth and splendour, as long as it stays aimed at her, and a statement of desire from the infinite to you: "Put on the wings, and arouse the coiled splendour within you: come unto me!"
+The core practice of the chapter. Go out under the night sky, burn incense, and call to the infinite with a clear heart and the "Serpent flame", your full sexual energy, raised. You will rest in it for a moment. For that one kiss you would give everything. Then the paradox: whoever gives even a particle of dust loses all in that hour. Crowley wondered whether the dust was the self, and losing all the point. Then permission for wealth and splendour, as long as it stays aimed at her, and a statement of desire from the infinite to you: "Put on the wings, and arouse the coiled splendour within you: come unto me!"
 
 Tarot: The Star, Lust
 
@@ -603,7 +603,7 @@ Because it was in him already, and he hadn't known.
 
 > for why? Because thou wast the knower, and me.
 
-You were the knower, and the knower is me. The voice is not a foreign being. It is what he is under the personality.
+You were the knower, and the knower is me. Hadit speaks as the part of Crowley that knows. He could hear that as someone else addressing him and still hear it from inside.
 
 
 ### II:14
@@ -626,7 +626,7 @@ Tarot: Adjustment
 
 > I am The Empress & the Hierophant. Thus eleven, as my bride is eleven.
 
-The Empress and The Hierophant are cards III and V, which gives the eight of the last verse. Their letters are Daleth and Vau. How that makes eleven is disputed. Eleven is Nuit's number (I:60), so the plain sense is that point and space carry the same figure.
+The Empress and The Hierophant are cards III and V, which gives the eight of the last verse. Their letters are Daleth and Vau. For the step to eleven, one of Crowley's proposals runs through the letter Cheth: its value is 8, and spelled in full it is 418, the same as Abrahadabra, the word of eleven letters. Eleven is Nuit's number (I:60), so the plain sense is that point and space carry the same figure.
 
 Tarot: The Empress, The Hierophant
 
@@ -652,7 +652,7 @@ Those people are numb. This is not a religion of the poor and sad. It is for the
 
 > Is a God to live in a dog? No! but the highest are of us. They shall rejoice, our chosen: who sorroweth is not of us.
 
-Would a god live in a dog? The highest in a person is what belongs to us. Our people rejoice. Whoever makes an identity out of grief is not with us.
+Would a god live in a dog? The highest in a person is what belongs to us. Our people rejoice. "Who sorroweth is not of us": the verse shuts the grieving out, and it is a cold line.
 
 
 ### II:20
@@ -666,7 +666,7 @@ Ours: beauty, strength, laughter, laziness that tastes good, force, fire.
 
 > We have nothing with the outcast and the unfit: let them die in their misery. For they feel not. Compassion is the vice of kings: stamp down the wretched & the weak: this is the law of the strong: this is our law and the joy of the world. Think not, o king, upon that lie: That Thou Must Die: verily thou shalt not die, but live. Now let it be understood: If the body of the King dissolve, he shall remain in pure ecstasy for ever. Nuit! Hadit! Ra-Hoor-Khuit! The Sun, Strength & Sight, Light; these are for the servants of the Star & the Snake.
 
-The hardest verse in the chapter, and it shouldn't be softened. Leave the unfit to their misery. Compassion is the vice of kings. Stamp down the wretched and the weak. This is Nietzsche with the brakes off, and Crowley said it revolted him. The reading that holds up aims it inward: starve what is weak and self-pitying in you, and understand that pity handed down from above is contempt. Then the turn: you will not die. If the body dissolves, the centre stays in ecstasy.
+The hardest verse in the chapter, and it shouldn't be softened. Leave the unfit to their misery. Compassion is the vice of kings. Stamp down the wretched and the weak. This is Nietzsche with the brakes off, and Crowley said it revolted him. It also says the outcast "feel not", which is the claim that makes abandoning them easy. The inward use that can be defended: starve what is weak and self-pitying in you, and notice when pity is contempt handed down from above. Then the turn, which is Hadit's promise and not a fact: you will not die, and if the body dissolves the centre stays in ecstasy.
 
 
 ### II:22
@@ -777,7 +777,7 @@ Do the rituals properly, with joy and beauty. A ritual done grimly doesn't work.
 
 > There are rituals of the elements and feasts of the times.
 
-Rites for the four elements, feasts for the seasons.
+Rites for the elements, feasts for the seasons.
 
 
 ### II:37
@@ -910,7 +910,7 @@ Those who shout that the book means nothing don't matter. The punctuation is you
 
 > Thou shalt obtain the order & value of the English Alphabet; thou shalt find new symbols to attribute them unto.
 
-You will work out an order and number-values for the English alphabet: a Qabalah of English. Crowley never did. People have proposed systems ever since.
+You will work out an order and number-values for the English alphabet: a Qabalah of English. Crowley tried: he assigned the English letters to the trigrams of his Liber Trigrammaton, and later doubted the result was usable. People have proposed systems ever since.
 
 
 ### II:56
@@ -931,7 +931,7 @@ Lifted from Revelation 22:11. People stay what they are.
 
 > Yea! deem not of change: ye shall be as ye are, & not other. Therefore the kings of the earth shall be Kings for ever: the slaves shall serve. There is none that shall be cast down or lifted up: all is ever as it was. Yet there are masked ones my servants: it may be that yonder beggar is a King. A King may choose his garment as he will: there is no certain test: but a beggar cannot hide his poverty.
 
-Nobody changes rank. Kings stay kings and slaves serve. As social theory this is vile. On the book's own definition a king is anyone who rules himself, and may be dressed as a beggar. A king can wear any costume. A man with nothing inside can't hide it.
+Nobody changes rank. Kings stay kings and slaves serve. As social theory this is vile. On the book's own definition a king is anyone who rules himself, and may be dressed as a beggar. A king can wear any costume. The verse admits there is "no certain test" of who is which, and passes judgment anyway.
 
 
 ### II:59
@@ -1016,8 +1016,6 @@ Afterwards: what was that? Is the word spent?
 > There is help & hope in other spells. Wisdom says: be strong! Then canst thou bear more joy. Be not animal; refine thy rapture! If thou drink, drink by the eight and ninety rules of art: if thou love, exceed by delicacy; and if thou do aught joyous, let there be subtlety therein!
 
 The method. Be strong, because then you can bear more joy. Don't rut like an animal; refine it. Drink like a connoisseur, fuck with delicacy, and put art into every pleasure. Pleasure is a discipline here.
-
-Tarot: Art
 
 
 ### II:71
@@ -1107,7 +1105,7 @@ A broken verse. Something is divided, a word is unknown, "spelling is defunct". 
 
 > Now let it be first understood that I am a god of War and of Vengeance. I shall deal hardly with them.
 
-He is a god of war and vengeance and says so first. Chapter one was love and chapter two was joy. This one is force. The book called its century: two world wars within forty years.
+He is a god of war and vengeance and says so first. Chapter one was love and chapter two was joy. This one is force. He names no date and no place. Readers after 1945 found the century in it.
 
 Tarot: The Tower
 
@@ -1158,7 +1156,7 @@ Tactics: hide, pull back, strike. Patience and timing win, not constant assault.
 
 > Get the stele of revealing itself; set it in thy secret temple — and that temple is already aright disposed — & it shall be your Kiblah for ever. It shall not fade, but miraculous colour shall come back to it day after day. Close it in locked glass for a proof to the world.
 
-Get the painted funeral tablet of Ankh-af-na-khonsu, the "Stele of Revealing", and make it the focus of your temple, your Kiblah, the direction you face. A temple needs a fixed point for attention. Crowley saw it in the Boulaq Museum in Cairo, catalogued as exhibit 666.
+Get the painted funeral tablet of Ankh-af-na-khonsu, the "Stele of Revealing", and make it the focus of your temple, your Kiblah, the direction you face. A temple needs a fixed point for attention. Crowley saw it in the Cairo museum in 1904 (he calls it the Boulak), where it carried the number 666.
 
 
 ### III:11
@@ -1214,14 +1212,14 @@ Fear nothing: not people, fate, gods, money, or being laughed at. Space is your 
 
 > Mercy let be off; damn them who pity! Kill and torture; spare not; be upon them!
 
-Battle rage: no mercy, kill, torture. The text does not soften it. Nobody in the tradition takes it as an order to hurt people, and Crowley didn't. The working reading aims it at the inner enemy: fear, self-pity, the wish to be let off.
+Battle rage: no mercy, kill, torture. The text does not soften it. Crowley's own later comment took it outwardly, as "an end to the humanitarian mawkishness" that protects "the unfit". That is eugenics, and it is his. The reading most Thelemites work with aims the verse at the inner enemy: fear, self-pity, the wish to be let off. If you use it that way, the choice is yours and not the text's.
 
 
 ### III:19
 
 > That stele they shall call the Abomination of Desolation; count well its name, & it shall be to you as 718.
 
-A number game on the tablet. Crowley got 718 from "Stele 666" written in Greek letters.
+A number game on the tablet. Crowley wrote "stele" in Greek and counted its first two letters as the single numeral 6, which makes the word 52. Add the museum number, 666, and you have 718.
 
 
 ### III:20
@@ -1423,7 +1421,7 @@ Supervise the training yourself. Turn no one away, but know the traitors. Then t
 
 > Let the Scarlet Woman beware! If pity and compassion and tenderness visit her heart; if she leave my work to toy with old sweetnesses; then shall my vengeance be known. I will slay me her child: I will alienate her heart: I will cast her out from men: as a shrinking and despised harlot shall she crawl through dusk wet streets, and die cold and an-hungered.
 
-A threat aimed at the Scarlet Woman, whoever holds the role. If she drops the work for sentiment and "old sweetnesses", she loses everything. It is cruel on the page, and Crowley used it cruelly on real women.
+A threat aimed at the Scarlet Woman, whoever holds the role. If she shows pity or tenderness, the speaker says he will kill her child, turn her heart, and leave her to die cold and hungry in the street. That is how he means to keep her in the work. It is cruel on the page, and Crowley used it cruelly on real women.
 
 
 ### III:44
@@ -1684,7 +1682,7 @@ A short note Crowley added in 1925 and signed with the name of the Egyptian prie
 
 It opens and closes with the law. In between it forbids studying the book, tells you to burn your copy after one reading, and orders that anyone who discusses it be shunned.
 
-Taken literally, this page breaks it. The working reading is the fifth line: every question is settled "each for himself", from the text. That means no official interpretation, no priesthood, and nobody whose reading you are bound to accept, this site included. The ban on discussion is a ban on turning the book into a church. It is the one defence the book has against its own prophet, who spent forty years telling people what it meant.
+Taken literally, this page breaks it. The working reading is the fifth line: every question is decided "each for himself". That means no official interpretation, no priesthood, and nobody whose reading you are bound to accept, this site included. Note what the same line keeps back: the appeal is "only" to "my writings". Crowley hands you the decision and reserves the evidence to himself. The ban on discussion stops the book becoming a church, and it also stops readers comparing notes. We compare notes anyway.
 
 Use the right-hand column as one reader's notes, and then do the work yourself.
 

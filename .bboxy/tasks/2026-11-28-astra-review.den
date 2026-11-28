@@ -1,0 +1,100 @@
+module tasks.`2026-11-28-astra-review`
+
+task AstraReview {
+  title "Independent review of every reading in Thelema, decoded (law, lies, tarot, about) against AGENTS.md and the substrate register"
+  verify $ python3 build.py
+  paths "reports/**"
+  brief """
+    # Independent review of the readings
+
+    ROLE: EXECUTOR (reviewer). Operator, 2026-11-28: "review everything we wrote using substrate, but get codex opinion". You are a second, independent reader. The readings were written by another model; do not assume they are right.
+
+    Worktree: /Users/feral/mydev/bboxs (repo bboxy450/bboxs, branch main). READ ONLY: change no file in the repository, make no commit, push nothing. Your only output is the report record.
+
+    ## Read first
+
+    1. AGENTS.md in the worktree: the rules the readings claim to follow.
+    2. The operator explicitly asked for the substrate skill on this review. Read ~/.agents/skills/substrate/references/01_operator_frame.md, 02_substrate_toolkit.md and 03_voice_register.md and review in that frame: mechanism and experience both named, adult plain register, no hedging on known facts, no ironic distance.
+
+    ## Review these, completely
+
+    - books/law.md: 220 verses plus the Comment. Blockquote = original, paragraphs = our reading.
+    - books/lies.md: chapters 0 to 91.
+    - books/tarot.md: 78 cards ("In plain words", "In a reading") and "How to read a spread".
+    - books/about.md: the front page text.
+
+    ## What to look for, in this order
+
+    1. Factual errors in the readings: dates, names, biography, gematria arithmetic (recompute every sum), Hebrew and Greek letter attributions, tarot attributions, what Crowley actually said in his own commentaries. Known unverified items: the three Crowley quotations in about.md (the definition of magick, Liber O "may or may not exist", the Goetia "portions of the human brain"); the Reuss story in Lies 36; the Eye of Horus and Blind Eye glosses in Lies 61; the masturbation reading of Lies 54; the guess in Lies 87; the four Ace meanings in tarot.md.
+    2. Errors in the reproduced original text: typos, scanning debris, wrong words, missing lines. If you can reach a reliable public-domain copy, spot-check at least Liber AL I:1-66 and ten Book of Lies chapters including 25, 36, 44, 61 and 69, and say which source you used.
+    3. Readings that break AGENTS.md: reductive "it's just X", mythology stated as literal fact, an invented solution to an unsolved riddle, a guru move left unnamed, softened vocabulary where the text is blunt, crude vocabulary where the text is not, padding, moralising.
+    4. Readings that are wrong or weak as interpretation: you would read the verse differently and can say why.
+    5. Anything you think is better than you would have written; say so briefly, so we know what to keep.
+
+    ## Output
+
+    Write reports/2026-11-28-astra-review.den with knowledge_write, then task_report. The report body must contain:
+
+    - Your overall verdict in five lines or fewer.
+    - A findings table, most severe first, at most 80 rows: ref (for example "AL II:21", "Lies 61", "Tarot: Ace of Cups", "about: Magick is a technique") | kind (fact, text, rule, reading) | what is wrong, with your evidence or source | the exact replacement text you propose. Quote the current wording you are replacing so it can be found with a text search.
+    - A short list of what you checked and found correct, and what you could not check.
+    - The model you ran on, as your harness reports it.
+
+    Evidence over confidence: where you are not sure, say "unsure" and why. Do not pad the table to reach a count.
+
+    ## Verify
+
+    python3 build.py must still exit 0 at the end (it will, since you change nothing; run it and record the real exit status). Also record the output of `git status --porcelain`, which must be empty.
+
+    Quiet: no progress messages. One task_report when done, or one message if blocked with the exact decision needed.
+
+    ## Report from seat:01M8HP2PPZ17G17AT5X1HWP25Q
+
+    The gloss at AL I:41–43 turns will into entitlement over a partner, III:18 erases Crowley’s defence of violence against real people, and the Comment omits his claim to sole interpretive authority. The report adds 52 searchable findings with replacement copy, the sourced distinction between Anthropic’s disclosed ML interventions and unproven influence on this text, and a facsimile correction for the missing sign in Lies 87. No project text was changed or removed. The build exited 0 with zero errors. Both tracked diffs were empty. The clean-status criterion remains unmet solely because the assigned task was already untracked.
+
+    ```json
+    {
+      "op_id": "01M8HPSPK5D0B89NRNXYZMM77X",
+      "commit": null,
+      "report": "[[reports/2026-11-28-astra-review.den]]",
+      "verify_result": {
+        "command": "python3 build.py",
+        "exit_code": 0,
+        "evidence": [
+          {
+            "criterion": "Build and tracked contents",
+            "reference": "law 221 entries, lies 92 chapters, tarot 78 cards (36 cited), errors 0. Four generated HTML hashes unchanged. git diff --exit-code and git diff --cached --exit-code each exited 0."
+          },
+          {
+            "criterion": "Review record",
+            "reference": "reports/2026-11-28-astra-review.den, id 01M8HPS03YPC0AQME74VS9VD7C. Fetched all three pages and checked complete body against submitted text."
+          },
+          {
+            "criterion": "Empty git status",
+            "reference": "UNMET: git status --porcelain exited 0 and printed ?? .bboxy/tasks/ before and after. Full untracked listing contains only tasks/2026-11-28-astra-review.den under .bboxy."
+          }
+        ]
+      }
+    }
+    ```
+    """
+
+  managed {
+    assignee = json"\"seat:01M8HP2PPZ17G17AT5X1HWP25Q\""
+    authorship = json"{\"kind\":\"seat\",\"process_generation\":\"1\",\"public_key\":\"fmAXqp/GEwr0pgozqX1jt0ca6MooLBv1Nf8XZkuDZJg=\",\"signer\":\"seat:01M8HP2PPZ17G17AT5X1HWP25Q\"}"
+    created = json"\"2026-11-28T18:18:28.887Z\""
+    created_by = json"\"seat:01M8FSVR6PHX4NQ2Z2R07933VM\""
+    delegated_by = json"\"seat:01M8FSVR6PHX4NQ2Z2R07933VM\""
+    id = json"\"01M8HP2K3HXYKH7EJH88RCWBS3\""
+    number = json"7"
+    report = json"{\"commit\":null,\"op_id\":\"01M8HPSPK5D0B89NRNXYZMM77X\",\"report\":\"[[reports/2026-11-28-astra-review.den]]\",\"reported_by\":\"seat:01M8HP2PPZ17G17AT5X1HWP25Q\",\"summary\":\"The gloss at AL I:41–43 turns will into entitlement over a partner, III:18 erases Crowley’s defence of violence against real people, and the Comment omits his claim to sole interpretive authority. The report adds 52 searchable findings with replacement copy, the sourced distinction between Anthropic’s disclosed ML interventions and unproven influence on this text, and a facsimile correction for the missing sign in Lies 87. No project text was changed or removed. The build exited 0 with zero errors. Both tracked diffs were empty. The clean-status criterion remains unmet solely because the assigned task was already untracked.\",\"verify_revision\":0}"
+    role = json"\"executor\""
+    status = Reported
+    swarm = json"\"01M6ABW0CX6MY0D5WGCSQ3ADTG\""
+    updated = json"\"2026-11-28T18:31:06.111Z\""
+    updated_by = json"\"seat:01M8HP2PPZ17G17AT5X1HWP25Q\""
+    verify_result = json"{\"command\":\"python3 build.py\",\"evidence\":[{\"criterion\":\"Build and tracked contents\",\"reference\":\"law 221 entries, lies 92 chapters, tarot 78 cards (36 cited), errors 0. Four generated HTML hashes unchanged. git diff --exit-code and git diff --cached --exit-code each exited 0.\"},{\"criterion\":\"Review record\",\"reference\":\"reports/2026-11-28-astra-review.den, id 01M8HPS03YPC0AQME74VS9VD7C. Fetched all three pages and checked complete body against submitted text.\"},{\"criterion\":\"Empty git status\",\"reference\":\"UNMET: git status --porcelain exited 0 and printed ?? .bboxy/tasks/ before and after. Full untracked listing contains only tasks/2026-11-28-astra-review.den under .bboxy.\"}],\"exit_code\":0}"
+    provenance = json"{\"digest\":\"sha256:dd7b8cc1b08cb5cc842577a6cf273c2528e12e44ceed0d2eb2305dedcf86a455\",\"frontmatter_digest\":\"sha256:1a5ab798c5dfa8272eb98443828fb995435f74dee7d7b9e3518bf0c8d6ed5f11\",\"signer\":\"seat:01M8HP2PPZ17G17AT5X1HWP25Q\",\"sig\":\"YynQKOW6p/DlQ+lr/1Wc4S1pvGFAfYnhYyvOT2QnL8B3Bhhttm+KsghtYv5b8OLm4Ta9l9rPKH0C/3or5llnBw==\",\"log\":\"bboxy://activity/index-2261e083b8ade60e21f65f9cac4a891d47c879e3305a0f678e6cf93945bc18a1/27\",\"event\":{\"id\":\"01M8HPSPM026KPCCHWHBXH4DB6\",\"sequence\":27,\"hash\":\"1f8f026366145f32e17864d079849d64e7218732a2a152956ce2bbc8b7e2d65d\"}}"
+    body_tail = json"\"\\n\""
+  }
+}

@@ -2,7 +2,7 @@
 
 *The deck Crowley designed and Lady Frieda Harris painted between 1938 and 1943. It is the Book of the Law drawn as 78 pictures.*
 
-The tarot is a filing system for the mind: 78 images that between them cover every kind of situation, force and person. Crowley's instruction (chapter 78 of the Book of Lies) is to study the deck until each card follows from the one before, so that you carry the whole model in your head.
+The tarot is a filing system for the mind: 78 images that between them cover every kind of situation, force and person. Crowley's instruction (chapter 78 of the Book of Lies) is to study the deck until you see how each card springs from every other, so that you carry the whole model in your head.
 
 Used for divination, the cards know nothing. You do. A spread hands you random symbols and makes you connect them to your question, which pulls out what you already half knew. That works, and it needs no spirits. Used for meditation, a card is a door: stare at it, walk into it, write down what you see.
 
@@ -14,14 +14,14 @@ Under each card are the verses and chapters on this site that point at it. If yo
 
 The meanings under "In a reading" are the traditional divinatory ones, taken from Book T, the Golden Dawn's tarot paper, which Crowley printed in The Equinox in 1912 and built the Thoth deck on. The booklet sold with the deck draws on the same tradition. They are given here in our own words.
 
-- **There are no reversed cards.** A card is strengthened or weakened by its neighbours. This is called dignity. Cards of the same suit on either side strengthen it, for good or bad. Cards of the opposing element weaken it: Wands oppose Cups, and Swords oppose Disks. Friendly elements (Wands with Swords or Disks, Cups with Swords) leave it steady. "Badly placed" in the notes below means ill-dignified.
+- **There are no reversed cards.** A card is strengthened or weakened by its neighbours. This is called dignity. Cards of the same suit on either side strengthen it, for good or bad. Cards of the opposing element weaken it: Wands oppose Cups, and Swords oppose Disks. Wands are friendly with Swords and Disks, and Swords with Cups. When the two cards flanking it oppose each other, they hardly affect it. "Badly placed" in the notes below means ill-dignified.
 - **Count the suits first.** Mostly Wands: energy, opposition, quarrel. Mostly Cups: pleasure. Mostly Swords: trouble, sadness, sickness. Mostly Disks: business, money, possessions. Mostly trumps: forces beyond your control. Mostly court cards: other people, society.
 - **Court cards are people or movements.** Queens and Princes are nearly always actual women and men in the matter. Knights can show something arriving or leaving. Princesses are opinions and ideas, for or against.
-- **Then make a story.** Lay the cards out, read them in order as one narrative about the question, and say it aloud. If the story is plainly wrong, stop and put the cards away. Book T says the same.
+- **Then make a story.** Lay the cards out, read them in order as one narrative about the question, and say it aloud. Book T has a blunt test at the start: the reader tells the questioner what they came to ask, and if that is wrong, the reading is abandoned.
 
 A simple spread to start with is three cards: what is behind the question, what it is now, and where it is heading. The full Golden Dawn method, the "Opening of the Key", runs to five separate operations and takes an evening.
 
-Nothing about the cards predicts anything. A spread works by handing you a random structure and making you fit your situation to it, and that drags half-formed knowledge into words. Treat the answer as your own judgment, clarified, and check it against the facts.
+Nothing about the cards predicts anything. A spread works by handing you a random structure and making you fit your situation to it, and that drags half-formed knowledge into words. It can also manufacture a connection that isn't there. Notice what the card made you think of and what you had to leave out to make it fit, and check both against the facts.
 
 ## The Trumps
 
@@ -46,7 +46,7 @@ Nothing about the cards predicts anything. A spread works by handing you a rando
 | The Tower | XVI | Pé | Mars | War. The House of God blown open; a form broken to free what was in it. | Ambition, fighting, war, courage. Or destruction, danger, a fall, ruin. |
 | The Star | XVII | Hé | Aquarius | Nuit pouring herself out. Space, hope, the infinite as a lover. Hé by the correction. | Hope, faith, help from where you didn't expect it. Badly placed: dreaminess, hope deceived. |
 | The Moon | XVIII | Qoph | Pisces | The dark before dawn. Illusion, dream, dread: the threshold you have to walk through. | Dissatisfaction and a change you choose. Error, lying, deception. It takes its colour from its neighbours more than most cards. |
-| The Sun | XIX | Resh | Sun | Light and freedom. Children dancing with no wall round the garden. | Glory, gain, riches. With very bad cards: arrogance, display, vanity. |
+| The Sun | XIX | Resh | Sun | Light and freedom. Two children dance outside the wall that rings the hilltop. | Glory, gain, riches. With very bad cards: arrogance, display, vanity. |
 | The Aeon | XX | Shin | Fire and Spirit | Nuit, Hadit and Ra-Hoor-Khuit in one frame. The new age arriving. Judgement in older decks. | A final decision. Judgment or sentence, a matter settled without appeal. |
 | The Universe | XXI | Tau | Saturn and Earth | The whole dance finished, which makes it a starting point. | The matter itself: the thing actually being asked about. Read it entirely by the cards around it. |
 
@@ -73,7 +73,7 @@ Nothing about the cards predicts anything. A spread works by handing you a rando
 
 | Card | Title | Rules | In plain words | In a reading |
 |---|---|---|---|---|
-| Ace of Cups | Root of Water | Water | The Grail. Love before it has an object. | Fertility, productiveness, beauty, pleasure, happiness. |
+| Ace of Cups | Root of Water | Water | The Grail. Love before it has an object. | Something can grow here: fertility, beauty, and the pleasure of watching a thing take form. |
 | Two of Cups | Love | Venus in Cancer | Two meeting. Divided for love's sake. | Love, marriage, pleasure: male and female in harmony. Badly placed: folly, waste, silly behaviour. |
 | Three of Cups | Abundance | Mercury in Cancer | Love spilling over into plenty. | Plenty, hospitality, eating and drinking, dancing, good luck, kindness. Success that comes without effort. |
 | Four of Cups | Luxury | Moon in Cancer | Comfort starting to go stale. | Pleasure nearing its end; a standstill in happiness. Kindness received, with some discomfort attached. |
