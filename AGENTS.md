@@ -44,6 +44,8 @@ Tarot: The Star, Lust        optional; names exactly as in books/tarot.md
 
 - A `Tarot:` line is for a real link: the text names the card, its letter or number, or the card was painted from the passage. No decorative tagging.
 - `python3 build.py` renders `docs/` and is the check. It must exit 0. It fails on a missing column, wrong counts or an unknown card.
+- Tarot cards carry two notes: what the card is ("In plain words") and how it reads in a spread ("In a reading"). The second comes from Book T (1912, public domain), restated. The booklet sold with the deck is in copyright: don't copy it.
+- `build.py` stamps `style.css` and `void.js` with a content hash so browsers refetch them when they change.
 - `docs/style.css` is written by hand. Themes follow the device (`prefers-color-scheme`); there is no toggle.
 
 ## Adding a work

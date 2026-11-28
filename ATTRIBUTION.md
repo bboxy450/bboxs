@@ -12,6 +12,9 @@
 | *The Book of Lies* (Liber 333) | Aleister Crowley, London: Wieland & Co., 1913. Copied from Internet Archive transcriptions (`CrowleyBookOfLies`, `liber-333-the-book-of-lies-aleister-crowley`), checked against the 1913 scan, with scanning errors corrected. | Public domain |
 | Crowley's commentary on *The Book of Lies* | First printed 1952. | Not reproduced. Facts from it are restated in our own words. |
 | Thoth Tarot card names and attributions | Aleister Crowley, *The Book of Thoth*, 1944. | Names and attributions only. The paintings by Lady Frieda Harris are in copyright and are not reproduced. |
+| Divinatory meanings on the tarot page | Book T (S. L. MacGregor Mathers, Golden Dawn), first printed by Crowley as "A Description of the Cards of the Tarot" in The Equinox I:8, 1912. Adapted from an Internet Archive transcription (`the-book-t-the-tarot`), restated in our own words. | Public domain |
+| The booklet sold with the Thoth deck | U.S. Games Systems / James Wasserman, 1978 on. | Not reproduced |
+| `docs/vendor/three.module.min.js` | three.js r170, the three.js authors. Copied from the npm package. | MIT |
 | Fonts in `docs/fonts/` | Sora (The Sora Project Authors) and EB Garamond (Georg Duffner, Octavio Pardo). Copied from Google Fonts. | SIL Open Font License 1.1 |
 | Readings, tarot notes, `AGENTS.md`, `build.py`, `docs/style.css` | Written for this project with an AI model (Claude), 2026. | CC0 1.0 |
 

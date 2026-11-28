@@ -106,7 +106,7 @@ def read_tarot():
     intro, suits, cards, cols = [], [], {}, None
     for l in (SRC / 'tarot.md').read_text(encoding='utf-8').split('\n'):
         if l.startswith('## '):
-            suits.append((l[3:], []))
+            suits.append((l[3:], [], []))
             cols = None
         elif l.startswith('|'):
             cells = [c.strip() for c in l.strip().strip('|').split('|')]
@@ -117,8 +117,8 @@ def read_tarot():
                 card['refs'] = []
                 suits[-1][1].append(card)
                 cards[card['card']] = card
-        elif not suits and not l.startswith('# '):
-            intro.append(l)
+        elif not l.startswith('# '):
+            (suits[-1][2] if suits else intro).append(l)
     return intro, suits, cards
 
 
@@ -178,18 +178,25 @@ def sigil():
         return ''.join(
             f'<line x1="{r1 * math.sin(a):.1f}" y1="{-r1 * math.cos(a):.1f}" x2="{r2 * math.sin(a):.1f}" y2="{-r2 * math.cos(a):.1f}"/>'
             for a in (2 * math.pi * i / n for i in range(n)))
-    return ('<svg class="sigil" viewBox="-212 -212 424 424" aria-hidden="true">'
+    return ('<div class="stage"><svg class="sigil" viewBox="-212 -212 424 424" fill="none" aria-hidden="true">'
             '<defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="s1"/><stop offset="1" class="s2"/></linearGradient></defs>'
             f'<g class="r78">{ticks(78, 196, 208)}<circle r="190"/></g>'
             f'<g class="r22">{ticks(22, 150, 168)}<circle r="146"/></g>'
             '<circle class="ring" r="124"/>'
             '<path class="hex" pathLength="1" d="M0-120 104 60-104-60 0 120 104-60-104 60Z"/>'
-            '<circle class="had" r="4"/></svg>')
+            '<circle class="had" r="4"/></svg></div>')
+
+
+def stamp(f):
+    """A short content hash, so browsers refetch a file when it changes."""
+    import hashlib
+    return f'{f}?v={hashlib.sha256((OUT / f).read_bytes()).hexdigest()[:10]}'
 
 
 def page(name, title, desc, main):
     nav = ''.join(f'<a href="{f}.html"{" aria-current=page" if f == name else ""}>{t}</a>'
                   for f, t in (('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
+    script = f'\n<script type="module" src="{stamp("void.js")}"></script>' if name == 'index' else ''
     doc = f'''<!doctype html>
 <html lang="en">
 {CREDIT}
@@ -205,7 +212,7 @@ def page(name, title, desc, main):
 <link rel="icon" href="{ICON}">
 <link rel="preload" href="fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="{stamp("style.css")}">{script}
 <nav class="top"><a class="home" href="index.html">{MARK}<span>Thelema, decoded</span></a><div>{nav}</div></nav>
 <main class="{name}">
 {main}
@@ -241,8 +248,11 @@ def build_book(name, cards, desc):
 
 def build_tarot(intro, suits):
     out = [f'<header class="book"><h1>The Thoth Tarot</h1>\n{prose(intro, "tarot")}\n<nav class="jump">'
-           + ''.join(f'<a href="#{slug(h)}">{html.escape(h.split(" · ")[0])}</a>' for h, _ in suits) + '</nav></header>']
-    for heading, cs in suits:
+           + ''.join(f'<a href="#{slug(h)}">{html.escape(h.split(" · ")[0])}</a>' for h, _, _ in suits) + '</nav></header>']
+    for heading, cs, text in suits:
+        if not cs:
+            out.append(f'<section class="howto" id="{slug(heading)}"><h2>{html.escape(heading)}</h2>\n{prose(text, "tarot")}</section>')
+            continue
         suit, _, rules = heading.partition(' · ')
         rules = f'<p class="of">{html.escape(rules.replace(" · ", ", ").capitalize())}</p>' if rules else ''
         out.append(f'<section class="suit" id="{slug(heading)}"><h2>{html.escape(suit)}</h2>{rules}</section>\n'
@@ -254,10 +264,11 @@ def build_tarot(intro, suits):
             refs = f'<p class="refs">{refs}</p>' if refs else ''
             out.append(f'<article class="card" id="{slug(c["card"])}"><b>{html.escape(no)}</b>'
                        f'<h3>{html.escape(c["card"])}</h3><p class="sub">{html.escape(sub)}</p>'
-                       f'<p>{inline(c["in plain words"], "tarot")}</p>{refs}</article>')
+                       f'<p>{inline(c["in plain words"], "tarot")}</p>'
+                       f'<p class="rd"><i>In a reading.</i> {inline(c["in a reading"], "tarot")}</p>{refs}</article>')
         out.append('</div>')
     page('tarot', 'The Thoth Tarot in the Book of the Law and the Book of Lies',
-         'All 78 Thoth cards in plain words, with every verse of the Book of the Law and chapter of the Book of Lies that points at them.',
+         'All 78 Thoth cards: what each means, how it reads in a spread, and every verse of the Book of the Law and chapter of the Book of Lies that points at it.',
          '\n'.join(out))
 
 
@@ -268,7 +279,7 @@ def build_index():
     rows = ''.join(f'<a class="row" href="{f}.html"><span class="rt">{t}</span><span class="rd">{d}</span><span class="rc">{n}</span></a>' for f, n, t, d in (
         ('law', '220 verses', 'The Book of the Law', 'Liber AL vel Legis, 1904. Three chapters on love, joy and force.'),
         ('lies', '92 chapters', 'The Book of Lies', 'Liber 333, 1913. Paradoxes, working rituals, sex jokes and love letters.'),
-        ('tarot', '78 cards', 'The Thoth Tarot', 'Every card in plain words, and every verse that points at it.')))
+        ('tarot', '78 cards', 'The Thoth Tarot', 'What each card means, how it reads in a spread, and every verse that points at it.')))
     main = (f'<header class="hero"><div><h1>{html.escape(title)}</h1>\n{prose(lines[1:cut])}'
             f'<p class="law">Do what thou wilt shall be the whole of the Law.</p></div>{sigil()}</header>\n'
             f'<nav class="rows">{rows}</nav>\n<div class="about">\n{prose(lines[cut:])}\n</div>')
