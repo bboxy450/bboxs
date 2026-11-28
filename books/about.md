@@ -28,4 +28,4 @@ This is not an official publication of any Thelemic order, and it is not a subst
 
 The Book of the Law was first published in 1909 and the Book of Lies in 1913. Crowley died in 1947. Both texts are in the public domain. The commentary he added to the Book of Lies was first printed in 1952 and is not reproduced here. The Thoth Tarot paintings by Lady Frieda Harris are still in copyright and are not shown.
 
-Everything new here (the plain-words readings, the tarot notes, the code and the design) is released under CC0. Copy it, fix it, translate it. If you reuse it, a credit and a link back are asked for, not required. The Markdown source is at [github.com/bboxy450/thelema-decoded](https://github.com/bboxy450/thelema-decoded).
+Everything new here (the plain-words readings, the tarot notes, the code and the design) is released under CC0. Copy it, fix it, translate it. If you reuse it, a credit and a link back are asked for, not required. The Markdown source is at [github.com/bboxy450/bboxs](https://github.com/bboxy450/bboxs).

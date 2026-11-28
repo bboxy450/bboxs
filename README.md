@@ -2,7 +2,7 @@
 
 Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete, with a plain-words reading beside every verse and the Thoth Tarot tied in.
 
-**Read it: https://bboxy450.github.io/thelema-decoded/**
+**Read it: https://bboxy450.github.io/bboxs/**
 
 ## What is here
 

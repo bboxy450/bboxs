@@ -1,8 +1,8 @@
 # Attribution
 
 **Project:** Thelema, decoded
-**Canonical URL:** https://github.com/bboxy450/thelema-decoded
-**Site:** https://bboxy450.github.io/thelema-decoded/
+**Canonical URL:** https://github.com/bboxy450/bboxs
+**Site:** https://bboxy450.github.io/bboxs/
 
 ## Origins
 
@@ -21,7 +21,7 @@ Two small departures from the 1913 pages of *The Book of Lies*: the endnotes are
 This project was generated with an AI model and says so. The policy:
 
 1. Keep origin notices. If you copy a file, keep its header.
-2. Credit reuse accurately, as one of: "Copied from", "Adapted from", "Translated from", or "Inspired by" Thelema, decoded (https://github.com/bboxy450/thelema-decoded).
+2. Credit reuse accurately, as one of: "Copied from", "Adapted from", "Translated from", or "Inspired by" Thelema, decoded (https://github.com/bboxy450/bboxs).
 3. The licence is CC0, so the credit is a request and not a condition.
 
 Slop respectfully. Keep the credit attached.

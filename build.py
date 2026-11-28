@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-# Thelema, decoded: https://github.com/bboxy450/thelema-decoded
+# Thelema, decoded: https://github.com/bboxy450/bboxs
 # Builds docs/*.html from books/*.md. No dependencies. Run: python3 build.py
 # Released under CC0. If you reuse this, please keep a credit and a link:
-# https://github.com/bboxy450/thelema-decoded/blob/main/ATTRIBUTION.md
+# https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md
 """
 The whole site is four Markdown files and this script.
 
@@ -24,7 +24,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'books', ROOT / 'docs'
-REPO = 'https://github.com/bboxy450/thelema-decoded'
+REPO = 'https://github.com/bboxy450/bboxs'
 CREDIT = ('<!-- Thelema, decoded. Source and credit: ' + REPO +
           '/blob/main/ATTRIBUTION.md. CC0; a credit and link back are asked for. -->')
 errors = []
