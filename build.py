@@ -148,15 +148,15 @@ def entry_html(e, page, cards):
     body = prose(e['body'], page)
     if not e['quote'] or not body:
         errors.append(f'{page} {head}: needs both the original and the reading')
-    chips = ''
+    chips = []
     for c in e['cards']:
         if c not in cards:
             errors.append(f'{page} {head}: unknown card "{c}"')
             continue
         cards[c]['refs'].append((f'{page}.html#{ident}', label))
-        chips += f'<a href="tarot.html#{slug(c)}">{html.escape(c)}</a>'
+        chips.append(f'<a href="tarot.html#{slug(c)}">{html.escape(c)}</a>')
     if chips:
-        body += f'\n<p class="t">{chips}</p>'
+        body += f'\n<p class="t">Tarot: {", ".join(chips)}</p>'
     t = f'<h3>{inline(title)}</h3>' if title else ''
     return (f'<article class="v" id="{ident}">\n<header><a class="n" href="#{ident}">{num}</a>{t}</header>\n'
             f'<div class="o">\n{quote_html(e["quote"])}\n</div>\n<div class="d">\n{body}\n</div>\n</article>')
@@ -260,7 +260,7 @@ def build_tarot(intro, suits):
         for c in cs:
             no = c.get('no.') or c['card'].split(' ')[0]
             sub = ', '.join(x for x in (c.get('title'), c.get('letter'), c.get('rules')) if x)
-            refs = ''.join(f'<a href="{h}">{html.escape(l)}</a>' for h, l in c['refs'])
+            refs = ', '.join(f'<a href="{h}">{html.escape(l)}</a>' for h, l in c['refs'])
             refs = f'<p class="refs">{refs}</p>' if refs else ''
             out.append(f'<article class="card" id="{slug(c["card"])}"><b>{html.escape(no)}</b>'
                        f'<h3>{html.escape(c["card"])}</h3><p class="sub">{html.escape(sub)}</p>'

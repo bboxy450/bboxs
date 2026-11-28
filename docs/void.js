@@ -9,7 +9,7 @@
 //   - the tunnel: thirty rings for the thirty Aethyrs of the Enochian system,
 //     named as in The Vision and the Voice, falling past you from TEX to LIL.
 //     ZAX, the tenth, is the Abyss, and is red;
-//   - the spirits: wisps that orbit the seal and leave trails.
+//   - the spirits: seven wisps that orbit the seal and leave trails.
 // Colours follow the page theme. With reduced motion it draws one still frame.
 // Without WebGL the static SVG sigil underneath stays visible.
 import * as THREE from './vendor/three.module.min.js';
@@ -68,8 +68,8 @@ function start() {
   layer(0.02, new THREE.LineLoop(ring(1), lineMat('uv', 0.9)), new THREE.LineLoop(ring(0.9), lineMat('uv', 0.6)),
     new THREE.LineSegments(ticks(40, 0.9, 1), lineMat('uv', 0.55)));
   layer(-0.035, new THREE.LineLoop(star(7, 1, 0.9), lineMat('gold', 0.75)), new THREE.LineLoop(star(7, 3, 0.9), lineMat('gold', 0.55)));
-  layer(0.05, new THREE.LineLoop(star(7, 2, 0.62), lineMat('blue', 0.55)), new THREE.LineLoop(star(7, 1, 0.5), lineMat('uv', 0.8)));
-  layer(-0.08, new THREE.LineLoop(star(5, 2, 0.46), lineMat('green', 0.7)), new THREE.LineLoop(ring(0.3, 64), lineMat('uv', 0.5)));
+  layer(0.05, new THREE.LineLoop(star(7, 1, 0.5), lineMat('uv', 0.8)));
+  layer(-0.08, new THREE.LineLoop(star(5, 2, 0.46), lineMat('uv', 0.6)));
   const hex = [[0, 1], [0.866, -0.5], [-0.866, 0.5], [0, -1], [0.866, 0.5], [-0.866, -0.5]].map(([x, y]) => new THREE.Vector3(x * 0.26, y * 0.26, 0));
   layer(0.12, new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(hex), lineMat('gold', 1)));
   const had = glow('red', 0.22);
@@ -97,7 +97,7 @@ function start() {
 
   // ---- the spirits
   const TRAIL = 80;
-  const spirits = ['uv', 'gold', 'green', 'blue', 'red', 'uv', 'gold', 'blue', 'uv', 'green', 'gold', 'uv'].map((name, i) => {
+  const spirits = ['uv', 'gold', 'uv', 'red', 'gold', 'uv', 'gold'].map((name, i) => {
     const pos = new Float32Array(TRAIL * 3), col = new Float32Array(TRAIL * 4);
     const geo = new THREE.BufferGeometry();
     geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
@@ -158,7 +158,7 @@ function start() {
       const z = ((g.userData.i * GAP + t * 0.22) % DEPTH + DEPTH) % DEPTH;
       g.position.z = 2.2 - z; g.rotation.z = g.userData.i * 0.4 + t * 0.03 * (g.userData.i % 2 ? 1 : -1);
       const fade = Math.min(1, z / 1.6) * Math.pow(1 - z / DEPTH, 1.4);
-      g.userData.line.material.opacity = 0.55 * fade * pal.k;
+      g.userData.line.material.opacity = 0.32 * fade * pal.k;
       g.userData.text.material.opacity = 0.9 * fade * pal.k;
     });
     spirits.forEach(s => {
