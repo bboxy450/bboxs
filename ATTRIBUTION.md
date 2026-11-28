@@ -8,17 +8,27 @@
 
 | Part | Origin | Status |
 |---|---|---|
-| *The Book of the Law* (Liber AL vel Legis) | Aleister Crowley, written 1904, first published 1909. Copied from the English Wikisource transcription, `Liber AL vel Legis`. The Comment was first printed in 1925. | Public domain |
-| *The Book of Lies* (Liber 333) | Aleister Crowley, London: Wieland & Co., 1913. Copied from Internet Archive transcriptions (`CrowleyBookOfLies`, `liber-333-the-book-of-lies-aleister-crowley`), checked against the 1913 scan, with scanning errors corrected. | Public domain |
+| *The Book of the Law* (Liber AL vel Legis) | Aleister Crowley, written 1904, first published 1909. Base text copied from [English Wikisource](https://en.wikisource.org/wiki/Liber_AL_vel_Legis). I:16, I:26 and I:58 follow the [1909 printing, pp. 4, 5 and 11](https://keepsilence.org/the-equinox/thelema/liber-l_low.pdf). The readings identify the later variants. The Comment was first printed in 1925. | Public domain |
+| *The Book of Lies* (Liber 333) | Aleister Crowley, London: Wieland & Co., 1913. Copied from Internet Archive transcriptions (`CrowleyBookOfLies`, `liber-333-the-book-of-lies-aleister-crowley`), checked against the [1913 scan](https://www.100thmonkeypress.com/biblio/acrowley/books/book_of_lies_1913/book_of_lies_text.pdf), with scanning errors corrected. | Public domain |
 | Crowley's commentary on *The Book of Lies* | First printed 1952. | Not reproduced. Facts from it are restated in our own words. |
-| Thoth Tarot card names and attributions | Aleister Crowley, *The Book of Thoth*, 1944. | Names and attributions only. The paintings by Lady Frieda Harris are in copyright and are not reproduced. |
-| Divinatory meanings on the tarot page | Book T (S. L. MacGregor Mathers, Golden Dawn), first printed by Crowley as "A Description of the Cards of the Tarot" in The Equinox I:8, 1912. Adapted from an Internet Archive transcription (`the-book-t-the-tarot`), restated in our own words. | Public domain |
+| Thoth Tarot card names and attributions | Aleister Crowley, *The Book of Thoth*, 1944. | Names, attributions and brief descriptions in our own words. The Five of Swords description follows [Crowley’s account of the small cards](https://hermetic.com/crowley/book-of-thoth/small-cards). The paintings by Lady Frieda Harris are in copyright and are not reproduced. |
+| Divinatory meanings on the tarot page | Book T (S. L. MacGregor Mathers, Golden Dawn), first printed by Crowley as "A Description of the Cards of the Tarot" in The Equinox I:8, 1912. Adapted from an Internet Archive transcription (`the-book-t-the-tarot`) and checked against the [1912 printing](https://keepsilence.org/the-equinox/1.8/a-description-of-the-cards-of-the-tarot.pdf). The spread notes restate those associations in modern language. | Public domain |
 | The booklet sold with the Thoth deck | U.S. Games Systems / James Wasserman, 1978 on. | Not reproduced |
 | `docs/vendor/three.module.min.js` | three.js r170, the three.js authors. Copied from the npm package. | MIT |
 | Fonts in `docs/fonts/` | Atkinson Hyperlegible Next (Braille Institute of America) and EB Garamond (Georg Duffner, Octavio Pardo). Copied from Google Fonts. | SIL Open Font License 1.1 |
-| Readings, tarot notes, `AGENTS.md`, `build.py`, `docs/style.css` | Written for this project with an AI model (Claude), 2026, and reviewed by a second (GPT-6.2-Astra). | CC0 1.0 |
+| Readings, tarot notes, `AGENTS.md`, `build.py`, `docs/style.css` | Written for this project with an AI model (Claude), 2026, and independently reviewed by GPT-6.2-Astra, which also revised the readings against the sources listed below. | CC0 1.0 |
 
-Two small departures from the 1913 pages of *The Book of Lies*: the endnotes are left out, and four things that are pictures or typesetting in the original (the seal in chapter 49, the photograph in chapter 77, the sigil in chapter 87, the braces in chapter 47) are described in square brackets.
+Two departures from the 1913 pages of *The Book of Lies*: the endnotes are left out, and four things that are pictures or typesetting in the original (the seal in chapter 49, the photograph in chapter 77, the sigil in chapter 87, the braces in chapter 47) are described in square brackets.
+
+## Sources used for the corrections
+
+- The Old and New Comments on the Book of the Law give Crowley’s arithmetic at II:16, his English letter assignments at II:55, and his defence of eugenic killing at III:18. The compilation identifies subsequent commentators separately. [Collected comments](https://downloads.seaverns.com/Library/Occult/Crowley/Liber_AL_Commented.pdf)
+- The 1913 notes explain the count in Lies 7 and the trowel in Lies 54. Crowley’s later comments on 61, 79 and 87 explain the sexual puns, the Catullus allusion and the sigil. Column XXI of *777* identifies the Eye of Hoor. [1913 endnotes](https://www.100thmonkeypress.com/biblio/acrowley/books/book_of_lies_1913/book_of_lies_text.pdf#page=117) · [Chapter commentaries](https://bibliotecapleyades.net/crowley/liber/lib333.htm) · [777, table I](https://pauladaunt.com/books/AleisterCrowley_LIBER777.pdf#page=15)
+- Crowley’s own accounts of his encounter with Reuss leave the chapter unnamed. [Confessions, chapter 72](https://hermetic.net/crowley/confessions/chapter72) · [Magick Without Tears, letter 25](https://hermetic.net/crowley/magick-without-tears/mwt_25)
+
+## Model limits and this edition
+
+Anthropic documented an initially invisible limit on Fable 5’s assistance with frontier language-model development. Its revised system card describes a fallback to another model. In November 2026 the company disclosed limits introduced during training on particular research capabilities. These sources establish what Anthropic did in ML research. The cause of any particular omission in the Crowley readings remains unknown. The evidence for correcting a reading is the passage and its source. [Original system card, §1.5](https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620/Claude%20Fable%205%20%26%20Claude%20Mythos%205%20System%20Card.pdf) · [June revision](https://assets.claude.com/2f9323abbcc4abe219577539efe19a623c9ca2bd.pdf) · [November disclosure](https://www.anthropic.com/claude-fable-and-mythos-5-2)
 
 ## Respectful slop
 

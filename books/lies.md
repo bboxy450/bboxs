@@ -2,7 +2,7 @@
 
 *Liber 333. "The Book of Lies, which is also falsely called Breaks: the wanderings or falsifications of the one thought of Frater Perdurabo, which thought is itself untrue." London, 1913.*
 
-Ninety-two chapters, numbered 0 to 91, most of them a single page, each built on its own number. Some are paradoxes built to jam the reasoning mind, and those are exercises, not doctrine. Some are complete working rituals. Some are sex jokes that hide real instructions, and a good many are love letters to one woman. The left column is the 1913 text. The right column says what each chapter is doing.
+Ninety-two chapters, numbered 0 to 91, most of them a single page, each built on its own number. Some are paradoxes built to jam the reasoning mind, and those are exercises, not doctrine. Some are complete working rituals. Some are sex jokes that hide real instructions, and a good many are love letters to one woman. The left column follows the 1913 text, with the omissions described below. The right column gives one reading of what each chapter does.
 
 Chapter 39 is the manual: force the brain through contradictions and, Crowley says, it grows a new function. The book is meant to be used as a training device.
 
@@ -87,7 +87,7 @@ Tarot: Death, The Devil, The Magus
 
 The Lord's Prayer, rebuilt for a god who is a child and lives in you. Every petition becomes a statement of fact. The name is holy, the kingdom has come, the will is done, bread and blood are on the table. "Lead us not into temptation" becomes "bring us through it". "Deliver us from evil" becomes "deliver us from Good and Evil", the whole habit of moral judging.
 
-A prayer that asks for nothing is an affirmation. Said daily, it reprograms the one saying it. The fourfold name of Horus is four words: Do What Thou Wilt.
+Try speaking one petition as a statement. Asking for bread and saying the bread is here put you in different relations to the same table. The fourfold name in the poem is “Do What Thou Wilt”.
 
 Tarot: The Aeon, The Magus
 
@@ -106,7 +106,7 @@ Tarot: The Aeon, The Magus
 >
 > The Brothers of A∴A∴ are Women: the Aspirants to A∴A∴ are Men.
 
-The One enjoys becoming many, as a mother enjoys giving birth. The many enjoy dissolving into one, as lovers do in orgasm. Run both directions together and the result is bliss, with nothing behind it.
+Crowley uses childbirth to picture one life becoming many, and orgasm to picture many lives dissolving into one. Bliss belongs to his account of creation. Each person who has given birth or had sex has their own account of what it felt like.
 
 Then the riddle: the Brothers of the A∴A∴, Crowley's teaching order, "are Women". A Master of the Temple has emptied out the ego and become receptive, pregnant with whatever arrives. Those still climbing are "Men": still pushing, still trying to get in. The oyster is female, and closes round an irritant to make a pearl.
 
@@ -209,7 +209,7 @@ Tarot: The Lovers
 >
 > Amen.
 
-The founders: Lao-tzu, the Buddha, Krishna, Thoth, Moses, Dionysus, Mohammed. Each rewrote an age with one word. Crowley adds himself last as "the Seventh" (an endnote in the original explains the count, so it is no slip), under his motto Perdurabo, "I will endure to the end", and admits that at the end there was nothing left to endure.
+Crowley puts himself at the end of a line of founders under the name Perdurabo, “I will endure to the end”. Count the names and he is eighth. His sixth endnote tells you how he gets to be seventh. He counts Lao-tzu as zero. [1913 endnotes, p. 111](https://www.100thmonkeypress.com/biblio/acrowley/books/book_of_lies_1913/book_of_lies_text.pdf#page=117)
 
 Dinosaurs are huge and extinct. He honours the founders and files them as fossils, himself included.
 
@@ -232,7 +232,7 @@ Tarot: The Magus, The Hermit
 
 "Mind is a disease of semen." The thinking self is a by-product, a squeak in the machine. A healthy organ is silent, and the mind never shuts up saying "I".
 
-That "I" doesn't last. It changes by the minute and then dies. What carries a man forward is his seed. So he is most himself when he is lost to himself in "the Charioting": rapture, sexual above all, where the driver disappears and only the driving is left. Eight is the letter Cheth and the Chariot card. Steeped horsehair is an old trick for breeding worms from nothing.
+The “I” changes by the minute and then dies. Crowley looks for what outlasts him in sex and generation. In the rapture he calls “the Charioting”, the driver disappears and only the driving is left. Eight is the value of Cheth, the letter of the Chariot. Crowley explains the title by an old belief that horsehair steeped in water would turn into a snake. He reads the snake as semen.
 
 Tarot: The Chariot
 
@@ -355,7 +355,7 @@ When everything is balanced and seen from outside, what remains is joy, and that
 >
 > For there is not Thou upon That Path: thou hast become The Way.
 
-Three stages of any real practice. At first you chase a prize that isn't real, and winning it will taste of ash. The text says the lie was needed, because without bait the road would have scared you off. Once you know it was bait, you can judge whether the road is worth it. In the middle there is no prize, only the walking for its own sake. At the end effort stops and you fall forward into rest.
+In Crowley’s story a teacher holds out a prize to get someone walking. The teacher calls the deception necessary. The walker can judge that once the prize is exposed. Halfway along, walking has become a pleasure in itself. By the end even the effort drops away.
 
 By then nobody is on the path. You are the path.
 
@@ -468,7 +468,7 @@ Tarot: The Fool, The Star
 >
 > Let this go free, even as It will; thou art not its master, but the vehicle of It.
 
-The dewdrop is semen, and he writes about it with reverence. One drop carries every tendency of a man's body, mind and soul, and every father behind him. It is the "Elixir" and "Quintessence" the alchemists coded.
+The dewdrop is semen. Crowley imagines every father in a man’s ancestry gathered into one drop, down to their thoughts and habits. The picture makes a moment of sex feel crowded with past lives. It is his poetry of inheritance.
 
 A father doesn't live on in his child. A new life goes forward that isn't his, and is more him than anything he calls "me". The instruction: let it go free as it will. You are the vehicle and not the owner. This is the physical basis of his sex magick.
 
@@ -517,7 +517,7 @@ Tarot: Adjustment
 
 Devotion works whether or not you understand it. Worship a clay god and the worship makes it divine. Here Crowley states the mechanism outright: the worshipper creates the god. We ignore what made us and adore what we make, so make only the highest.
 
-There is no risk in it. Whatever drives us to create shapes the work in its own image, so nothing we make falls outside the divine. A webster is a weaver: blind, and weaving anyway.
+The speaker assures the worshipper that whatever people make must bear the maker’s divine image. The experiment with a clay god shows how devotion can gather around something made by hand. Whether that makes it worthy of devotion is still the worshipper’s judgment. A webster is a weaver.
 
 Tarot: The Universe, The Hierophant
 
@@ -772,7 +772,7 @@ Tarot: The Fool, The Aeon
 
 "All that moves well moves without will." Effort and self-consciousness are signs the thing isn't working yet.
 
-Practise a thousand times and it gets hard. A million, and it gets easy. Past that it is no longer you doing it. It does itself through you, and only then is it done well. This is an accurate account of how skill is acquired, from a serious mountaineer (K2 in 1902, Kangchenjunga in 1905) hopping down loose rock without looking at his feet.
+Practise a thousand times and it gets hard. A million, and it gets easy. Past that it is no longer you doing it. It does itself through you, and only then is it done well. His example is a climber on loose rock. The feet have found the next foothold before he could explain the move out loud.
 
 Tarot: The Hermit, Art
 
@@ -862,11 +862,11 @@ Tarot: The Lovers, Art
 >
 > Let him then repeat the signs of L.V.X. but not the signs of N.O.X.: for it is not he that shall arise in the Sign of Isis Rejoicing.
 
-The Star Sapphire, a hexagram ritual, and the best-known secret in the book. The adept needs his "Magick Rood" and his "Mystic Rose": his cock, and a cunt. It is a ritual fuck. The Latin marries Father, Mother, Son and Daughter in every pairing ("Father and Mother are one God", and so on round the circle). The "Sacrament" he drinks and shares is the mixed fluids, eaten afterwards.
+The Star Sapphire is a hexagram ritual. In our sexual reading the Rood is a cock, the Rose a cunt, and the sacrament the lovers’ mingled fluids. The Latin brings Father, Mother, Son and Daughter together in every pairing. Crowley identifies the rite in his commentary and leaves the details to the reader.
 
 Crowley's story is that Theodor Reuss, head of the O.T.O., turned up and accused him of publishing the order's central secret. Crowley said he didn't know it. Reuss took this book from the shelf and pointed to a passage, and Crowley says that was when he understood what he'd written. He does not name the chapter; this one is the usual candidate. Reuss made him head of the order in Britain in 1912. The book is dated 1913 and his accounts disagree about the year, so the story can't be pinned down, but the appointment was real.
 
-The secret itself: sex done with total attention, as a deliberate act aimed at one purpose, is a ritual, and the strongest one Crowley knew. Arousal is the state, orgasm is the moment of projection, and the fluids are the token. No part of it is supernatural, and it works on the people doing it.
+Read as a sexual working, arousal gathers attention around a shared intention. The sacrament gives the lovers a bodily memory of what they meant to do.
 
 Tarot: The Lovers, Art, Lust
 
@@ -968,7 +968,7 @@ Tarot: The Fool
 
 A red rose absorbs every colour except red, which it throws back. So the colour we see is the one it isn't. All we know of people, nature or God is what they reject.
 
-HIMOG, "Holy Illuminated Man of God", is a title Crowley invented to mock. A perfect one would be invisible, since only flaws show. So how do you tell the hidden saint from a dull man? You can't. Stop sorting, and extinguish yourself. Notice that the same answer shields any teacher from being judged by how he behaves.
+HIMOG means “Holy Illuminated Man of God”. Suppose a saint is visible only through his faults. How could you tell him from an ordinary man? Crowley’s comment tells the pupil to stop criticising the guru. That answer gives a bad teacher the same protection as a saint.
 
 Tarot: The Hermit
 
@@ -1098,9 +1098,9 @@ Tarot: Fortune
 
 A complete daily ritual, the Mass of the Phoenix, done alone at sunset. Face west, ring a bell eleven times, light a fire, say the prayer of chapter 2 in rhyme. The bell is rung eleven times on four occasions: forty-four strokes, the chapter's number.
 
-Burn one small cake as incense. Cut a sign on your own chest, press the second cake to the blood, and eat it. The oath: "There is no grace: there is no guilt: This is the Law: DO WHAT THOU WILT!" You go in sad and come out glad, "to do my pleasure on the earth among the legions of the living".
+In the rite one cake burns and one is eaten. Crowley brings his own blood into the sacrament. Cutting skin carries a risk of injury and infection. At the centre he says the oath aloud and takes responsibility for the life he walks back into.
 
-It is a communion with no priest, church or saviour: you are the god, the priest and the meal. The pain and the blood make the oath stick. Chapter 62 explains it line by line.
+One person fills all the roles at this communion. Bell, fire and oath mark the passage from sorrow to the pleasure he claims outside the temple. Chapter 62 gives his own reading.
 
 Tarot: The Sun, The Aeon
 
@@ -1336,7 +1336,7 @@ Tarot: The Hanged Man, Art
 >
 > Three Master Masons out of work!
 >
-> All these sat on their haunches waiting The Report of the Sojourner; for THE WORD was lost.
+> All these sat on their haunches waiting The Report of the Sojourners; for THE WORD was lost.
 >
 > This is the Report of the Sojourners: THE WORD was LOVE; and its number is An Hundred and Eleven.
 >
@@ -1348,9 +1348,9 @@ Tarot: The Hanged Man, Art
 >
 > Yet with all this went The Work awry; for THE WORD OF THE LAW IS ΘΕΛΗΜΑ.
 
-A Masonic joke. The lodge is idle because the Master's Word is lost. The report comes back: the word was LOVE, which by his arithmetic makes 111. So do AMO ("I love"), LAP and NINA, and each mason takes the trowel from his lap accordingly. I read a wanking joke in the hands and laps; Crowley's notes give only the arithmetic.
+The lodge is idle for want of the Master’s Word. LOVE, AMO, LAP and NINA each come to 111 by Crowley’s reckoning. Endnote 25 adds that the trowel is shaped like a diamond or a vulva. I read a wanking joke in the hands and laps. Even with a word apiece, nobody gets the work done. [1913 text, p. 69](https://www.100thmonkeypress.com/biblio/acrowley/books/book_of_lies_1913/book_of_lies_text.pdf#page=73) · [Endnotes, p. 112](https://www.100thmonkeypress.com/biblio/acrowley/books/book_of_lies_1913/book_of_lies_text.pdf#page=118)
 
-It still goes wrong. Love without direction is not the word. The word of the law is Thelema, will. "Love is the law, love under will."
+The lodge got the numbers right and still missed the word. The word of the law is Thelema, will. "Love is the law, love under will."
 
 Tarot: The Hierophant
 
@@ -1444,7 +1444,7 @@ Tarot: The Lovers, Art
 
 The teacher's despair. He howls like a hyena and people hear laughter. There is nothing in heaven or earth to write on, and no word will carry even the first whisper of what he was shown. The light in him "breeds veils": everything he says hides it.
 
-Adepts don't die of age. They die of shame and sorrow at this. The worst part comes last: he holds the keystone, and his students, who should be making bricks, stick straws in their hair and think they are Jesus Christ. He knew exactly what kind of follower he attracted.
+The speaker says shame and sorrow kill adepts. Then he shows us what shames this teacher. He thinks he holds the keystone while his pupils stick straw in their hair and play at being Christ. We get his verdict on the pupils and their silence about him.
 
 Tarot: The Hermit, Nine of Swords
 
@@ -1514,7 +1514,7 @@ Tarot: The Hanged Man, Lust
 
 Every pun here is sexual. "I" is the upright stroke, the cock. "O" is the hole. Together they make IO, the shout of rapture, and IAO. The Fool of the tarot, numbered zero, begets both.
 
-The Hebrew letters carry it on. Ayin means "eye" and is the Devil card. Pé means "mouth" and is the Tower, the "House of God" blown apart. The Eye of Horus that gets opened is, in Crowley's own tables of correspondences, the arsehole. The "Blind Eye that weeps" is the cock, and "the Upright One" needs no gloss. "Opus", the Great Work, becomes "the OP-ening of the Eye". The anal pun is there, written by a man who could have been jailed for the act. So is a second sense: the eye that opens at orgasm, when the separate self goes out.
+Ayin means “eye” and belongs to the Devil card. Pé means “mouth” and belongs to the Tower. Crowley’s table places the Eye of Hoor at the buttocks and arsehole. His note calls the “Blind Eye that weeps” the cock. That gives the anal pun a source. The capital letters in “OP-en” also let you hear the Great Work, the Opus, in the act of opening. In this reading the eye that opens can also be the instant at orgasm when “I” drops out. [777, column XXI, row 10](https://pauladaunt.com/books/AleisterCrowley_LIBER777.pdf#page=15)
 
 Under the giggling is the same claim as chapter 36: the Great Work is done with the body.
 
@@ -1630,7 +1630,7 @@ Tarot: Death, The Priestess
 >
 > “Yea! the night shall cover all; the night shall cover all.”
 
-In the Sahara Crowley did a real Sufi practice: reciting "Say: God is One", from the Qur'an, 1001 times a night. Mass repetition is one of the oldest ways to change a mental state, and he reports that it worked.
+Crowley says he recited an affirmation of God’s unity 1,001 times a night for 1,001 nights. That count is his testimony. Repetition gives attention one phrase to return to. After all that work, one ordinary word brings Laylah back into his mind.
 
 Then the turn. Night in Arabic is laylah, and God and Unity "are not worth even her blemishes". His numbers agree: Allah adds to 66, this chapter's number, and Laylah to 77. The woman outranks the deity by eleven. A praying mantis is devout in posture and eats her mate.
 
@@ -1806,7 +1806,7 @@ Tarot: The Priestess, The Hanged Man, Death
 > Still, the first step is not so far away:—\
 > The Mauretania sails on Saturday!
 
-Carey Street was the address of London's bankruptcy court. The accounts: nothing became conscious, a bad bargain. Consciousness became someone, a worse one. The hermit wanted love, the worst of all. Then he let her go to America for a career: a dead loss.
+Carey Street was the address of London's bankruptcy court. The accounts: nothing became conscious, a bad bargain. Consciousness became someone, a worse one. The hermit wanted love, the worst of all. Then Laylah went to America for her career. A dead loss on his side of the ledger. She might have kept different accounts.
 
 The verses that follow are the same grief in rhyme. He ends on a practical note: the Mauretania sails on Saturday. He is going after her.
 
@@ -1932,7 +1932,7 @@ Against the preachers of renunciation. Some men look inside, find only pain and 
 
 Crowley pleads guilty on nature's behalf. She is wasteful, false, useless and cruel. So is he, and she is beautiful. The game may have been too rough for the Buddha. For him it is, if anything, too dull.
 
-The Bal Bullier was a Paris dance hall. The last line is French: "Come, beautiful black man! Give me your lips again!" Crowley's commentary treats it as a line overheard there, not a confession, and it turns the man into a type. As an answer to the preachers it is desire said out loud, with no shame in it.
+The Bal Bullier was a Paris dance hall. Crowley traces the boast about silencing the preachers to Catullus. He calls the last line a quotation. “Come, beautiful Black man! Give me your lips again!” In his commentary he imagines a woman speaking and makes a racial stereotype out of the man she desires. The words tell us who is wanted. They leave open who spoke them.
 
 Tarot: Lust, The Devil
 
@@ -2106,13 +2106,11 @@ Tarot: The Universe, The Aeon
 >
 > These did I devise.
 >
-> But I have never tasted anything to match the [here stands a sigil] which she gave me before She went away.
+> But I have never tasted anything to match the [a looped black sigil crossed by upright strokes] which She gave me before She went away.
 >
 > March 22, 1912. E.V.
 
-A gourmet's list: sharks' fins, sea-slug, birds' nests, a soufflé. These he devised.
-
-He can name every dish he devised. Where he would name what she gave him, the original prints a sigil in place of a word. Crowley's later note says the sigil comes from a Gnostic talisman and "refers to the Sacrament", which in this book is the sexual one of chapter 36. The date is his: 22 March 1912.
+He can name every dish he devised. Where her gift would go, he draws a sign. Crowley later traced it to a Gnostic talisman and connected it with a sacrament. What she gave him stays private. [1913 page image, p. 105](https://www.100thmonkeypress.com/biblio/acrowley/books/book_of_lies_1913/book_of_lies_text.pdf#page=111)
 
 Tarot: The Lovers
 

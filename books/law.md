@@ -2,7 +2,7 @@
 
 *Liber AL vel Legis. Written down by Aleister Crowley in Cairo on 8, 9 and 10 April 1904, and first published in 1909.*
 
-Three short chapters, three speakers, 220 verses. The left column is the text as published. The right column says what it means and what it is for.
+Three speakers, 220 verses and Crowley’s later Comment. The left column follows the editions named in the source notes. The right column gives our reading.
 
 Read the three gods as three parts of you: what you can experience, the one who experiences, and the will that acts. Crowley taught that it does not matter whether such beings exist, only what happens when you work with them. Where a verse is a riddle nobody has solved, the right column says so.
 
@@ -46,7 +46,7 @@ No ranking. Each person is complete and unlimited, so comparing two of them is m
 
 > Help me, o warrior lord of Thebes, in my unveiling before the Children of men!
 
-Space asks to be made visible to people. The "warrior lord of Thebes" is Ankh-af-na-khonsu, a Theban priest of about 725 BCE whose painted funeral tablet Crowley had just seen in a Cairo museum. He adopted the priest as a past self. It is a role he put on, and it worked.
+Space asks to be made visible to people. The "warrior lord of Thebes" is Ankh-af-na-khonsu, a Theban priest of about 725 BCE whose painted funeral tablet Crowley had just seen in a Cairo museum. Crowley identified himself with the dead priest. Taking the part gives him someone to speak as when he addresses Nuit.
 
 
 ### I:6
@@ -60,14 +60,14 @@ Be my centre and my voice. The infinite needs a point to be seen from and a mout
 
 > Behold! it is revealed by Aiwass the minister of Hoor-paar-kraat.
 
-The source names itself: Aiwass. Crowley took dictation for an hour a day on 8, 9 and 10 April 1904, after weeks of invocation. He insisted for life that Aiwass was an intelligence outside him, and he also taught that such beings are parts of the brain. Both descriptions fit what happened: a voice that was not his everyday self said things he didn't want to write. Hoor-paar-kraat is Horus as the silent child, the part of you that doesn't speak.
+Crowley said he heard Aiwass dictate for an hour on each of three afternoons in Cairo. He came to regard the voice as an independent intelligence. From inside the experience, a voice can surprise you or say something you resist writing. Hoor-paar-kraat is Horus as the silent child. Here the speaker calls himself that child’s messenger.
 
 
 ### I:8
 
 > The Khabs is in the Khu, not the Khu in the Khabs.
 
-Khabs is the star, the core. Khu is the body-and-personality it wears. The light is inside the costume, not the other way round. The claim is that you are not a body that owns a soul. You are the light, wearing a person. Try it as a stance and see what changes.
+Try Crowley’s picture from the inside. The Khabs is the star you see from. The Khu is the shape your life takes around it.
 
 
 ### I:9
@@ -130,9 +130,9 @@ Tarot: Lust
 
 ### I:16
 
-> For he is ever a sun, and she a moon. But to him is the winged secret flame, and to her the stooping starlight.
+> For he is ever a sun, and she is a moon. But to him is the winged secret flame, and to her the stooping starlight.
 
-He radiates and she receives and reflects. This is polarity language for a working pair. The roles are functions, and anyone can take either one.
+The sun gives light and the moon reflects it. Crowley assigns those roles by sex. Two people trying the image can exchange places and see what changes. The 1909 printing gives “she is a moon”. The later transcription drops “is”. [1909 printing, p. 4](https://keepsilence.org/the-equinox/thelema/liber-l_low.pdf#page=4)
 
 Tarot: The Sun, The Priestess
 
@@ -183,7 +183,7 @@ She is all of space and every star in it, so act like it. Tie nothing down. Stop
 
 > But whoso availeth in this, let him be the chief of all!
 
-She has just forbidden ranking one thing above another, and now names a chief. The verse leaves that contradiction standing: the only rank is for whoever needs none.
+Nuit forbids ranking one thing above another. In the next breath she wants a chief. Who gets to say which person has done best at giving up rank?
 
 
 ### I:24
@@ -202,9 +202,9 @@ Work it: 5 + 6 = 11, the number of magick. 6 ÷ 50 = 0.12, which Crowley read as
 
 ### I:26
 
-> Then saith the prophet and slave of the beauteous one: Who am I, and what shall be the sign? So she answered him, bending down, a lambent flame of blue, all-touching, all penetrant, her lovely hands upon the black earth, & her lithe body arched for love, and her soft feet not hurting the little flowers: Thou knowest! And the sign shall be my ecstasy, the consciousness of the continuity of existence, the omnipresence of my body.
+> Then said the prophet and slave of the beauteous one: Who am I, and what shall be the sign? So she answered him, bending down, a lambent flame of blue, all-touching, all-penetrant, her lovely hands upon the black earth, and her lithe body arched for love, and her soft feet not hurting the little flowers: Thou knowest! And the sign shall be my ecstasy, the consciousness of the continuity of existence, the omnipresence of my body.
 
-Crowley asks who he is and what proof he gets. Answer: you already know. And the proof is not a miracle. It is a state you can enter: "the consciousness of the continuity of existence", the direct sense that nothing is separate from anything else. Many contemplative traditions describe a state like it.
+He asks for a sign. Nuit bends down, her feet barely touching the flowers. The sign is how it feels when there is no break between his body and the world around it. The 1909 printing opens “Then said”. The later transcription gives “Then saith”. [1909 printing, p. 5](https://keepsilence.org/the-equinox/thelema/liber-l_low.pdf#page=5)
 
 
 ### I:27
@@ -225,7 +225,7 @@ None, and two. Zero splits into a pair of opposites: 0 = (+1) + (−1).
 
 > For I am divided for love's sake, for the chance of union.
 
-Why anything exists: the whole divided itself so the parts could have the pleasure of getting back together.
+Nuit gives an erotic answer to why anything exists. She divided herself for the pleasure of meeting again.
 
 Tarot: The Lovers, Two of Cups
 
@@ -241,14 +241,14 @@ So separation hurts very little and reunion is everything. That is her entire ac
 
 > For these fools of men and their woes care not thou at all! They feel little; what is, is balanced by weak joys; but ye are my chosen ones.
 
-Don't soak in other people's misery. Most feel faintly and get faint comfort. This is addressed to those who want to feel everything.
+Nuit tells her favourites that other people feel little. Calling strangers numb lets her chosen few ignore their suffering. She gives them no way to know what those strangers feel.
 
 
 ### I:32
 
 > Obey my prophet! follow out the ordeals of my knowledge! seek me only! Then the joys of my love will redeem ye from all pain. This is so: I swear it by the vault of my body; by my sacred heart and tongue; by all I can give, by all I desire of ye all.
 
-Follow the method, do the hard practice, want only the infinite, and the joy outweighs the pain. She swears it on her body. "Obey my prophet" is the line Crowley leaned on for the rest of his life. His own Comment later says every question is to be decided "each for himself". Both are in the book, and you decide what weight each gets.
+Nuit promises joy to the person who obeys her prophet and undertakes his ordeals. Crowley later leaves the decision to each reader while reserving the appeal to his own writings. You get to decide what either claim is worth.
 
 
 ### I:33
@@ -313,28 +313,28 @@ Tarot: The Hermit, The Lovers, The Universe
 
 > The word of Sin is Restriction. O man! refuse not thy wife, if she will! O lover, if thou wilt, depart! There is no bond that can unite the divided but love: all else is a curse. Accursed! Accursed be it to the aeons! Hell.
 
-The only sin is restriction: blocking a nature, yours or someone else's. The examples are sexual on purpose. Don't deny your wife what she wills, and don't hold a lover who wants to go. Freedom here means each person can say yes, say no, or leave. Love is the only honest bond. Every other tie, whether duty, ownership, vows or shame, is cursed here in so many words.
+Nuit gives the wife a will and the lover a way out. The line addresses a husband and tells him what to do. Our measure of freedom goes both ways. Each person can say yes, say no, or leave.
 
 
 ### I:42
 
 > Let it be that state of manyhood bound and loathing. So with thy all; thou hast no right but to do thy will.
 
-Let people who love their cages keep them. You have no right but to do your will, and that also means no excuse.
+Nuit calls a life of restriction hateful and turns the demand back on the reader. She gives you your own will to exercise. She says nothing about whether anyone chose the bonds they live under.
 
 
 ### I:43
 
 > Do that, and no other shall say nay.
 
-Do it, and nobody has standing to forbid you. The person you want something from has a will too, and the same rule covers it.
+You can act on your will. Anyone you ask can act on theirs.
 
 
 ### I:44
 
 > For pure will, unassuaged of purpose, delivered from the lust of result, is every way perfect.
 
-The most useful sentence in the book. Act from will, without needing a reason and without craving the outcome. Action done that way is complete in itself. The Bhagavad Gita says the same, and anyone who has done good work knows it.
+The most useful sentence in the book. Think of work you care about enough to forget, for a while, what it will earn you. That moment gives you something concrete to set beside “lust of result”.
 
 
 ### I:45
@@ -373,7 +373,7 @@ Tarot: The Fool
 
 > Abrogate are all rituals, all ordeals, all words and signs. Ra-Hoor-Khuit hath taken his seat in the East at the Equinox of the Gods; and let Asar be with Isa, who also are one. But they are not of me. Let Asar be the adorant, Isa the sufferer; Hoor in his secret name and splendour is the Lord initiating.
 
-The old rites are cancelled. The age of the god who dies and rises (Osiris, Christ) is over. The new age belongs to the crowned child, Horus: not sacrifice and obedience, but growth and self-rule. The old figures stay on as supports, and the child initiates.
+Nuit declares the old rites cancelled. In Crowley’s account of history the age of the dying god gives way to Horus. The old figures still have parts to play, and the child conducts the initiation.
 
 Tarot: The Aeon, Death
 
@@ -382,14 +382,14 @@ Tarot: The Aeon, Death
 
 > There is a word to say about the Hierophantic task. Behold! there are three ordeals in one, and it may be given in three ways. The gross must pass through fire; let the fine be tried in intellect, and the lofty chosen ones in the highest. Thus ye have star & star, system & system; let not one know well the other!
 
-On teaching. There is one test in three grades: the coarse are tried by hardship, the fine by intellect, the highest by something past both. Everyone has their own curriculum, and students shouldn't compare notes too closely.
+The teacher sorts pupils into ranks and gives each rank a different ordeal. The last line keeps them from knowing one another’s systems well. A teacher who controls what pupils can compare also controls what they can discover about the teaching.
 
 
 ### I:51
 
 > There are four gates to one palace; the floor of that palace is of silver and gold; lapis lazuli & jasper are there; and all rare scents; jasmine & rose, and the emblems of death. Let him enter in turn or at once the four gates; let him stand on the floor of the palace. Will he not sink? Amn. Ho! warrior, if thy servant sink? But there are means and means. Be goodly therefore: dress ye all in fine apparel; eat rich foods and drink sweet wines and wines that foam! Also, take your fill and will of love as ye will, when, where and with whom ye will! But always unto me.
 
-Four gates to one palace, which Crowley read as the four elements or four kinds of practice. Then the question "what if I fail?" and the answer: live well. Dress well, eat and drink well, and fuck whom you want, when, where and how you want. One condition: "always unto me". Do it awake, as an act aimed at the infinite, and not to go numb.
+Four gates open onto one palace. Crowley read them as different ways into the work. The question about a servant sinking goes unanswered. Instead Nuit offers fine clothes, rich food, wine and the freedom to choose a lover. “Always unto me” makes pleasure a way of attending to her. The other person also gets to choose.
 
 Tarot: The Empress
 
@@ -442,9 +442,9 @@ Tarot: The Tower, The Star, The Emperor
 
 ### I:58
 
-> I give unimaginable joys on earth: certainty, not faith, while in life, upon death; peace unutterable, rest, ecstasy; nor do I demand aught in sacrifice.
+> I give unimaginable joys on earth: certainty, not faith, while in life, upon death; peace unalterable, rest, ecstasy; nor do I demand aught in sacrifice.
 
-What she offers: joy now, certainty in place of faith, peace at death. What she asks in return is nothing. No sacrifice.
+Nuit offers joy in this life and asks for no sacrifice. The 1909 printing promises “peace unalterable”, peace that lasts. The later transcription has “peace unutterable”, a peace beyond speech. Those are different promises. [1909 printing, p. 11](https://keepsilence.org/the-equinox/thelema/liber-l_low.pdf#page=11)
 
 
 ### I:59
@@ -575,7 +575,7 @@ People who worshipped the silent child were worshipping me, and had it backwards
 
 > Remember all ye that existence is pure joy; that all the sorrows are but as shadows; they pass & are done; but there is that which remains.
 
-Existence is pure joy. Sorrows are real, and they are shadows: they pass, and something stays. Everything else in the chapter follows from this.
+Hadit calls existence pure joy. Sorrow is a shadow in his picture. Read that on a good day and it can sound like recognition. On a day of grief it can sound like someone telling you what you’re allowed to feel.
 
 
 ### II:10
@@ -626,7 +626,7 @@ Tarot: Adjustment
 
 > I am The Empress & the Hierophant. Thus eleven, as my bride is eleven.
 
-The Empress and The Hierophant are cards III and V, which gives the eight of the last verse. Their letters are Daleth and Vau. For the step to eleven, one of Crowley's proposals runs through the letter Cheth: its value is 8, and spelled in full it is 418, the same as Abrahadabra, the word of eleven letters. Eleven is Nuit's number (I:60), so the plain sense is that point and space carry the same figure.
+The Empress is III and the Hierophant is V. Together they make eight. Crowley offers a route from eight to eleven. The Hebrew letter Cheth is worth 8. Its name spelled out adds to 418, as does Abrahadabra, a word of eleven letters. [Crowley’s Old Comment](https://downloads.seaverns.com/Library/Occult/Crowley/Liber_AL_Commented.pdf#page=91)
 
 Tarot: The Empress, The Hierophant
 
@@ -638,21 +638,21 @@ Tarot: The Empress, The Hierophant
 > Are left to the dead and the dying,\
 > The folk that not know me as yet.
 
-A stanza. Pain and regret belong to "the dead": people who haven't met their own centre.
+Hadit addresses people in pain and assigns their grief to the dead. He makes recognising him a test of who counts as alive.
 
 
 ### II:18
 
 > These are dead, these fellows; they feel not. We are not for the poor and sad: the lords of the earth are our kinsfolk.
 
-Those people are numb. This is not a religion of the poor and sad. It is for the "lords of the earth", meaning those who have taken command of their own lives. Crowley was also a snob, and some of that is in the text.
+Hadit claims the poor and sad feel nothing and calls the lords of the earth his kin. Reading “lord” as anyone who governs their own life is one use of the image. It leaves his contempt for the people he excludes on the page.
 
 
 ### II:19
 
 > Is a God to live in a dog? No! but the highest are of us. They shall rejoice, our chosen: who sorroweth is not of us.
 
-Would a god live in a dog? The highest in a person is what belongs to us. Our people rejoice. "Who sorroweth is not of us": the verse shuts the grieving out, and it is a cold line.
+Hadit welcomes those who rejoice and shuts out whoever grieves. Grief alone puts a person outside his chosen company. It is a cold line.
 
 
 ### II:20
@@ -666,7 +666,7 @@ Ours: beauty, strength, laughter, laziness that tastes good, force, fire.
 
 > We have nothing with the outcast and the unfit: let them die in their misery. For they feel not. Compassion is the vice of kings: stamp down the wretched & the weak: this is the law of the strong: this is our law and the joy of the world. Think not, o king, upon that lie: That Thou Must Die: verily thou shalt not die, but live. Now let it be understood: If the body of the King dissolve, he shall remain in pure ecstasy for ever. Nuit! Hadit! Ra-Hoor-Khuit! The Sun, Strength & Sight, Light; these are for the servants of the Star & the Snake.
 
-The hardest verse in the chapter, and it shouldn't be softened. Leave the unfit to their misery. Compassion is the vice of kings. Stamp down the wretched and the weak. This is Nietzsche with the brakes off, and Crowley said it revolted him. It also says the outcast "feel not", which is the claim that makes abandoning them easy. The inward use that can be defended: starve what is weak and self-pitying in you, and notice when pity is contempt handed down from above. Then the turn, which is Hadit's promise and not a fact: you will not die, and if the body dissolves the centre stays in ecstasy.
+Hadit tells his chosen readers that outcasts feel nothing. That lie makes it easy to abandon someone who is suffering. There is a question worth turning on yourself here. When you offer pity, are you taking pleasure in looking down on someone? At the end Hadit promises his king ecstasy even after the body dissolves.
 
 
 ### II:22
@@ -705,7 +705,7 @@ You will be against the crowd. Expect it.
 
 > I am the secret Serpent coiled about to spring: in my coiling there is joy. If I lift up my head, I and my Nuit are one. If I droop down mine head, and shoot forth venom, then is rapture of the earth, and I and the earth are one.
 
-Kundalini, undisguised. The energy lies coiled, and the coiling is itself pleasure. Raised, it unites you with the infinite. Sent down and out, it is orgasm, union with the earth. Both directions are holy. This verse is the whole of sex magick.
+Hadit pictures himself as a coiled serpent. Even before he moves, the tension feels good. Raised, his head reaches Nuit. Lowered, it spills venom onto the earth. Read sexually, arousal and release give him two ways to feel joined to something beyond himself.
 
 Tarot: Lust, The Aeon
 
@@ -742,7 +742,7 @@ If will stops to ask "why?" and waits for a reason, it stops, and nothing gets d
 
 > If Power asks why, then is Power weakness.
 
-Power that has to justify itself is weakness.
+Hadit calls it weakness when power asks why. That can free a person to act after a decision. It can also give a ruler cover for refusing to answer the people affected.
 
 
 ### II:32
@@ -770,14 +770,14 @@ Get up.
 
 > Let the rituals be rightly performed with joy & beauty!
 
-Do the rituals properly, with joy and beauty. A ritual done grimly doesn't work.
+Hadit asks for joy and beauty in the performance. Listen to the difference between singing a phrase you love and getting through it to satisfy a teacher.
 
 
 ### II:36
 
 > There are rituals of the elements and feasts of the times.
 
-Rites for the elements, feasts for the seasons.
+In his later comment Crowley counts five elements, including spirit. He names the equinoxes and solstices as times to feast.
 
 
 ### II:37
@@ -833,7 +833,7 @@ And every night, in pleasure, offered to the infinite.
 
 > Aye! feast! rejoice! there is no dread hereafter. There is the dissolution, and eternal ecstasy in the kisses of Nu.
 
-No hell. Death is dissolution and ecstasy, the kisses of space.
+Hadit promises that in death a person dissolves into Nuit’s kisses. It is an erotic image of what he asks the living to trust.
 
 
 ### II:45
@@ -861,7 +861,7 @@ At the centre none of that exists. Go there.
 
 > Pity not the fallen! I never knew them. I am not for them. I console not: I hate the consoled & the consoler.
 
-Don't pity the fallen. Pity does nothing for them, and consoling locks both people into their roles.
+Hadit disowns the fallen and says he hates both parties to an act of consolation. Contempt dressed as pity can hurt someone. A hand freely offered and welcomed also exists, and the verse gives it no room.
 
 
 ### II:49
@@ -896,7 +896,7 @@ The black veil is none of mine: the modest woman's, the mourner's, the funeral p
 
 > Fear not, o prophet, when these words are said, thou shalt not be sorry. Thou art emphatically my chosen; and blessed are the eyes that thou shalt look upon with gladness. But I will hide thee in a mask of sorrow: they that see thee shall fear thou art fallen: but I lift thee up.
 
-Reassurance to Crowley: you are chosen. But you'll wear a mask of sorrow, and people will think you've fallen. He died broke and notorious, as predicted.
+Hadit tells Crowley he will still be chosen when other people see a fallen man. That promise also insulates the prophet from criticism. Disgrace itself can be read as another sign of favour.
 
 
 ### II:54
@@ -910,7 +910,7 @@ Those who shout that the book means nothing don't matter. The punctuation is you
 
 > Thou shalt obtain the order & value of the English Alphabet; thou shalt find new symbols to attribute them unto.
 
-You will work out an order and number-values for the English alphabet: a Qabalah of English. Crowley tried: he assigned the English letters to the trigrams of his Liber Trigrammaton, and later doubted the result was usable. People have proposed systems ever since.
+Crowley assigned English letters to the trigrams in Liber Trigrammaton. He later wrote that he still liked the scheme in theory and had yet to see anyone make a worthwhile English Qabalah with it. [The two comments and the letter assignments](https://downloads.seaverns.com/Library/Occult/Crowley/Liber_AL_Commented.pdf#page=127)
 
 
 ### II:56
@@ -945,7 +945,7 @@ A cautious voice says: then be kind to everyone, in case one is a king in disgui
 
 > Therefore strike hard & low, and to hell with them, master!
 
-So don't hold back. A brutal line. In practice: don't pull your punches for fear someone matters.
+Hadit urges a low blow as his answer to the previous verse’s suggestion of kindness. It is a brutal answer, and the person being struck gets no voice.
 
 
 ### II:61
@@ -1022,7 +1022,7 @@ The method. Be strong, because then you can bear more joy. Don't rut like an ani
 
 > But exceed! exceed!
 
-And go past the limit. Always.
+Hadit doubles the command to exceed. He leaves the cost of excess to the person who follows him.
 
 
 ### II:72
@@ -1105,7 +1105,7 @@ A broken verse. Something is divided, a word is unknown, "spelling is defunct". 
 
 > Now let it be first understood that I am a god of War and of Vengeance. I shall deal hardly with them.
 
-He is a god of war and vengeance and says so first. Chapter one was love and chapter two was joy. This one is force. He names no date and no place. Readers after 1945 found the century in it.
+Ra-Hoor-Khuit introduces himself through war and vengeance. The threat has a speaker. It has no date or place.
 
 Tarot: The Tower
 
@@ -1149,7 +1149,7 @@ With it, nothing stands against you.
 
 > Lurk! Withdraw! Upon them! this is the Law of the Battle of Conquest: thus shall my worship be about my secret house.
 
-Tactics: hide, pull back, strike. Patience and timing win, not constant assault. The Book of Lies quotes the first word (chapter 19).
+Three clipped commands turn worship into a scene of ambush. In chapter 19 of the Book of Lies, Crowley takes up the first word again in a poem about camouflage.
 
 
 ### III:10
@@ -1163,7 +1163,7 @@ Get the painted funeral tablet of Ankh-af-na-khonsu, the "Stele of Revealing", a
 
 > This shall be your only proof. I forbid argument. Conquer! That is enough. I will make easy to you the abstruction from the ill-ordered house in the Victorious City. Thou shalt thyself convey it with worship, o prophet, though thou likest it not. Thou shalt have danger & trouble. Ra-Hoor-Khu is with thee. Worship me with fire & blood; worship me with swords & with spears. Let the woman be girt with a sword before me: let blood flow to my name. Trample down the Heathen; be upon them, o warrior, I will give you of their flesh to eat!
 
-The tablet is the only proof offered. Don't argue. Win. "Abstruction" exists nowhere else; Crowley took it to mean a copy, and had one made. Then worship in the war-god's style: fire, blood, swords, the woman armed. "Blood" in this chapter mostly turns out to be your own, or a code word. See verses 23 to 25.
+Ra-Hoor-Khuit offers the tablet as proof and forbids argument. A museum object can establish what is painted on it. Obedience to the voice is a further demand. The imagery that follows turns worship into conquest.
 
 
 ### III:12
@@ -1212,7 +1212,7 @@ Fear nothing: not people, fate, gods, money, or being laughed at. Space is your 
 
 > Mercy let be off; damn them who pity! Kill and torture; spare not; be upon them!
 
-Battle rage: no mercy, kill, torture. The text does not soften it. Crowley's own later comment took it outwardly, as "an end to the humanitarian mawkishness" that protects "the unfit". That is eugenics, and it is his. The reading most Thelemites work with aims the verse at the inner enemy: fear, self-pity, the wish to be let off. If you use it that way, the choice is yours and not the text's.
+Crowley’s Old Comment attacks people who protect those he calls unfit. His New Comment goes further. He advocates eugenic killing and singles out Jews and Protestant Christians for extermination. A later note revises his judgments about Jews and Catholics while keeping the prejudice. You can turn the verse inward and face your own fear. That is a choice you make. Crowley aimed these words at people. [Old Comment, New Comment and later note](https://downloads.seaverns.com/Library/Occult/Crowley/Liber_AL_Commented.pdf#page=160)
 
 
 ### III:19
@@ -1247,7 +1247,7 @@ Other images can stand around it. They are private. "The Ordeal x" is never expl
 
 > For perfume mix meal & honey & thick leavings of red wine: then oil of Abramelin and olive oil, and afterward soften & smooth down with rich fresh blood.
 
-A recipe, for incense or cakes: meal, honey, the thick dregs of red wine, Abramelin oil (cinnamon, myrrh and galangal in olive oil), more olive oil, and fresh blood.
+Meal, honey, wine and scented oil belong to a feast or an offering. Fresh blood makes the offering bodily. The next verses give it a place in Crowley’s sacrament.
 
 
 ### III:24
@@ -1261,14 +1261,14 @@ The blood, ranked. First menstrual blood. Then "the fresh blood of a child, or d
 
 > This burn: of this make cakes & eat unto me. This hath also another use; let it be laid before me, and kept thick with perfumes of your orison: it shall become full of beetles as it were and creeping things sacred unto me.
 
-Burn it, or bake it into small cakes and eat them. These are the "Cakes of Light", the Thelemic host. Left out, the paste breeds beetles, which are sacred to this god: the scarab is the sun at midnight.
+The same offering becomes incense or the sacramental food called Cakes of Light. The verse also treats beetles in spoiled paste as sacred. In this imagery the scarab carries the sun through darkness.
 
 
 ### III:26
 
 > These slay, naming your enemies; & they shall fall before you.
 
-Folk sorcery: kill the beetles while naming your enemies. A focusing act for hatred, as in any curse.
+The curse transfers the practitioner’s anger at an enemy onto a beetle. The beetle bears the harm. The promised effect on the enemy is the god’s claim.
 
 
 ### III:27
@@ -1414,21 +1414,21 @@ Set up an office. Run it properly, like a business.
 
 > The ordeals thou shalt oversee thyself, save only the blind ones. Refuse none, but thou shalt know & destroy the traitors. I am Ra-Hoor-Khuit; and I am powerful to protect my servant. Success is thy proof: argue not; convert not; talk not over much! Them that seek to entrap thee, to overthrow thee, them attack without pity or quarter; & destroy them utterly. Swift as a trodden serpent turn and strike! Be thou yet deadlier than he! Drag down their souls to awful torment: laugh at their fear: spit upon them!
 
-Supervise the training yourself. Turn no one away, but know the traitors. Then the book's one policy on evangelism: "argue not; convert not; talk not over much". Success is the proof. Those who try to trap you get no mercy. Strike like a stepped-on snake.
+The prophet controls the ordeals and decides who counts as a traitor. “Convert not” sounds generous until you hear what follows. The same speaker makes success the proof of his authority and demands cruelty to opponents.
 
 
 ### III:43
 
 > Let the Scarlet Woman beware! If pity and compassion and tenderness visit her heart; if she leave my work to toy with old sweetnesses; then shall my vengeance be known. I will slay me her child: I will alienate her heart: I will cast her out from men: as a shrinking and despised harlot shall she crawl through dusk wet streets, and die cold and an-hungered.
 
-A threat aimed at the Scarlet Woman, whoever holds the role. If she shows pity or tenderness, the speaker says he will kill her child, turn her heart, and leave her to die cold and hungry in the street. That is how he means to keep her in the work. It is cruel on the page, and Crowley used it cruelly on real women.
+The speaker threatens the Scarlet Woman’s child if she shows tenderness, and threatens her with hunger and homelessness if she leaves his work. Fear for someone she loves is how he tries to keep her there.
 
 
 ### III:44
 
 > But let her raise herself in pride! Let her follow me in my way! Let her work the work of wickedness! Let her kill her heart! Let her be loud and adulterous! Let her be covered with jewels, and rich garments, and let her be shameless before all men!
 
-What she should do: be proud, loud, adorned and shameless, and "kill her heart", meaning the trained need to be approved of.
+He praises the Scarlet Woman for being loud, adulterous and proud, on condition that she follow him and harden her heart. Defying respectable opinion can feel like freedom even while someone else is choosing the terms.
 
 
 ### III:45
@@ -1442,7 +1442,7 @@ Then she is raised to power and joy and "achieves Hadit": she reaches her own ce
 
 > I am the warrior Lord of the Forties: the Eighties cower before me, & are abased. I will bring you to victory & joy: I will be at your arms in battle & ye shall delight to slay. Success is your proof; courage is your armour; go on, go on, in my strength; & ye shall turn not back for any!
 
-"Lord of the Forties", "the Eighties cower": many read these as decades, and the 1940s did bring the war. The rest is a battle blessing. Success is your proof and courage your armour. Don't turn back.
+“Forties” and “Eighties” sound like decades to a modern ear. Reading the Second World War back into the line requires supplying the century and the war. What the speaker actually promises his fighters is victory and pleasure in killing.
 
 Tarot: The Tower
 
@@ -1682,7 +1682,7 @@ A short note Crowley added in 1925 and signed with the name of the Egyptian prie
 
 It opens and closes with the law. In between it forbids studying the book, tells you to burn your copy after one reading, and orders that anyone who discusses it be shunned.
 
-Taken literally, this page breaks it. The working reading is the fifth line: every question is decided "each for himself". That means no official interpretation, no priesthood, and nobody whose reading you are bound to accept, this site included. Note what the same line keeps back: the appeal is "only" to "my writings". Crowley hands you the decision and reserves the evidence to himself. The ban on discussion stops the book becoming a church, and it also stops readers comparing notes. We compare notes anyway.
+Read the two halves of the sentence together. Crowley leaves the decision to each reader and reserves the evidence to his own writings. Telling readers to shun anyone who discusses the book also keeps them from comparing what they found. We compare notes anyway.
 
 Use the right-hand column as one reader's notes, and then do the work yourself.
 

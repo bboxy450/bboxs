@@ -41,8 +41,8 @@ The build exits 1 if a verse is missing either column, if the verse counts are w
 
 ## The readings
 
-They were written with an AI model (Claude) from the public-domain texts and from Crowley's own commentaries and autobiography. They are one reading, not an official one. Riddles nobody has solved are marked as unsolved. Corrections are welcome: open an issue or a pull request against the Markdown.
+Claude drafted the readings from the books and Crowley’s commentaries. GPT-6.2-Astra independently reviewed every entry and revised the commentary against the sources. This edition reads magick as mental and bodily practice. Readers can compare our interpretation with the text alongside it. Riddles nobody has solved are marked as unsolved. Corrections are welcome: open an issue or a pull request against the Markdown.
 
 ## Rights
 
-The two original texts are in the public domain. Everything else here is CC0. See [ATTRIBUTION.md](ATTRIBUTION.md).
+The two original texts are in the public domain. The project’s readings, code and design are CC0. The bundled fonts and three.js retain their own licences. [Sources, editions and licences](ATTRIBUTION.md)
