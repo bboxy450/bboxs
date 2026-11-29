@@ -1,6 +1,6 @@
 # Thelema, decoded
 
-Aleister Crowley’s two strangest books. Hear The Book of the Law told in modern voices, or read The Book of Lies with its riddles unpacked beside each chapter.
+Aleister Crowley’s Book of the Law and Book of Lies, with each passage explained in plain English.
 
 ## Magick is a technique
 
@@ -20,13 +20,13 @@ You need nobody’s permission to try a practice, change it, or walk away. That 
 
 ## How to read these pages
 
-The left column gives the source text. The Book of the Law follows the Wikisource transcription, with three readings restored from the 1909 printing and identified beside the verses. For The Book of Lies we describe some figures and leave out the endnotes. On the Law page you can follow the right column as a continuous retelling, or move across to compare the same moment in Crowley’s words. On the Lies page the right column explains the chapter. The tarot links take you to each card and its other appearances. [Editions and sources](https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md)
+The left column gives the source text. The Book of the Law follows the Wikisource transcription, with three readings restored from the 1909 printing and identified beside the verses. For The Book of Lies we describe some figures and leave out the endnotes. Beside each passage is our reading. In the Book of the Law, most take a sentence or two. The tarot links take you to the card and its other appearances. [Editions and sources](https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md)
 
-Where a verse is a riddle nobody has solved, the right column says unsolved. When the hawk threatens the Scarlet Woman, the retelling follows her to the door he warns her against walking through. When Crowley claims sole authority, you can hear what that leaves a reader free to decide. He was a brilliant technician and a bad guru, and the books are worth more than the man.
+Where a verse is a riddle nobody has solved, the right column says unsolved. Where a verse is cruel, it is printed whole and called cruel. Where Crowley set himself up as the one authority, that is named too. He was a brilliant technician and a bad guru, and the books are worth more than the man.
 
 ## What this is
 
-Claude drafted the readings. GPT-6.2-Astra reviewed every entry and revised disputed passages against the early editions and Crowley’s commentaries. The modern retelling of the Law grows out of those readings. Its dialogue, scenes and voices are our interpretation. You can set every passage beside Crowley’s words. Crowley’s Comment leaves each reader the decision and reserves the appeal to his own writings. Here you can consult other sources and compare notes with anyone you like.
+Claude drafted the readings. GPT-6.2-Astra reviewed every entry and revised disputed passages against the early editions and Crowley’s commentaries. You can check either model’s reading against the text beside it. Crowley’s Comment leaves each reader the decision and reserves the appeal to his own writings. Here you can consult other sources and compare notes with anyone you like.
 
 ## Sources and rights
 
