@@ -1,6 +1,6 @@
 # Thelema, decoded
 
-Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete, with a straight adult reading beside every verse and the Thoth Tarot tied in.
+Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), with a modern narrative beside each passage of the Law, a reading beside each chapter of Lies, and links to the Thoth Tarot.
 
 **Read it: https://bboxy450.github.io/bboxs/**
 
@@ -8,7 +8,7 @@ Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete,
 
 | File | What it is |
 |---|---|
-| `books/law.md` | Liber AL vel Legis: 220 verses and the Comment, each with its reading |
+| `books/law.md` | Liber AL vel Legis: 220 verses and the Comment, each retold in modern narrative voices |
 | `books/lies.md` | Liber 333: chapters 0 to 91, each with its reading |
 | `books/tarot.md` | The 78 Thoth cards in plain words |
 | `books/about.md` | The front page |
@@ -24,7 +24,7 @@ The Markdown is the source. Each entry is a heading, the original as a blockquot
 
 > Every man and every woman is a star.
 
-The core claim of Thelema in eight words. ...
+You burn by your own light. So does the woman leaning out of the next window. Each of you has a life to travel. Neither life has to circle the other.
 
 Tarot: The Star
 ```
@@ -41,7 +41,7 @@ The build exits 1 if a verse is missing either column, if the verse counts are w
 
 ## The readings
 
-Claude drafted the readings from the books and Crowley’s commentaries. GPT-6.2-Astra independently reviewed every entry and revised the commentary against the sources. This edition reads magick as mental and bodily practice. Readers can compare our interpretation with the text alongside it. Riddles nobody has solved are marked as unsolved. Corrections are welcome: open an issue or a pull request against the Markdown.
+Claude drafted the readings from the books and Crowley’s commentaries. GPT-6.2-Astra independently reviewed every entry and revised the commentary against the sources. The Law now recasts those interpretations as a narrative that can be read straight through. This edition reads magick as mental and bodily practice. Readers can compare our interpretation with the text alongside it. Riddles nobody has solved are marked as unsolved. Corrections are welcome: open an issue or a pull request against the Markdown.
 
 ## Rights
 

@@ -236,12 +236,13 @@ def build_book(name, cards, desc):
             f'<a href="#c{e["head"].split(" ")[0]}" title="{html.escape(e["head"].partition(" · ")[2])}">'
             f'{e["head"].split(" ")[0]}</a>' for e in entries) + '</nav>'
     out = [f'<header class="book"><h1>{html.escape(title)}</h1>\n{prose(intro, name)}\n{index}</header>']
+    reading_title = 'Modern retelling' if name == 'law' else 'What it means'
     for stitle, sintro, ents in sections:
         if stitle:
             of, _, big = stitle.rpartition(' · ')
             of = f'<p class="of">{html.escape(of)}</p>' if of else ''
             out.append(f'<section class="chapter" id="{slug(stitle)}"><h2>{html.escape(big)}</h2>{of}\n{prose(sintro, name)}</section>')
-        out.append('<div class="cols" aria-hidden="true"><span>The text</span><span>What it means</span></div>')
+        out.append(f'<div class="cols" aria-hidden="true"><span>The text</span><span>{reading_title}</span></div>')
         out += [entry_html(e, name, cards) for e in ents]
     page(name, f'{title}, decoded', desc, '\n'.join(out))
     return sections
@@ -278,14 +279,14 @@ def build_index():
     title = lines[0][2:]
     cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
     rows = ''.join(f'<a class="row" href="{f}.html"><span class="rt">{t}</span><span class="rd">{d}</span><span class="rc">{n}</span></a>' for f, n, t, d in (
-        ('law', '220 verses', 'The Book of the Law', 'Liber AL vel Legis, 1904. Three chapters on love, joy and force.'),
+        ('law', '220 verses', 'The Book of the Law', 'Three voices on love, joy and force. Read the original alongside a modern retelling.'),
         ('lies', '92 chapters', 'The Book of Lies', 'Liber 333, 1913. Paradoxes, working rituals, sex jokes and love letters.'),
         ('tarot', '78 cards', 'The Thoth Tarot', 'What each card means, how it reads in a spread, and every verse that points at it.')))
     main = (f'<header class="hero"><div><h1>{html.escape(title)}</h1>\n{prose(lines[1:cut])}'
             f'<p class="law">Do what thou wilt shall be the whole of the Law.</p></div>{sigil()}</header>\n'
             f'<nav class="rows">{rows}</nav>\n<div class="about">\n{prose(lines[cut:])}\n</div>')
     page('index', 'Thelema, decoded: the Book of the Law and the Book of Lies in plain words',
-         'Aleister Crowley\'s Book of the Law and Book of Lies, complete, with a straight adult reading beside every verse and the Thoth Tarot tied in.', main)
+         'Aleister Crowley\'s Book of the Law and Book of Lies, with a modern retelling of the Law, readings of Lies, and links to the Thoth Tarot.', main)
 
 
 def main():
@@ -293,7 +294,7 @@ def main():
     intro, suits, cards = read_tarot()
     if len(cards) != 78:
         errors.append(f'tarot: {len(cards)} cards, expected 78')
-    law = build_book('law', cards, 'Liber AL vel Legis, complete, with a plain-words reading beside each of its 220 verses.')
+    law = build_book('law', cards, 'Liber AL vel Legis with a modern narrative retelling beside all 220 verses and the Comment.')
     lies = build_book('lies', cards, 'Aleister Crowley\'s Book of Lies, all 92 chapters, each with a plain-words reading beside it.')
     counts = [len(s[2]) for s in law]
     if counts != [66, 79, 75, 1]:
