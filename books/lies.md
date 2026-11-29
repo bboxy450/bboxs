@@ -4,6 +4,8 @@
 
 Ninety-two chapters, numbered 0 to 91, most of them a single page, each built on its own number. Some are paradoxes built to jam the reasoning mind, and those are exercises, not doctrine. Some are complete working rituals. Some are sex jokes that hide real instructions, and a good many are love letters to one woman. The left column follows the 1913 text, with the omissions described below. The right column gives one reading of what each chapter does.
 
+Names that keep coming back. Frater Perdurabo, “I will endure”, is Crowley's name as a magician. Laylah is Leila Waddell, the violinist he was in love with. The A∴A∴ is his teaching order, and Master of the Temple is one of its highest grades. The Abyss is the gap between the ordinary mind and what lies past it; crossing it means losing the sense of being a separate self. Babalon and Nuit are the goddess at two scales. THAT and IT are his words for whatever is finally real.
+
 Chapter 39 is the manual: force the brain through contradictions and, Crowley says, it grows a new function. The book is meant to be used as a training device.
 
 The first edition opens with two pages holding one character each, a question mark and an exclamation mark. Crowley counted the pair as one more chapter to make 93, the number of Thelema. The endnotes of the 1913 edition are not reproduced here; where one explains a chapter, the reading says so.
@@ -862,11 +864,13 @@ Tarot: The Lovers, Art
 >
 > Let him then repeat the signs of L.V.X. but not the signs of N.O.X.: for it is not he that shall arise in the Sign of Isis Rejoicing.
 
-The Star Sapphire is a hexagram ritual. In our sexual reading the Rood is a cock, the Rose a cunt, and the sacrament the lovers’ mingled fluids. The Latin brings Father, Mother, Son and Daughter together in every pairing. Crowley identifies the rite in his commentary and leaves the details to the reader.
+The Star Sapphire is Crowley's hexagram ritual, the partner of the Star Ruby in chapter 25. On the surface it is a walk round four quarters with a Latin phrase at each. The props give it away. The Magick Rood is a cock and the Mystic Rose a cunt. The sacrament drunk and shared at the centre is the lovers’ mingled fluids. It is a fuck done as a rite. Crowley's own note says only that this is the true hexagram ritual and that it would be improper to say more.
+
+The Latin, in order. At the quarters: “Father and Mother, one God”, “Mother and Son”, “Son and Daughter”, “Daughter and Father”, each ending in Ararita, a Hebrew formula for the unity of God. Then: “All into two, two into one, one into nothing. These are neither four nor all nor two nor one nor nothing.” Then a Gloria to Father, Mother, Son, Daughter and the Holy Spirit without and within.
 
 Crowley's story is that Theodor Reuss, head of the O.T.O., turned up and accused him of publishing the order's central secret. Crowley said he didn't know it. Reuss took this book from the shelf and pointed to a passage, and Crowley says that was when he understood what he'd written. He does not name the chapter; this one is the usual candidate. Reuss made him head of the order in Britain in 1912. The book is dated 1913 and his accounts disagree about the year, so the story can't be pinned down, but the appointment was real.
 
-Read as a sexual working, arousal gathers attention around a shared intention. The sacrament gives the lovers a bodily memory of what they meant to do.
+As technique: arousal gathers the whole of attention on one point, the two hold one intention through it, and what they share at the end fixes the act in the body's memory.
 
 Tarot: The Lovers, Art, Lust
 
@@ -1010,7 +1014,7 @@ Tarot: The Magus
 >
 > See! five footprints of a Camel! V.V.V.V.V.
 
-The "I" is a dust-devil, a spiral thrown up by the wind of the mind. It collapses and drops dry thoughts on everything. That desert is the Abyss, and the whole known universe sits in it, the stars no more than thistles. Crowley is writing from memory. In December 1909, in the Algerian desert, he performed the rite he counted as his crossing of the Abyss, and met there what he called Choronzon, the demon of scattered thought.
+The "I" is a dust-devil, a spiral thrown up by the wind of the mind. It collapses and drops dry thoughts on everything. That desert is the Abyss, the gap every seeker has to cross, and the whole known universe sits in it, the stars no more than thistles. Crowley is writing from memory. In December 1909, in the Algerian desert, he performed the rite he counted as his crossing of the Abyss, and met there what he called Choronzon, the demon of scattered thought.
 
 But the desert is one bad patch in a world of bliss. Travellers cross it and spill water as they go, and one day it will flower. The five camel-prints are the five V's of his motto. The camel is the letter Gimel and the Priestess card, the path across the Abyss.
 
@@ -2005,7 +2009,7 @@ Tarot: The Emperor
 
 A formal oath in three stanzas, sworn under a blood-red moon by a blasted oak. What he swears against is the Buddhist summary of existence: no self, no joy, no permanence.
 
-Life, he says, is fiercer than leopards and vampires, because it keeps coming back. The oath itself: he who endures to the end (Perdurabo) swears that love, even dead in its coffin, will spend all the force of its old pain "in now annihilating Nothingness". Love beats the void. Bortsch is a soup the colour of that moon.
+Life, he says, is fiercer than leopards and vampires, because it keeps coming back. The oath itself: he who endures to the end (Perdurabo) swears that love, even dead in its coffin, will spend all the force of its old pain "in now annihilating Nothingness". Love beats the void. Crowley's note gives the working answer: take things as they are and put your whole energy into the path. Bortsch is a soup the colour of that moon.
 
 Tarot: The Moon, Death
 

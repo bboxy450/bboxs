@@ -18,6 +18,22 @@ We read a vision as an experience of the mind. A voice you call up can surprise 
 
 You need nobody’s permission to try a practice, change it, or walk away. That is where this edition stands. Crowley also tells you to obey his prophet in I:32. The disagreement matters if someone asks you for obedience in exchange for teaching you the work.
 
+## Words you will meet
+
+- **Thelema.** Greek for will. The name of the law and of the religion built on it.
+- **Will.** The one thing a person is for, as distinct from what they happen to want this week. Finding and doing it is the whole ethic.
+- **Nuit, Hadit, Ra-Hoor-Khuit.** The three speakers of the Book of the Law: the night sky, the point at its centre, and the hawk-headed child who acts. Here: the world you meet, the one who meets it, and what you do.
+- **Aiwass.** The voice that dictated the Book of the Law.
+- **The Beast and the Scarlet Woman.** Crowley and his partner in the work. He took both names from the Book of Revelation.
+- **Babalon.** Crowley's goddess of desire without shame, made from Revelation's Whore of Babylon.
+- **Aeon.** An age of the world. Crowley held that the age of Horus, the child, began in 1904 and replaced the age of the dying god.
+- **Golden Dawn, A∴A∴, O.T.O.** The magical order that trained Crowley, the teaching order he founded, and the fraternal order he took over.
+- **Qabalah and the Tree of Life.** Jewish mysticism as European magicians used it. The Tree is its map: ten spheres and twenty-two paths between nothing and the world. Each tarot trump sits on a path.
+- **Number sums.** Hebrew and Greek letters are also numbers, so every word has a total. Words with the same total are treated as linked. Thelema and agapé, love, both make 93.
+- **The Abyss.** The gap on that map between the ordinary mind and what is past it. Crossing it means giving up the sense of being a separate self.
+- **Kundalini.** The Indian name for the body's own charge, pictured as a snake coiled at the base of the spine. Much of what these books call the serpent is sexual arousal used on purpose.
+- **Samadhi.** The Indian name for the trance in which the one who looks and the thing looked at stop being two.
+
 ## How to read these pages
 
 The left column gives the source text. The Book of the Law follows the Wikisource transcription, with three readings restored from the 1909 printing and identified beside the verses. For The Book of Lies we describe some figures and leave out the endnotes. Beside each passage is our reading. In the Book of the Law, most take a few sentences. The tarot links take you to the card and its other appearances. [Editions and sources](https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md)

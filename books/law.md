@@ -2,9 +2,13 @@
 
 *Liber AL vel Legis. Written down by Aleister Crowley in Cairo on 8, 9 and 10 April 1904, and first published in 1909.*
 
-Crowley’s words come first. Beside each verse is a short reading in plain English. The book has three speakers, followed by Crowley’s own Comment.
+Crowley’s words come first. Beside each verse is a short reading in plain English: what the verse says, what Crowley thought it meant, and what you can do with it. The book has three chapters, each spoken by a different god, followed by Crowley’s own Comment.
 
 We read the gods as ways to understand experience. Nuit is the world you encounter. Hadit is the part of you that notices. Ra-Hoor-Khuit is your will in action.
+
+Who else is in it. Aiwass is the voice Crowley heard dictating. The prophet, the scribe and the Beast are all Crowley. The Scarlet Woman is his partner, at the time his wife Rose. Ankh-af-na-khonsu is an Egyptian priest whose painted funeral tablet, the stele, Crowley saw in a Cairo museum; several verses are versions of its text.
+
+Three kinds of verse need a warning. Some are number puzzles: Hebrew and Greek letters double as numbers, so a word has a sum, and words with the same sum are treated as linked. Some are cruel, and the reading says so. Some nobody has solved, and the reading says that too.
 
 ## Chapter I · Nuit
 
@@ -60,7 +64,7 @@ The scribe is told to take Hadit's seat: be the centre she is seen from, the hea
 
 > Behold! it is revealed by Aiwass the minister of Hoor-paar-kraat.
 
-Aiwass is the voice Crowley heard dictating. His wife Rose gave him the name. Hoor-paar-kraat is Harpocrates, the child Horus with a finger on his lips, god of silence. So the speaker is the mouthpiece of silence. Crowley later called Aiwass his Holy Guardian Angel and insisted he was a separate being. He had also written that spirits are parts of the brain. Both are on record. A voice from your own depths arrives as somebody else's. That is how it feels, whatever it is.
+Aiwass is the voice Crowley heard dictating. His wife Rose gave him the name. Hoor-paar-kraat is Harpocrates, the child Horus with a finger on his lips, god of silence. So the speaker is the mouthpiece of silence. Crowley later called Aiwass his Holy Guardian Angel, his term for a person's own guiding genius, and insisted he was a separate being. He had also written that spirits are parts of the brain. Both are on record. A voice from your own depths arrives as somebody else's. That is how it feels, whatever it is.
 
 
 ### I:8
@@ -123,7 +127,7 @@ Tarot: The Aeon
 
 > Now ye shall know that the chosen priest & apostle of infinite space is the prince-priest the Beast; and in his woman called the Scarlet Woman is all power given. They shall gather my children into their fold: they shall bring the glory of the stars into the hearts of men.
 
-The Beast is Crowley. The Scarlet Woman is his partner in the work. Both names come from Revelation, where they are the villains, and a boy raised on that book by Plymouth Brethren takes them as crowns. His own note calls them offices and not persons, and several women held the second. The verse gives all the power to her. In life he kept it.
+The Beast is Crowley. The Scarlet Woman is his partner in the work. Both names come from Revelation, where they are the villains, and a boy raised on that book in a strict Protestant sect, the Plymouth Brethren, takes them as crowns. His own note calls them offices and not persons, and several women held the second. The verse gives all the power to her. In life he kept it.
 
 Tarot: Lust
 
@@ -190,7 +194,7 @@ And whoever manages that is to be chief. One verse after ranking is banned, a ra
 
 > I am Nuit, and my word is six and fifty.
 
-Nu in Hebrew letters is Nun, 50, and Vau, 6.
+Hebrew letters are also numbers. Nu is Nun, 50, and Vau, 6.
 
 
 ### I:25
@@ -297,7 +301,7 @@ The priest has to teach. He decides how hard to make the training.
 
 > The word of the Law is θελημα.
 
-Thelema is Greek for will. Count its letters as numbers and you get 93. Agapé, love, gives the same total. That’s why Thelemites greet each other with “93”.
+Thelema is Greek for will, and it gives the religion its name. Count its letters as numbers and you get 93. Agapé, love, gives the same total. That’s why Thelemites greet each other with “93”.
 
 
 ### I:40
@@ -315,7 +319,7 @@ Tarot: The Hermit, The Lovers, The Universe
 
 > The word of Sin is Restriction. O man! refuse not thy wife, if she will! O lover, if thou wilt, depart! There is no bond that can unite the divided but love: all else is a curse. Accursed! Accursed be it to the aeons! Hell.
 
-Sin is restriction: blocking will, your own or anyone else's. The examples are sexual because that is where the law and the church did the blocking. A wife may want sex and say so, and Crowley read the line as leaving her free to take other lovers. A lover may leave. The one thing that can honestly hold two people together is love. A bond kept up by law, duty or fear is the curse.
+Sin is restriction: blocking will, your own or anyone else's. The examples are sexual because that is where the law and the church did the blocking. A wife may want sex and say so. A lover may leave. Crowley's note goes after the adultery laws, which treat a wife as her husband's property: every woman is a star and has the right to her own orbit. The one thing that can honestly hold two people together is love. A bond kept up by law, duty or fear is the curse.
 
 
 ### I:42
@@ -375,7 +379,7 @@ Tarot: The Fool
 
 > Abrogate are all rituals, all ordeals, all words and signs. Ra-Hoor-Khuit hath taken his seat in the East at the Equinox of the Gods; and let Asar be with Isa, who also are one. But they are not of me. Let Asar be the adorant, Isa the sufferer; Hoor in his secret name and splendour is the Lord initiating.
 
-Every old ritual, test and password is cancelled. Crowley had been through the Golden Dawn's, which acted out a god killed and raised. Asar is Osiris and Isa is Jesus, the dying gods. They step down from running the ceremony to being the candidate in it. The one who initiates now is Horus, the child. The old pattern said suffer, die and be saved. The new one says grow. Crowley dated the change to the spring equinox of 1904.
+Every old ritual, test and password is cancelled. Crowley had been through those of the Golden Dawn, the magical order he joined at twenty-three, which acted out a god killed and raised. Asar is Osiris and Isa is Jesus, the dying gods. They step down from running the ceremony to being the candidate in it. The one who initiates now is Horus, the child. The old pattern said suffer, die and be saved. The new one says grow. Crowley dated the change to the spring equinox of 1904.
 
 Tarot: The Aeon, Death
 
@@ -421,7 +425,7 @@ Not even the shape of a letter may change, because the scribe won't see everythi
 
 > The child of thy bowels, he shall behold them.
 
-Someone after him will see what he couldn't: "the child of thy bowels". In 1916 his student Charles Stansfeld Jones, Frater Achad, took the oath of a Master, and Crowley hailed him as this magical son. They fell out later.
+Someone after him will see what he couldn't: "the child of thy bowels". In 1916 his student Charles Stansfeld Jones, Frater Achad, claimed the high grade of Master of the Temple, and Crowley hailed him as this magical son. They fell out later.
 
 
 ### I:56
@@ -480,7 +484,7 @@ Tarot: The Star, Lust
 
 > At all my meetings with you shall the priestess say — and her eyes shall burn with desire as she stands bare and rejoicing in my secret temple — To me! To me! calling forth the flame of the hearts of all in her love-chant.
 
-A naked priestess stands in the temple and calls "To me!" Her desire sets the charge of the room. Crowley took it literally and built it into his Gnostic Mass, where the priestess sits unveiled on the altar.
+A naked priestess stands in the temple and calls "To me!" Her desire sets the charge of the room. Crowley took it literally and built it into the Gnostic Mass, the public ritual he wrote in 1913, where the priestess sits unveiled on the altar.
 
 
 ### I:63
@@ -1576,7 +1580,7 @@ The same book read four times. The fool reads it, comment and all, and gets noth
 
 > Let him come through the first ordeal, & it will be to him as silver.
 
-After the first ordeal it reads as silver. Crowley mapped the four stages on the Tree of Life. Silver is the Moon's sphere, where the test is fear and the body's own drives.
+After the first ordeal it reads as silver. Crowley mapped the four stages on the Tree of Life, the Qabalists' diagram of ten spheres rising from the earth to the source. Silver is the Moon's sphere, where the test is fear and the body's own drives.
 
 
 ### III:65
