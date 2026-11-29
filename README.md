@@ -41,7 +41,7 @@ The build exits 1 if a verse is missing either column, if the verse counts are w
 
 ## The readings
 
-Claude drafted the readings from the books and Crowley’s commentaries. GPT-6.2-Astra independently reviewed every entry and revised the commentary against the sources. This edition reads magick as mental and bodily practice. Readers can compare our interpretation with the text alongside it. Riddles nobody has solved are marked as unsolved. Corrections are welcome: open an issue or a pull request against the Markdown.
+Claude drafted the readings from the books and Crowley’s commentaries. GPT-6.2-Astra independently reviewed every entry and revised the commentary against the sources. A further Claude pass refined all three pages against Crowley’s Old and New Comments, his Book of Lies commentary and The Book of Thoth. This edition reads magick as mental and bodily practice. Readers can compare our interpretation with the text alongside it. Riddles nobody has solved are marked as unsolved. Corrections are welcome: open an issue or a pull request against the Markdown.
 
 ## Rights
 
