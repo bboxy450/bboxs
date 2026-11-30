@@ -182,3 +182,34 @@ strong { font-weight: 700; }
   .v:target .n { background: none; color: var(--gold); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ---------- notes pages: tables, code, numbered steps, the sigil builder ---------- */
+.notes { max-width: 46rem; }
+.notes h3 { font-size: 1.6rem; margin: 2.2rem 0 .7rem; }
+.notes ol { padding-left: 1.4rem; margin: 0 0 1rem; }
+.notes ol li { margin: 0 0 .5rem; }
+code, pre { font: 400 .92em/1.55 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+code { background: var(--bg2); padding: .08em .32em; border-radius: 3px; }
+pre { background: var(--bg2); border: 1px solid var(--line); border-radius: 6px; padding: .9rem 1rem; margin: 0 0 1rem; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+.tbl { overflow-x: auto; margin: 0 0 1.2rem; }
+table { border-collapse: collapse; width: 100%; font-size: 1rem; line-height: 1.5; }
+th, td { text-align: left; vertical-align: top; padding: .5rem .7rem; border-bottom: 1px solid var(--line); }
+thead th { font-weight: 700; border-bottom: 2px solid var(--line); white-space: nowrap; }
+.sigil { border: 1px solid var(--line); border-radius: 8px; padding: 1rem; margin: 0 0 1.5rem; }
+.sigil label { display: block; font-size: 1rem; }
+.sigil input[type=text], .sigil select, .sigil button {
+  font: inherit; color: var(--ink); background: var(--bg2); border: 1px solid var(--line); border-radius: 6px; padding: .5rem .7rem;
+}
+.sigil input[type=text] { display: block; width: 100%; margin-top: .3rem; }
+.sigil-opts { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; margin: .9rem 0; align-items: center; }
+.sigil-opts input { accent-color: var(--gold); width: 1.1rem; height: 1.1rem; vertical-align: -.15em; }
+.sigil-out { max-width: 24rem; margin: 0 auto 1rem; color: var(--ink); }
+.sigil-out svg { display: block; width: 100%; height: auto; }
+.sigil-log th { white-space: nowrap; font-weight: 700; width: 1%; }
+.sigil-log td { overflow-wrap: anywhere; }
+.sigil-log span { color: var(--dim); }
+.sigil button { cursor: pointer; }
+.sigil button:hover { border-color: var(--gold); }
+.sigil-out .guide { color: var(--dim); }
+.sigil-out .guide text { fill: currentColor; stroke: none; }

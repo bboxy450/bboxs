@@ -1,0 +1,152 @@
+// Thelema, decoded. https://github.com/bboxy450/bboxs
+// CC0. If you reuse this, a credit and a link back are asked for:
+// https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md
+//
+// The sigil builder on the chaos page. One pure pipeline, no dependencies:
+//
+//   sentence -> normalise -> reduce -> place -> path -> SVG
+//
+//   normalise  keep A to Z, upper case
+//   reduce     optionally drop vowels, then keep the first of each letter
+//   place      wheel:  letter i sits at angle 2*pi*i/26 - pi/2 on a circle
+//              square: letter i has value (i mod 9) + 1 and sits in that cell
+//              kamea:  same value, cell taken from the magic square of Saturn
+//   path       straight chords, or a Catmull-Rom spline through the points
+//
+// The mark starts at a ring and ends at a bar, the old convention.
+
+const R = 90;                              // radius of the wheel, half-width of the grid
+const VOWELS = new Set('AEIOU');
+const SATURN = [4, 9, 2, 3, 5, 7, 8, 1, 6]; // rows of the kamea of Saturn
+const ROWS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+
+export const normalise = s => s.toUpperCase().replace(/[^A-Z]/g, '');
+
+export function reduce(s, { vowels = true, repeats = true } = {}) {
+  let out = [...s];
+  if (vowels) {
+    const kept = out.filter(c => !VOWELS.has(c));
+    if (kept.length) out = kept;           // an all-vowel sentence keeps its vowels
+  }
+  if (repeats) out = out.filter((c, i) => out.indexOf(c) === i);
+  return out.join('');
+}
+
+const index = c => c.charCodeAt(0) - 65;   // A = 0
+export const value = c => index(c) % 9 + 1; // 1 to 9
+
+function cell(n, layout) {                  // centre of the cell holding n
+  const at = layout.indexOf(n), step = 2 * R / 3;
+  return [(at % 3 - 1) * step, (Math.floor(at / 3) - 1) * step];
+}
+
+export function place(c, mode) {
+  if (mode === 'wheel') {
+    const a = 2 * Math.PI * index(c) / 26 - Math.PI / 2;
+    return [R * Math.cos(a), R * Math.sin(a)];
+  }
+  return cell(value(c), mode === 'kamea' ? SATURN : ROWS);
+}
+
+const f = n => (Math.round(n * 10) / 10).toString();
+const same = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]) < 0.01;
+
+function pathData(pts, smooth) {
+  if (!pts.length) return '';
+  let d = `M${f(pts[0][0])} ${f(pts[0][1])}`;
+  for (let i = 1; i < pts.length; i++) {
+    const p1 = pts[i - 1], p2 = pts[i];
+    if (!smooth) { d += ` L${f(p2[0])} ${f(p2[1])}`; continue; }
+    const p0 = pts[i - 2] || p1, p3 = pts[i + 1] || p2;
+    d += ` C${f(p1[0] + (p2[0] - p0[0]) / 6)} ${f(p1[1] + (p2[1] - p0[1]) / 6)}`
+       + ` ${f(p2[0] - (p3[0] - p1[0]) / 6)} ${f(p2[1] - (p3[1] - p1[1]) / 6)}`
+       + ` ${f(p2[0])} ${f(p2[1])}`;
+  }
+  return d;
+}
+
+function guide(mode) {
+  if (mode === 'wheel') {
+    return `<circle r="${R}"/>` + [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(c => {
+      const [x, y] = place(c, mode);
+      return `<text x="${f(x * 1.13)}" y="${f(y * 1.13)}">${c}</text>`;
+    }).join('');
+  }
+  const layout = mode === 'kamea' ? SATURN : ROWS, s = 2 * R / 3;
+  return `<rect x="${-R}" y="${-R}" width="${2 * R}" height="${2 * R}"/>`
+    + `<path d="M${-R / 3} ${-R}V${R}M${R / 3} ${-R}V${R}M${-R} ${-R / 3}H${R}M${-R} ${R / 3}H${R}"/>`
+    + layout.map((n, i) => `<text x="${f((i % 3 - 1) * s - s / 2 + 9)}" y="${f((Math.floor(i / 3) - 1) * s - s / 2 + 11)}">${n}</text>`).join('');
+}
+
+export function sigil(letters, { mode = 'wheel', smooth = false, guides = true, ink = 'currentColor' } = {}) {
+  const raw = [...letters].map(c => place(c, mode));
+  const pts = [], rings = [];
+  raw.forEach(p => {                        // two letters in one cell: stay and mark it
+    if (pts.length && same(pts[pts.length - 1], p)) rings.push(p); else pts.push(p);
+  });
+  let mark = '';
+  if (pts.length) {
+    const [x0, y0] = pts[0], [x1, y1] = pts[pts.length - 1];
+    const prev = pts[pts.length - 2] || [x1, y1 + 1];
+    const len = Math.hypot(x1 - prev[0], y1 - prev[1]) || 1;
+    const nx = -(y1 - prev[1]) / len * 9, ny = (x1 - prev[0]) / len * 9;
+    mark = `<path d="${pathData(pts, smooth)}"/>`
+      + `<circle cx="${f(x0)}" cy="${f(y0)}" r="5" fill="var(--bg, #fff)"/>`
+      + rings.map(p => `<circle cx="${f(p[0])}" cy="${f(p[1])}" r="9"/>`).join('')
+      + (pts.length > 1 ? `<path d="M${f(x1 - nx)} ${f(y1 - ny)}L${f(x1 + nx)} ${f(y1 + ny)}"/>` : '');
+  }
+  const g = guides ? `<g class="guide" fill="none" stroke="currentColor" stroke-width=".6" font-size="8" text-anchor="middle" dominant-baseline="middle">${guide(mode)}</g>` : '';
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-112 -112 224 224" role="img" aria-label="Sigil of the letters ${letters}">`
+    + g + `<g fill="none" stroke="${ink}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${mark}</g></svg>`;
+}
+
+// strings of k letters over an alphabet of a: a!/(a-k)! without repeats, a^k with
+function strings(k, a, repeats) {
+  let n = 1n;
+  for (let i = 0; i < k; i++) n *= BigInt(repeats ? a : Math.max(a - i, 1));
+  return n;
+}
+
+function stats(letters, mode, a, repeats) {
+  const k = letters.length;
+  if (!k) return '';
+  const pts = [...letters].map(c => place(c, mode));
+  let len = 0;
+  for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+  const n = strings(k, a, repeats);
+  const bits = mode === 'wheel' ? Math.log2(Number(n)) : k * Math.log2(9);
+  const nodes = mode === 'wheel'
+    ? [...letters].map(c => index(c)).join(' → ')
+    : [...letters].map(c => value(c)).join(' → ');
+  return `<tr><th>Nodes</th><td>${nodes}</td></tr>`
+    + `<tr><th>Strokes</th><td>${Math.max(k - 1, 0)}</td></tr>`
+    + `<tr><th>Length</th><td>${(len / R).toFixed(2)} R</td></tr>`
+    + `<tr><th>Capacity</th><td>${bits.toFixed(1)} bits`
+    + (mode === 'wheel' ? ` (one of ${n.toLocaleString('en')} possible strings)` : ' at most; letters share cells') + `</td></tr>`;
+}
+
+const root = typeof document !== 'undefined' && document.getElementById('sigil');
+if (root) {
+  const $ = n => root.querySelector(`[name=${n}]`);
+  const out = root.querySelector('.sigil-out'), log = root.querySelector('.sigil-log');
+  let letters = '';
+  const opts = (extra = {}) => ({ mode: $('mode').value, smooth: $('smooth').checked, guides: $('guides').checked, ...extra });
+  const draw = () => {
+    const clean = normalise($('intent').value);
+    letters = reduce(clean, { vowels: $('vowels').checked, repeats: $('repeats').checked });
+    out.innerHTML = sigil(letters, opts());
+    log.innerHTML = `<tr><th>Normalised</th><td>${clean || '(nothing yet)'}</td></tr>`
+      + `<tr><th>Reduced</th><td>${letters} <span>(${letters.length} of ${clean.length})</span></td></tr>`
+      + stats(letters, $('mode').value, $('vowels').checked ? 21 : 26, !$('repeats').checked);
+  };
+  root.addEventListener('input', draw);
+  root.querySelector('.sigil-save').addEventListener('click', () => {
+    const svg = sigil(letters, opts({ guides: false, ink: '#000' })).replace('var(--bg, #fff)', '#fff');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
+    a.download = 'sigil.svg';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
+  draw();
+}

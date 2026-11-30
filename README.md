@@ -12,7 +12,8 @@ Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete,
 | `books/lies.md` | Liber 333: chapters 0 to 91, each with its reading |
 | `books/tarot.md` | The 78 Thoth cards in plain words |
 | `books/about.md` | The front page |
-| `books/chaos.md` | Working notes on chaos magic. Built to `docs/chaos.html`, linked from nowhere and marked noindex |
+| `books/chaos.md` | Working notes on chaos magic: banishing, sigils, a first week, templates. Built to `docs/chaos.html`, linked from nowhere and marked noindex |
+| `docs/sigil.js` | The sigil builder on that page: sentence to letters to a path on a letter wheel or a 3 × 3 square, drawn as SVG. Written by hand, no dependencies |
 | `AGENTS.md` | The rules the readings were written under. Read it before adding or changing one |
 | `build.py` | Turns the four files above into `docs/*.html`. Python 3, no dependencies |
 | `docs/void.js` | The front-page animation (three.js, vendored in `docs/vendor/`), written by hand |

@@ -40,6 +40,7 @@ def inline(s, page=''):
     s = html.escape(s, quote=False)
     s = re.sub(r'"([^"]*)"', r'“\1”', s).replace("'", '’')
     s = re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', r'<a href="\2">\1</a>', s)
+    s = re.sub(r'`([^`]+)`', r'<code>\1</code>', s)
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
     s = re.sub(r'\*(.+?)\*', r'<em>\1</em>', s)
     law = '' if page == 'law' else 'law.html'
@@ -51,8 +52,8 @@ def inline(s, page=''):
 
 
 def prose(lines, page=''):
-    """Paragraphs, ## headings and - lists."""
-    out, para, items = [], [], []
+    """Paragraphs, ## and ### headings, - and 1. lists, | tables | and ``` blocks."""
+    out, para, items, steps, rows, code = [], [], [], [], [], None
 
     def flush():
         if para:
@@ -61,9 +62,37 @@ def prose(lines, page=''):
         if items:
             out.append('<ul>' + ''.join(f'<li>{inline(i, page)}</li>' for i in items) + '</ul>')
             items.clear()
+        if steps:
+            out.append('<ol>' + ''.join(f'<li>{inline(i, page)}</li>' for i in steps) + '</ol>')
+            steps.clear()
+        if rows:
+            head, body = rows[0], [r for r in rows[1:] if not set(''.join(r)) <= set('-: ')]
+            out.append('<div class="tbl"><table><thead><tr>' + ''.join(f'<th>{inline(c, page)}</th>' for c in head)
+                       + '</tr></thead><tbody>' + ''.join(
+                           '<tr>' + ''.join(f'<td>{inline(c, page)}</td>' for c in r) + '</tr>' for r in body)
+                       + '</tbody></table></div>')
+            rows.clear()
 
     for l in lines:
-        if l.startswith('## '):
+        if code is not None:
+            if l.startswith('```'):
+                out.append('<pre><code>' + html.escape('\n'.join(code), quote=False) + '</code></pre>')
+                code = None
+            else:
+                code.append(l)
+        elif l.startswith('```'):
+            flush()
+            code = []
+        elif l.startswith('|'):
+            if not rows:
+                flush()
+            rows.append([c.strip() for c in l.strip().strip('|').split('|')])
+        elif re.match(r'\d+\. ', l):
+            steps.append(l.split('. ', 1)[1])
+        elif l.startswith('### '):
+            flush()
+            out.append(f'<h3 id="{slug(l[4:])}">{inline(l[4:], page)}</h3>')
+        elif l.startswith('## '):
             flush()
             out.append(f'<h2 id="{slug(l[3:])}">{inline(l[3:], page)}</h2>')
         elif l.startswith('- '):
@@ -194,11 +223,13 @@ def stamp(f):
     return f'{f}?v={hashlib.sha256((OUT / f).read_bytes()).hexdigest()[:10]}'
 
 
-def page(name, title, desc, main, hidden=False):
+def page(name, title, desc, main, hidden=False, module=''):
     nav = ''.join(f'<a href="{f}.html"{" aria-current=page" if f == name else ""}>{t}</a>'
                   for f, t in (('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
     script = f'\n<script type="module" src="{stamp("void.js")}"></script>' if name == 'index' else ''
     robots = '\n<meta name="robots" content="noindex, nofollow">' if hidden else ''
+    if module:
+        script = f'\n<script type="module" src="{stamp(module)}"></script>'
     doc = f'''<!doctype html>
 <html lang="en">
 {CREDIT}
@@ -290,13 +321,32 @@ def build_index():
          'Aleister Crowley\'s Book of the Law and Book of Lies, complete, with a straight adult reading beside every verse and the Thoth Tarot tied in.', main)
 
 
+SIGIL = '''<form id="sigil" class="sigil" onsubmit="return false">
+<label>Statement of intent <input name="intent" type="text" value="I sleep seven hours a night" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+<div class="sigil-opts">
+<label>Layout <select name="mode"><option value="wheel">Letter wheel</option><option value="kamea">Square of Saturn</option><option value="rows">Plain 3 × 3 square</option></select></label>
+<label><input name="vowels" type="checkbox" checked> Drop vowels</label>
+<label><input name="repeats" type="checkbox" checked> Drop repeats</label>
+<label><input name="smooth" type="checkbox"> Curve the strokes</label>
+<label><input name="guides" type="checkbox" checked> Show the layout</label>
+</div>
+<div class="sigil-out" aria-live="polite"><noscript>The builder needs JavaScript. The hand method above needs a pen.</noscript></div>
+<div class="tbl"><table class="sigil-log"></table></div>
+<button type="button" class="sigil-save">Save as SVG</button>
+</form>'''
+
+
 def build_chaos():
     """An unlinked notes page: no nav entry, no front-page row, noindex."""
     lines = (SRC / 'chaos.md').read_text(encoding='utf-8').split('\n')
     cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
-    main = (f'<header class="book"><h1>{html.escape(lines[0][2:])}</h1>\n{prose(lines[1:cut], "chaos")}</header>\n'
-            f'<div class="about">\n{prose(lines[cut:], "chaos")}\n</div>')
-    page('chaos', 'Chaos', 'Working notes on chaos magic.', main, hidden=True)
+    jump = '<nav class="jump">' + ''.join(
+        f'<a href="#{slug(l[3:])}">{html.escape(l[3:])}</a>' for l in lines if l.startswith('## ')) + '</nav>'
+    main = (f'<header class="book"><h1>{html.escape(lines[0][2:])}</h1>\n{prose(lines[1:cut], "chaos")}\n{jump}</header>\n'
+            f'<div class="about notes">\n{prose(lines[cut:], "chaos")}\n</div>')
+    if '<p>{{sigil}}</p>' not in main:
+        errors.append('chaos: the {{sigil}} line that places the builder is missing')
+    page('chaos', 'Chaos', 'Working notes on chaos magic.', main.replace('<p>{{sigil}}</p>', SIGIL), hidden=True, module='sigil.js')
 
 
 def main():

@@ -1,8 +1,8 @@
 # Chaos
 
-*Working notes on chaos magic for someone who already has Thelema, tantra, LaVey and ontological coaching in their hands. Unlinked from the rest of the site.*
+*Working notes on chaos magic for someone who already has Thelema, tantra, LaVey, ontological coaching, Jungian inner work and The Artist's Way in their hands. Unlinked from the rest of the site.*
 
-Chaos magic says one thing the older systems only hint at: belief is a tool. You pick one up, use it at full strength, and put it down. What counts is whether the working did anything. You have done most of this already under other names. These notes show where the joins are and what is new.
+Chaos magic says one thing the older systems only hint at: belief is a tool. You pick one up, use it at full strength, and put it down. What counts is whether the working did anything. You have done most of this already under other names. These notes show where the joins are, give you the procedures as steps and tables, and end with templates to copy into your own files.
 
 ## What it is
 
@@ -17,18 +17,207 @@ The whole position fits in four lines.
 
 The slogan is "Nothing is true, everything is permitted." Read it as a working rule. No description of the world is the final one, so you are free to work in whichever serves, and you answer for what you do with that freedom.
 
+Every working, in any tradition, runs the same loop:
+
+```
+intent -> statement -> symbol -> gnosis -> release -> forget -> record -> review
+   ^                                                                        |
+   +------------------------------------------------------------------------+
+```
+
 ## The kit
 
-- **Banishing.** A short rite that opens and closes a working and puts you back at the centre of your own attention. Any will do if you do it daily. You know the Star Ruby (chapter 25). Carroll's version uses five vowels sung at five points of the body. Hine recommends laughter to close.
-- **Gnosis, two roads.** The quiet road: stillness, slow breath, fixed gaze, mantra, exhaustion, until the mind is one point. The loud road: arousal and orgasm, dancing, drumming, pain, fear, rage, laughter. Both end in a second or two when nobody is narrating. That second is what you are after.
-- **Sigils.** Spare's method. Write the intent as one plain sentence. Strike out repeated letters. Draw what is left into a single glyph until you can no longer read it. Bring it to mind at the peak of gnosis. Then destroy it and stop thinking about it. The forgetting is the active step: the wish is taken out of reach of your wanting and your doubt.
-- **Paradigm shifting.** Live inside a belief system you do not hold, completely, for a set time, and then leave. A week as a devout Catholic, a week as a hard materialist. It loosens the belief you are standing in without knowing it, and that one is the dangerous one.
-- **Invocation.** Call a god or a character into yourself and act from it. You become it for the length of the rite and then you take it off.
-- **Evocation and servitors.** Split off a piece of your own mind, give it a name, a shape and one job, and treat it as a separate being. It works for habits and for attention. Give it an end date.
-- **Divination.** Tarot, dice, anything random enough. The [tarot page](https://bboxy450.github.io/bboxs/tarot.html) describes the mechanism.
-- **The diary.** Date, time, what you did, what state you reached, what followed. Nothing else in the kit stops you fooling yourself.
+| Tool | What you do | What it is for |
+|---|---|---|
+| Banishing | A short fixed rite at the start and end | Puts you at the centre of your own attention and closes the working |
+| Gnosis | Bring the mind to one point, by stillness or by overload | The moment a symbol goes in without commentary |
+| Sigil | Encode an intent as a glyph you can't read | Gets a wish past your wanting and your doubt |
+| Paradigm shift | Live in a belief you don't hold, for a set time | Loosens the belief you are standing in without knowing it |
+| Invocation | Call a god or character into yourself and act from it | Borrowing a way of being you don't have yet |
+| Evocation, servitors | Split off part of your mind, name it, give it one job | Habits, attention, things you want handled without thinking |
+| Divination | Put a question beside something random | Hearing what you half know |
+| Diary | Date, act, state, outcome | The only thing here that stops you fooling yourself |
 
-Carroll also sorts magic into eight colours by purpose: octarine for magic itself, black for death, blue for wealth, red for war, yellow for the self, green for love, orange for thinking, purple for sex. It is a filing system. Use it if it helps you see which part of your life you never work on.
+Carroll also sorts magic into eight colours by purpose: octarine for magic itself, black for death, blue for wealth, red for war, yellow for the self, green for love, orange for thinking, purple for sex. It is a filing system. Use it to see which part of your life you never work on.
+
+## Banishing
+
+A banishing is a reset you can run on demand. Done daily, it becomes a switch: the body learns that these movements mean "the ordinary day stops here" and, at the end, "the working is over and I am back". It also gives you a baseline. A banishing that feels flat or scattered tells you your state before you start anything else.
+
+Every banishing has the same five parts, whatever the language.
+
+| Part | What you do | What it does |
+|---|---|---|
+| Arrive | Stand, breathe out slowly | Drops arousal, brings attention into the body |
+| Axis | Mark a vertical line through the body with touch and voice | Attention runs head to feet; the voice vibrates the chest and skull |
+| Quarters | Turn to four directions and mark each with a gesture and a sound | The orienting reflex: you have looked all round and the space is yours |
+| Declare | Say one sentence from the centre | Sets the frame for what follows |
+| Cut | Clap, stamp or laugh | A hard edge. The state ends cleanly |
+
+### A three-minute banishing
+
+1. Stand with your feet under your hips. Take three breaths, each breath out longer than the breath in.
+2. Touch your brow and sing one long **ee**. Throat, **eh**. Heart, **ah**. Belly, **oh**. Base of the spine, **oo**. One full breath for each. Feel where each sound sits. The five vowels down the body are Carroll's idea.
+3. Face east. Draw a large circle or star in the air with your whole arm, and push the breath out sharply through it. Turn left and repeat to the north, west and south. Come back to east.
+4. Stand at the centre with your arms out. Say aloud: `I am here. This space is mine. I begin.`
+5. To close a working, repeat steps 2 to 4 with the last line changed to `It is done. I am back.` Then clap once and laugh out loud, on purpose, until it turns real.
+
+Laughter closes because you can't hold an obsession and a belly laugh in the same second.
+
+### The rites people use
+
+| Rite | Source | Language | Length |
+|---|---|---|---|
+| Lesser Banishing Ritual of the Pentagram | Golden Dawn | Hebrew god-names and archangels | 5 min |
+| Star Ruby | Crowley, chapter 25 | Greek, shouted | 5 min |
+| Gnostic Pentagram Ritual | Carroll | Vowels only, no gods | 5 min |
+| Laughter | Hine | None | 30 sec |
+
+Pick one and keep it for a month. Its value comes from repetition, so the plainest one you will actually do beats the grandest.
+
+When to run it: on waking, before and after any working, on leaving a paradigm week, and whenever something has spooked you.
+
+## Sigils
+
+A sigil is a hash of an intent. The engineering sense is exact.
+
+| Property | A hash | A sigil |
+|---|---|---|
+| Deterministic | Same input, same digest | Same sentence and method, same glyph |
+| Lossy | Many inputs share a digest | Many sentences reduce to the same letters |
+| One-way | You can't recover the input | You can't read the wish off the glyph |
+| Short | Fixed small size | A few strokes |
+
+The one-way property is the whole design. A wish you can read stays in the part of your mind that argues with it: wants it too much, doubts it, checks for it daily. Crowley called that the lust of result (I:44). The glyph carries the intent somewhere your commentary can't follow.
+
+### Lifecycle
+
+| Stage | What you do | Why |
+|---|---|---|
+| 1. State | Write the intent as one sentence | Vague in, vague out |
+| 2. Encode | Reduce the letters and draw one glyph | Take it out of language |
+| 3. Rest | Leave it a day; make a few at once | The link between glyph and sentence fades |
+| 4. Charge | Hold it in view at the peak of gnosis | It goes in while nobody is narrating |
+| 5. Release | Destroy it, banish, do something absorbing | Ends the working |
+| 6. Forget | Don't check, don't brood | Keeps wanting and doubt off it |
+| 7. Review | Open the sealed intent on the check date | Hit or miss, written down |
+
+### The statement of intent
+
+In Flores's terms this is a declaration with conditions of satisfaction. Write it so that a stranger could tell on the check date whether it happened.
+
+- **One outcome.** Two wishes make two sigils.
+- **Positive and present.** `I sleep seven hours a night`, not `I stop staying up late`.
+- **Checkable by a date.** If you can't say how you would know, rewrite it.
+- **Possible.** Aim where a path exists. Rent money, yes. The lottery, no.
+- **Yours.** Work on your own states, habits and openings before you aim at another person's will.
+
+### By hand
+
+This is Spare's method, and the one to learn first.
+
+1. Write the sentence in capitals: `I SLEEP SEVEN HOURS A NIGHT`.
+2. Strike out the vowels: `SLPSVNHRSNGHT`.
+3. Strike out repeats, keeping the first of each: `SLPVNHRGT`.
+4. Draw the letters on top of one another. Share strokes: the upright of P can be the upright of L, R and H. Rotate and mirror freely.
+5. Redraw it three or four times, simpler each time, until it is one figure and you can't find the letters.
+6. Put a ring where your pen starts and a bar where it stops, if you like the look.
+
+As a graph problem: each letter is a small graph of strokes. The sigil is one connected drawing that contains every letter's graph after some rotation, reflection or scaling, with as few edges as you can manage. Step 5 then throws away the proof.
+
+### The builder
+
+The builder below does steps 1 to 3 the same way and replaces the drawing with geometry. It is quicker and less personal than the hand method. Use it to see the pipeline, or as a skeleton to redraw by hand.
+
+{{sigil}}
+
+### The math
+
+Take the alphabet as 26 symbols, A = 0 to Z = 25. A sentence is a string over it.
+
+**Reduce.** Delete vowels, then keep first occurrences. The result is a string of k distinct consonants, k at most 21. There are `21! / (21 - k)!` such strings. For k = 9 that is 106,661,318,400, about 36.6 bits. All the loss happens here: every sentence with the same consonants in the same order of first appearance gives the same sigil.
+
+**Letter wheel.** Put letter i on a circle of radius R at angle `θ = 2πi/26 - π/2`, so A sits at the top:
+
+```
+p(i) = ( R cos θ(i), R sin θ(i) )
+```
+
+The sigil is the path `p(r1) -> p(r2) -> ... -> p(rk)`, a walk on the complete graph with 26 nodes. Two letters d steps apart on the wheel are joined by a chord of length `2R sin(πd/26)`. The map from reduced string to path loses nothing, because the ring and the bar mark the direction. `SLPVNHRGT` is the walk 18, 11, 15, 21, 13, 7, 17, 6, 19.
+
+**Squares.** Give letter i the value `(i mod 9) + 1`. That is the usual English stand-in for the Hebrew table the Golden Dawn used. Three letters share each value, and only I and R share 9. Place value n in a 3 × 3 grid and join the cells in order. The planetary version uses the magic square of Saturn, where every row, column and diagonal sums to 15:
+
+```
+4 9 2
+3 5 7
+8 1 6
+```
+
+`SLPVNHRGT` becomes 1, 3, 7, 4, 5, 8, 9, 7, 2. A square carries at most `k log2(9)` bits, 28.5 for k = 9, so it is a second lossy step. When two letters in a row land in one cell, the builder draws a ring there.
+
+**Curves.** The curved option runs a Catmull-Rom spline through the points. For the segment from P1 to P2, with P0 before and P3 after, the Bézier control points are:
+
+```
+B1 = P1 + (P2 - P0) / 6
+B2 = P2 - (P3 - P1) / 6
+```
+
+### Charging
+
+| Road | Method | Time | Note |
+|---|---|---|---|
+| Quiet | Count breaths until the count runs itself, then stare at the glyph without blinking until it swims | 15 min | Slow, safe, works tired |
+| Sex | Alone or with a partner. Eyes or mind on the glyph through the orgasm | As it takes | The classic. You know it from chapter 36 |
+| Exertion | Sprint, hold a plank or shake to your limit; glyph at the moment you break | 5 min | Good when you can't sit |
+| Laughter or spinning | Force it until it takes over; glyph at the peak | 5 min | Looks silly, works |
+| Death posture | Spare's method: strain and hold the breath to the edge of blackout | 2 min | People faint and fall. If you try it at all, sit on the floor |
+
+Then fire it:
+
+1. Banish.
+2. Take your road to the peak.
+3. At the peak, see the glyph and nothing else for a second or two.
+4. Destroy it: burn the paper or wipe the screen.
+5. Banish with laughter.
+6. Go and do something that takes your whole attention.
+
+On what this does: the settled part is the effect on you. The intent is stated precisely once, set below the level of daily fretting, and your attention is freed to notice openings it would have talked over. Many practitioners report results that look like more than that. Nobody has shown it under controlled conditions. Your log is how you find out what happens for you.
+
+### Sealing the intent
+
+Forgetting is easier when the file helps. Keep the readable intents in one file you open only on check dates, and log each sigil by a hash.
+
+```
+printf '%s' "I sleep seven hours a night" | shasum -a 256 | cut -c1-8
+582634e0
+```
+
+A batch helps too. Gordon White's version is to fire several at once with one near-certainty among them, so that you can't keep track of any single one.
+
+### Other kinds
+
+| Kind | Input | Output | Charge |
+|---|---|---|---|
+| Word, by hand | Sentence | Glyph | Any road |
+| Wheel or square | Sentence | Traced path | Any road |
+| Mantric | Sentence, respelled by sound and scrambled | A nonsense chant | Repeat until the words empty out |
+| Pictorial | An image of the outcome | A stylised drawing | Any road |
+
+## The first week
+
+Three fixed pieces every day. Mornings: morning pages, banish, sit for ten minutes. Evenings: banish, then five lines in the log. On top of that, one new thing a day.
+
+| Day | New today | Log |
+|---|---|---|
+| 1 | Set up the files from the templates below. Learn the banishing by heart | What the banishing felt like, in three words |
+| 2 | The quiet road. Sit and count breaths from one to ten and round again. Each time you lose count, make a tally mark and restart | Number of breaks. Crowley's word, from chapter 47 |
+| 3 | Write five statements of intent. Check each against the rules. Keep the three smallest | Which rule each one first failed |
+| 4 | Make three sigils by hand. Run the same sentences through the builder and compare. Seal the intents | Sigil ids and hashes only |
+| 5 | The loud road with no sigil. Ten minutes of shaking, dancing or hard exercise, then stand still. Find the second when nobody is narrating | How long the gap lasted, by your guess |
+| 6 | Fire one sigil by the quiet road and one by a loud road. Leave the third for next week | Road, peak 0 to 5, anything odd |
+| 7 | No new practice. Read the week's log straight through and fill in the weekly review | The review |
+
+What to expect: the banishing feels like acting for three or four days and then stops feeling like acting. The breath count gets worse before it gets better, because you start noticing breaks you used to miss.
 
 ## What you already have
 
@@ -38,20 +227,202 @@ Carroll also sorts magic into eight colours by purpose: octarine for magic itsel
 
 **The Church of Satan.** LaVey is the nearest cousin. He was an atheist who built a ritual chamber and called it an intellectual decompression chamber: a room where you suspend disbelief on purpose, act the thing out with full emotion, and walk out. That is the chaos magic theory of ritual, written in 1969. His lesser magic is applied psychology, glamour and reading people. The difference is the wardrobe. LaVey fixed one aesthetic and one stance and made them the brand. Chaos magic treats the Satanist as one more costume, and a strong one for anyone who needs to break a taboo or stop apologising.
 
-**Flores and ontological coaching.** This is the bridge nobody else has built for you. Flores says language acts: a declaration by someone with the authority to make it brings a new situation into being. A statement of intent is a declaration. A sigil is a declaration put out of reach of your own assessments. A belief is an assessment you have lived in so long that you take it for an assertion. Paradigm shifting is what the coaches call changing the observer: different observer, different possible actions, different results. Moods as predispositions to act, and the body's shapes as part of the observer, are gnosis and posture work in plain clothes. The exchange runs both ways. Coaching gives magic rigour about what was actually promised, to whom, by when. Magic gives coaching the non-verbal half: the altered state, the image, the night-time side of the mind that does not take requests in sentences.
+**Flores and ontological coaching.** Flores says language acts: a declaration by someone with the authority to make it brings a new situation into being. A statement of intent is a declaration. A sigil is a declaration put out of reach of your own assessments. A belief is an assessment you have lived in so long that you take it for an assertion. Paradigm shifting is what the coaches call changing the observer: different observer, different possible actions, different results. Moods as predispositions to act, and the body's shapes as part of the observer, are gnosis and posture work in plain clothes. The exchange runs both ways. Coaching gives magic rigour about what was actually promised, to whom, by when. Magic gives coaching the non-verbal half: the altered state, the image, the night-time side of the mind that does not take requests in sentences.
 
 **Landmark.** "It's empty and meaningless, and it's empty and meaningless that it's empty and meaningless" is "nothing is true" delivered to a hotel ballroom. Separating what happened from the story about it is the first move of paradigm work. A possibility created by declaration is an enchantment. A racket is what a chaos magician calls a personal demon: name it, draw it, find out what it gets paid, and bargain or bind. Keep the distinctions and judge the machine. Landmark runs on enrolment, the technique delivered inside a recruitment engine with one approved vocabulary. Chaos magic's rule is the reverse: take the tool and leave the building.
 
+**Jung and Inner Work.** Robert Johnson's book is a magical manual that never uses the word. His dreamwork has four steps: associations, dynamics, interpretation, ritual. His active imagination has four: invite the figure, hold a real dialogue, bring your own values to it, make it concrete with a physical act. The last step of each is the one most analysis skips and all magic keeps: do something with the body, or it stays an idea. Active imagination is evocation done with good manners. A complex is a servitor nobody remembers building. The shadow is the demon work, and Jung's rule holds in a temple too: what you won't meet inside, you meet outside as fate. Archetypes are god-forms with a clinical name. What Jung adds to chaos magic is the ethical step. The figure gets a hearing and you keep your own values. Chaos magicians who skip that step get run by what they called up.
+
+**The Artist's Way.** You have already lived a twelve-week magical retirement. Morning pages are a daily banishing by pen: three pages that drain the commentary so the rest of the day has room. The artist date is deliberate input, a small weekly offering to the part of you that makes things. Cameron's Censor is the same figure Carroll calls the psychic censor, the voice that edits out anything that doesn't fit. Her synchronicity is what a magician logs as a result. And the book runs on a chosen belief, the Great Creator, that you were told to work inside whether you held it or not. That is paradigm shifting, taught kindly. Keep the pages. They are the best-tested daily practice on this list.
+
 **Everything else you have tried.** Moving through several spiritualities is paradigm shifting done by accident. The difference now is that you choose the paradigm, set the dates and take notes.
 
-## A first month
+### How the pieces sit in a day
 
-- **Daily.** Banish morning and night. Ten minutes of the quiet road. Three lines in the diary.
-- **Week one.** One sigil for something small and checkable inside the month. Charge it, destroy it, and leave it alone.
-- **Week two.** Paradigm week. Pick a worldview you find faintly embarrassing and live in it: its prayers, its explanations, its rules. Leave it on the seventh day and write what you could see from inside it.
-- **Week three.** Build one servitor for one habit. Name, shape, job, feeding rule, end date.
-- **Week four.** Invoke something you are not. If you lean Mars, call Venus. Act from it for an evening.
-- **Day thirty.** Read the diary straight through. Count the hits and the misses. Keep what worked.
+| When | Practice | From | Minutes |
+|---|---|---|---|
+| On waking | Dream record, before anything else | Jung, Johnson | 5 |
+| Morning | Morning pages, unread and unedited | Cameron | 25 |
+| Morning | Banish, then sit | Chaos, yoga | 13 |
+| Day | One declared intent for the day, with its conditions | Flores | 1 |
+| Evening | Banish, then the log | Chaos | 8 |
+| Weekly | Artist date; one working; the review | Cameron, chaos | 120 |
+
+The pages and the log are different instruments. The pages are a drain: write them, don't reread them. The log is a lab notebook: short, dated and reread every week.
+
+## The rest of the month
+
+- **Week two.** Paradigm week. Pick a worldview you find faintly embarrassing and live in it: its prayers, its explanations, its rules. Fill in the paradigm sheet on day one and day seven. Fire the third sigil.
+- **Week three.** Build one servitor for one habit, from the spec below. Take one dream through Johnson's four steps, ending in a physical act.
+- **Week four.** Invoke something you are not. If you lean Mars, call Venus. Act from it for an evening. Then meet one racket in active imagination and fill in the demon sheet.
+- **Day thirty.** Read the whole log. Open the sealed intents that have come due. Count hits and misses. Keep what worked.
+
+## Templates
+
+Plain Markdown. Copy each into its own file.
+
+### Daily log
+
+```
+## 2026-12-01 Tue
+sleep: 7h   mood on waking: flat / ok / bright
+dream: (one line, or "none")
+pages: y/n   banish am: y/n   sit: 10 min, 14 breaks   banish pm: y/n
+intent for the day: 
+what I did: 
+state reached (0-5): 
+what happened: 
+odd coincidences: 
+```
+
+### Working record
+
+```
+# W-007  2026-12-06  21:40-22:05
+purpose:        (one line; or a sigil id if sealed)
+paradigm:       (whose world is this working in)
+method:         sigil / invocation / evocation / divination / other
+road:           quiet / sex / exertion / laughter
+banish open:    y    banish close: y
+peak (0-5):     
+what I did:     
+what I noticed: 
+check date:     2027-01-06
+result:         (leave empty until the check date)
+```
+
+### Sigil log and sealed intents
+
+```
+# sigils.md
+| id    | made       | fired      | road  | peak | check      | hash     | result |
+|-------|------------|------------|-------|------|------------|----------|--------|
+| S-001 | 2026-12-04 | 2026-12-06 | quiet | 3    | 2027-01-06 | 582634e0 |        |
+
+# sealed.md  (open on check dates only)
+S-001: I sleep seven hours a night
+       satisfied if: the sleep column in the log averages 7h or more for the two weeks before the check date
+```
+
+### Statement of intent check
+
+```
+intent:                 
+one outcome?            y/n
+positive and present?   y/n
+how I will know:        
+by when:                
+a path exists?          y/n
+whose will it touches:  
+```
+
+### Paradigm week
+
+```
+# P-01  entered 2026-12-08  leaves 2026-12-14
+the belief, in one sentence: 
+its rules for the week (three, concrete): 
+its daily practice: 
+what it explains well: 
+what it can't see: 
+what I could see from inside it that I couldn't before: 
+what I wanted to keep on day seven: 
+exit: banish, and say aloud "I put this down."
+```
+
+### Grounding an assessment
+
+Flores's test for any belief you catch yourself living in.
+
+```
+the assessment:              "I am not a disciplined person"
+for the sake of what do I hold it?  
+by what standard?            
+assertions for it (facts a witness would agree to): 
+assertions against it:       
+who else holds it of me, and have I asked them? 
+the declaration I make instead: 
+first action, by when:       
+```
+
+### Dream record
+
+Johnson's four steps.
+
+```
+# D-012  2026-12-03
+the dream, present tense, no commentary: 
+
+1. associations   (each image: every association it sparks; keep the ones that click)
+2. dynamics       (what part of me, and what is going on in my life, is each image)
+3. interpretation (one sentence: what is the dream saying I should know or do)
+4. ritual         (one small physical act today that honours it)
+done: y/n
+```
+
+### Active imagination
+
+```
+# A-004  2026-12-10
+who or what I invited:    
+where we met:             
+the dialogue, verbatim:   
+what it wants:            
+what I answered from my own values: 
+what we agreed:           
+the physical act that makes it real, by when: 
+```
+
+### Servitor spec
+
+```
+name:        
+purpose:     (one job, one sentence)
+trigger:     (what wakes it)
+action:      (what it does when woken)
+form:        (shape, colour, sound)
+sigil:       (id)
+fed by:      (the small act that keeps it alive)
+may not:     (limits)
+ends:        (a date, or a condition; then thank it and take it apart)
+```
+
+### Demon sheet
+
+For a racket, a complex or a habit that runs you.
+
+```
+its name:             
+when it shows up:     
+what it says:         
+what it gets paid:    (being right, being safe, being looked after)
+what it costs:        
+what it protects:     
+what it would take instead: 
+the bargain, with a date: 
+```
+
+### Weekly review
+
+```
+# week of 2026-12-01
+| measure                 | target | actual |
+|-------------------------|--------|--------|
+| pages                   | 7      |        |
+| banishings              | 14     |        |
+| sits                    | 7      |        |
+| breaks per sit, average | down   |        |
+| dreams recorded         | any    |        |
+| workings                | 1      |        |
+| artist date             | 1      |        |
+| sleep, average          | 7h     |        |
+
+what worked: 
+what I avoided: 
+one thing to stop: 
+one thing to start: 
+intents come due this week, hit or miss: 
+```
 
 ## Where it goes wrong
 
@@ -59,6 +430,7 @@ Carroll also sorts magic into eight colours by purpose: octarine for magic itsel
 - **Results as the whole point.** The sorcerer of chapter 27 gets every power and is still only himself. Results tell you the technique works. They don't tell you what is worth doing.
 - **The diary that only records hits.** Coincidence is plentiful and memory edits in your favour. Write the prediction before the outcome.
 - **Never staying anywhere.** Swapping systems every fortnight feels like freedom and builds nothing. Depth needs a year in one place now and then.
+- **Templates in place of practice.** A full set of files is satisfying to an engineer and proves nothing. One banishing done beats ten specs written.
 - **The body's limits.** Sleep loss, fasting, drugs and long solitary trance all work, and all can tip a mind over. The people who get hurt are mostly the ones working alone, hard, with no one to tell them they have gone strange. Have someone.
 
 ## Books
@@ -67,7 +439,10 @@ Carroll also sorts magic into eight colours by purpose: octarine for magic itsel
 - Peter Carroll, *Liber Null & Psychonaut* and *Liber Kaos*. The founding manuals.
 - Ray Sherwin, *The Book of Results*. Sigils, plainly.
 - Phil Hine, *Condensed Chaos* and *Prime Chaos*. Start here.
+- Gordon White, *The Chaos Protocols*. Sigils in batches, and practical enchantment.
 - Ramsey Dukes, *SSOTBME*. Magic, art, religion and science as four ways of thinking.
 - Robert Anton Wilson, *Prometheus Rising*. Belief systems as tunnels you can change.
+- Robert A. Johnson, *Inner Work*. Dreams and active imagination, step by step.
+- Julia Cameron, *The Artist's Way*. Pages, dates and the Censor.
 - Fernando Flores and Terry Winograd, *Understanding Computers and Cognition*; Rafael Echeverría, *Ontología del lenguaje*. The language side.
 - J. L. Austin, *How to Do Things with Words*. Where the speech acts come from.

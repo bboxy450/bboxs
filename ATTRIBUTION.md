@@ -20,7 +20,7 @@
 
 Two departures from the 1913 pages of *The Book of Lies*: the endnotes are left out, and four things that are pictures or typesetting in the original (the seal in chapter 49, the photograph in chapter 77, the sigil in chapter 87, the braces in chapter 47) are described in square brackets.
 
-- `books/chaos.md` is written for this project in our own words. It describes methods published by Austin Osman Spare, Peter Carroll, Ray Sherwin and Phil Hine, and ideas of Anton LaVey, Fernando Flores and Landmark, and quotes none of them beyond a phrase.
+- `books/chaos.md` is written for this project in our own words. It describes methods published by Austin Osman Spare, Peter Carroll, Ray Sherwin, Phil Hine and Gordon White, and ideas of Anton LaVey, Fernando Flores, Landmark, Robert A. Johnson and Julia Cameron, and quotes none of them beyond a phrase. The banishing script, the templates and `docs/sigil.js` are our own; the letter wheel and the square of Saturn are traditional sigil layouts.
 
 ## Sources used for the corrections
 
