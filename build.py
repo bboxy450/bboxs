@@ -339,7 +339,22 @@ SIGIL = '''<form id="sigil" class="sigil" onsubmit="return false">
 <div class="sigil-out" aria-live="polite"><noscript>The builder needs JavaScript. The hand method above needs a pen.</noscript></div>
 <div class="tbl"><table class="sigil-log"></table></div>
 <button type="button" class="sigil-save">Save as SVG</button>
+<h4>A prompt for an artist</h4>
+<div class="sigil-opts">
+<label>Style <select name="style"><option value="brush">Ink and brush</option><option value="pen">Fine pen, automatic drawing</option><option value="woodcut">Woodcut</option><option value="stone">Cut in stone</option><option value="neon">Neon line</option><option value="chalk">Chalk on slate</option><option value="wax">Sealing wax</option></select></label>
+<label>For <select name="target"><option value="image">An image model</option><option value="svg">An LLM, as SVG</option></select></label>
+</div>
+<label>Prompt <textarea name="prompt" rows="12" readonly spellcheck="false"></textarea></label>
+<button type="button" class="sigil-copy">Copy the prompt</button>
 </form>'''
+
+
+ORACLE = '''<div id="oracle" class="sigil oracle">
+<div class="sigil-opts"><button type="button" data-draw="1">Draw one Thoth card</button><button type="button" data-draw="3">Draw three</button></div>
+<ol class="oracle-cards" aria-live="polite"></ol>
+<div class="sigil-opts"><button type="button" data-cast>Cast a hexagram</button></div>
+<div class="oracle-hex" aria-live="polite"><noscript>The oracles need JavaScript. Cards and coins do not.</noscript></div>
+</div>'''
 
 
 def build_chaos():
@@ -350,9 +365,11 @@ def build_chaos():
         f'<a href="#{slug(l[3:])}">{html.escape(l[3:])}</a>' for l in lines if l.startswith('## ')) + '</nav>'
     main = (f'<header class="book"><h1>{html.escape(lines[0][2:])}</h1>\n{prose(lines[1:cut], "chaos")}\n{jump}</header>\n'
             f'<div class="about notes">\n{prose(lines[cut:], "chaos")}\n</div>')
-    if '<p>{{sigil}}</p>' not in main:
-        errors.append('chaos: the {{sigil}} line that places the builder is missing')
-    page('chaos', 'Chaos', 'Working notes on chaos magic.', main.replace('<p>{{sigil}}</p>', SIGIL), hidden=True, module='sigil.js charts.js')
+    for mark, tool in (('{{sigil}}', SIGIL), ('{{oracle}}', ORACLE)):
+        if f'<p>{mark}</p>' not in main:
+            errors.append(f'chaos: the {mark} line that places a tool is missing')
+        main = main.replace(f'<p>{mark}</p>', tool)
+    page('chaos', 'Chaos', 'Working notes on chaos magic.', main, hidden=True, module='sigil.js oracle.js charts.js')
 
 
 def main():

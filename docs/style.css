@@ -226,3 +226,17 @@ pre.mermaid { font-size: .85rem; }
 .fig { margin: 0 0 1.5rem; }
 .fig img { display: block; width: 100%; max-width: 36rem; height: auto; margin: 0 auto; }
 .chart svg.pele-timeline { min-width: 40rem; max-width: none !important; }
+.oracle .sigil-opts { margin: 0 0 .8rem; }
+.oracle-cards { list-style: none; padding: 0; margin: 0 0 1.2rem; display: flex; flex-wrap: wrap; gap: .6rem; }
+.oracle-cards li { border: 1px solid var(--line); border-radius: 6px; padding: .6rem .9rem; background: var(--bg2); }
+.oracle-cards span { display: block; font-size: .9rem; color: var(--dim); }
+.oracle-cards a { font: 400 1.5rem/1.2 var(--text); }
+.oracle-hex { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; }
+.oracle-hex figure { margin: 0; width: 11rem; }
+.oracle-hex svg { display: block; width: 7rem; height: auto; margin-bottom: .5rem; }
+.oracle-hex figcaption b, .oracle-hex figcaption span { display: block; }
+.oracle-hex figcaption span { font-size: .9rem; color: var(--dim); }
+.oracle-hex p { margin: 0; align-self: center; color: var(--dim); }
+.sigil h4 { font: 700 1rem/1.4 var(--plain); margin: 1.5rem 0 .6rem; }
+.sigil textarea { display: block; width: 100%; margin-top: .3rem; font: 400 .9rem/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--ink); background: var(--bg2); border: 1px solid var(--line); border-radius: 6px; padding: .7rem; resize: vertical; }
+.sigil-copy { margin-top: .7rem; }

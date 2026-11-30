@@ -18,6 +18,10 @@ mindmap
     Gnosis
       Quiet road
       Loud road
+    Divination
+      Thoth
+      Other decks
+      I Ching
     Sigils
       State
       Encode
@@ -113,7 +117,7 @@ flowchart LR
 | Paradigm shift | Live in a belief you don't hold, for a set time | Loosens the belief you are standing in without knowing it |
 | Invocation | Call a god or character into yourself and act from it | Borrowing a way of being you don't have yet |
 | Evocation, servitors | Split off part of your mind, name it, give it one job | Habits, attention, things you want handled without thinking |
-| Divination | Put a question beside something random | Hearing what you half know |
+| Divination | Put a question beside a card or a hexagram | Hearing what you half know; aiming and reading a working |
 | Diary | Date, act, state, outcome | The only thing here that stops you fooling yourself |
 
 Carroll also sorts magic into eight colours by purpose. It is a filing system. Use it to see which part of your life you never work on.
@@ -251,6 +255,21 @@ The builder below does steps 1 to 3 the same way and replaces the drawing with g
 
 {{sigil}}
 
+The geometry is the deterministic half. Drawing is the other half, and it is where the sigil becomes yours. Under the drawing the builder writes a prompt you can hand to an image model or an LLM: the reduced letters, the path as a skeleton, a style, and the rules of a good sigil. The sentence is never in the prompt, so the wish stays sealed and the artist works blind, as it should. Generate several, pick the one that pulls at you, and redraw it once by hand before you charge it. Your hand has to have been in it.
+
+```mermaid
+flowchart LR
+  S[Sentence] --> R[Reduced letters]
+  R --> P[Path on the wheel or square]
+  P --> D[Deterministic sigil]
+  P --> Q[Prompt: letters, skeleton, style]
+  Q --> A[Image model or LLM]
+  A --> V[Several versions]
+  V --> H[Pick one, redraw by hand]
+  D --> H
+  H --> C([Charge])
+```
+
 ### The math
 
 Take the alphabet as 26 symbols, A = 0 to Z = 25. A sentence is a string over it.
@@ -337,6 +356,114 @@ A batch helps too. Gordon White's version is to fire several at once with one ne
 | Wheel or square | Sentence | Traced path | Any road |
 | Mantric | Sentence, respelled by sound and scrambled | A nonsense chant | Repeat until the words empty out |
 | Pictorial | An image of the outcome | A stylised drawing | Any road |
+
+## Divination
+
+Your main instrument is already here. Divination is how the loop gets its eyes: it tells you what to aim at before a working, and how to read what came back after one.
+
+```mermaid
+flowchart LR
+  Q[A question] --> D[Divination]
+  D --> I[Statement of intent]
+  I --> W([The working])
+  W --> R[Result]
+  R --> D2[Divination]
+  D2 --> L[Log]
+  L --> Q
+```
+
+The mechanism is the one on the [tarot page](https://bboxy450.github.io/bboxs/tarot.html): a question, a random symbol, and a mind that can't leave the two unjoined. What it joins them with is usually something you half knew. It feels as if the oracle knew, and that feeling is part of how it works: you give the answer a hearing you would not give your own opinion.
+
+### Which oracle
+
+```mermaid
+flowchart TD
+  Q{What kind of question?}
+  Q -- What is going on in me or between us --> T[Thoth: one card or three]
+  Q -- How is this changing, and how do I act --> Y[I Ching]
+  Q -- Yes or no --> X[Rewrite the question]
+  Q -- What should today be about --> O[One card at dawn]
+  X --> Q
+```
+
+| Oracle | Unit | Outcomes | Bits | Good at |
+|---|---|---|---|---|
+| Thoth, one card | A picture | 78 | 6.3 | A state, a mood, what is being avoided |
+| Thoth, three cards in order | A sentence | 456,456 | 18.8 | A story: behind, now, heading |
+| I Ching, one hexagram | A situation | 64 | 6.0 | Where you stand |
+| I Ching, with changing lines | A situation and its next one | 4,096 | 12.0 | Timing, and how to move |
+
+A yes-or-no question wastes either oracle. One bit is all you asked for, and you will argue with it anyway.
+
+### Three decks
+
+You have read with all three families. They are different instruments.
+
+| | Thoth | Rider-Waite-Smith | Marseille |
+|---|---|---|---|
+| Made | Crowley and Harris, 1938 to 1943 | Waite and Pamela Colman Smith, 1909 | French pattern, 17th and 18th centuries |
+| Small cards | Abstract, each with a one-word title | Full scenes with people | Plain pips |
+| Read by | The title, the planet and sign, the neighbours | The scene | Number and suit |
+| Reversals | None; neighbours strengthen or weaken | Common | Rare |
+| Trump 8 and 11 | Adjustment, Lust | Strength, Justice | Justice, Strength |
+| Courts | Knight, Queen, Prince, Princess | King, Queen, Knight, Page | King, Queen, Knight, Page |
+
+The court cards are where people trip when they change decks:
+
+```mermaid
+flowchart LR
+  subgraph thoth[Thoth]
+    TK[Knight]
+    TQ[Queen]
+    TP[Prince]
+    TS[Princess]
+  end
+  subgraph rws[Rider-Waite-Smith]
+    RK[King]
+    RQ[Queen]
+    RN[Knight]
+    RP[Page]
+  end
+  TK --> RK
+  TQ --> RQ
+  TP --> RN
+  TS --> RP
+```
+
+The Thoth Knight is the father, on horseback. The Rider knight is the son, and matches the Thoth Prince in his chariot.
+
+Switching decks is a small paradigm shift. The Rider deck tells you a story with people in it. Marseille gives you almost nothing and makes you do the work. Thoth gives you a system: every small card is a planet in a sign, and every trump a path on the Tree. Use the one whose kind of answer you need.
+
+### The I Ching as a machine
+
+Six lines, each broken or whole: `2^6 = 64` hexagrams. Each line also comes old or young, and old lines flip. That gives `4^6 = 4,096` castings, each a hexagram and the one it is turning into.
+
+| Line | Three coins | Yarrow stalks | Means |
+|---|---|---|---|
+| 6, old yin | 1 in 8 | 1 in 16 | Broken, turning whole |
+| 7, young yang | 3 in 8 | 5 in 16 | Whole, staying |
+| 8, young yin | 3 in 8 | 7 in 16 | Broken, staying |
+| 9, old yang | 1 in 8 | 3 in 16 | Whole, turning broken |
+
+The two methods are different dice. Coins are symmetric. Stalks are not: a broken line stays put seven times in eight, a whole line five times in eight. Stalk readings move less, and when they move it is more often yang giving way.
+
+The difference from tarot is the grammar. A card is a noun. A hexagram with moving lines is a verb: this, becoming that. Crowley used the Yi for much of his later life, and when he wrote up the Thoth court cards he gave each one a hexagram.
+
+### Cast here
+
+The buttons use the browser's secure random source. Real cards and coins put your hands in it, and the handling is part of what gets you into the right state. Use this when you have neither with you. Nothing is saved.
+
+{{oracle}}
+
+### Reading well
+
+1. Write the question down before you draw. One sentence, open, about you.
+2. Banish. A reading is a working.
+3. Draw once. The second draw is you shopping for a better answer.
+4. Say what you see before you look anything up: the picture, the detail that caught you, the feeling.
+5. Then the book. Thoth: the title, the neighbours, the notes. I Ching: the hexagram, then only the moving lines.
+6. End with one action and a date.
+7. Log it, and come back on the date.
 
 ## The first week
 
@@ -440,7 +567,7 @@ He also lists four jobs a myth does: it opens you to awe, gives a picture of the
 |---|---|---|---|
 | On waking | Dream record, before anything else | Jung, Johnson | 5 |
 | Morning | Morning pages, unread and unedited | Cameron | 25 |
-| Morning | Banish, then sit | Chaos, yoga | 13 |
+| Morning | Banish, then sit, then one card | Chaos, yoga, Thoth | 15 |
 | Day | One declared intent for the day, with its conditions | Flores | 1 |
 | Evening | Banish, then the log | Chaos | 8 |
 | Weekly | Artist date; one working; the review | Cameron, chaos | 120 |
@@ -448,7 +575,7 @@ He also lists four jobs a myth does: it opens you to awe, gives a picture of the
 ```mermaid
 pie title A day, in minutes
   "Morning pages" : 25
-  "Banish and sit" : 13
+  "Banish, sit, one card" : 15
   "Evening banish and log" : 8
   "Dream record" : 5
   "Intent for the day" : 1
@@ -474,7 +601,7 @@ timeline
 
 ## Templates
 
-Plain Markdown. Copy each into its own file. There are twelve.
+Plain Markdown. Copy each into its own file. There are thirteen.
 
 ### Daily log
 
@@ -482,6 +609,7 @@ Plain Markdown. Copy each into its own file. There are twelve.
 ## 2026-12-01 Tue
 sleep: 7h   mood on waking: flat / ok / bright
 dream: (one line, or "none")
+card of the day: 
 pages: y/n   banish am: y/n   sit: 10 min, 14 breaks   banish pm: y/n
 intent for the day: 
 what I did: 
@@ -517,6 +645,22 @@ result:         (leave empty until the check date)
 # sealed.md  (open on check dates only)
 S-001: I sleep seven hours a night
        satisfied if: the sleep column in the log averages 7h or more for the two weeks before the check date
+```
+
+### Reading record
+
+```
+# R-021  2026-12-05  07:10
+question (written before the draw): 
+oracle:        Thoth / other deck / I Ching (coins / stalks)
+drawn:         (cards in order, or hexagram, lines and the second hexagram)
+first sight:   (what I saw and felt before any book)
+the book:      (titles, neighbours and dignity; or judgment and moving lines)
+the story, in two sentences: 
+what it accounts for: 
+what it leaves out: 
+one action, by when: 
+looked back on (date): right / wrong / can't tell
 ```
 
 ### Statement of intent check
@@ -674,6 +818,7 @@ intents come due this week, hit or miss:
 
 - **The one who sees through everything.** The chaos magician's own trap. "All belief is a tool" hardens into a belief, and into a pose of being above the people who merely believe. When you notice the pose, go and believe something for a week.
 - **Results as the whole point.** The sorcerer of chapter 27 gets every power and is still only himself. Results tell you the technique works. They don't tell you what is worth doing.
+- **Asking again.** Drawing until the cards agree with you turns an oracle into a mirror. One question, one draw, and live with it until the date.
 - **The diary that only records hits.** Coincidence is plentiful and memory edits in your favour. Write the prediction before the outcome.
 - **Never staying anywhere.** Swapping systems every fortnight feels like freedom and builds nothing. Depth needs a year in one place now and then.
 - **Templates in place of practice.** A full set of files is satisfying to an engineer and proves nothing. One banishing done beats ten specs written.
@@ -685,6 +830,8 @@ intents come due this week, hit or miss:
 - Peter Carroll, *Liber Null & Psychonaut* and *Liber Kaos*. The founding manuals.
 - Ray Sherwin, *The Book of Results*. Sigils, plainly.
 - Phil Hine, *Condensed Chaos* and *Prime Chaos*. Start here.
+- Aleister Crowley, *The Book of Thoth*; Lon Milo DuQuette, *Understanding Aleister Crowley's Thoth Tarot*. The deck, from its maker and from its best explainer.
+- *The I Ching or Book of Changes*, Wilhelm and Baynes. The standard English text.
 - Gordon White, *The Chaos Protocols*. Sigils in batches, and practical enchantment.
 - Ramsey Dukes, *SSOTBME*. Magic, art, religion and science as four ways of thinking.
 - Robert Anton Wilson, *Prometheus Rising*. Belief systems as tunnels you can change.

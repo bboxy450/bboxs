@@ -12,6 +12,8 @@
 //              square: letter i has value (i mod 9) + 1 and sits in that cell
 //              kamea:  same value, cell taken from the magic square of Saturn
 //   path       straight chords, or a Catmull-Rom spline through the points
+//   prompt     the same letters and path, worded as a brief for an image model
+//              or an LLM. The sentence itself is never put in the prompt.
 //
 // The mark starts at a ring and ends at a bar, the old convention.
 
@@ -100,6 +102,33 @@ export function sigil(letters, { mode = 'wheel', smooth = false, guides = true, 
     + g + `<g fill="none" stroke="${ink}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${mark}</g></svg>`;
 }
 
+const STYLES = {
+  brush: 'black ink on rough paper, one loaded brush, dry edges where the stroke runs out',
+  pen: 'automatic drawing in fine pen, a thin nervous line with small flourishes, early twentieth-century occult art',
+  woodcut: 'heavy woodcut, solid black on cream, bold uneven edges',
+  stone: 'cut into dark stone in shallow relief, lit from one side',
+  neon: 'one glowing line on black, clean vector, soft bloom',
+  chalk: 'white chalk on a slate floor, slightly smudged',
+  wax: 'pressed into red sealing wax, seen from above',
+};
+
+// A brief for an artist that is not you. It carries letters and geometry only.
+export function prompt(letters, { mode = 'wheel', style = 'brush', target = 'image' } = {}) {
+  if (!letters) return '';
+  const pts = [...letters].map(c => place(c, mode)).filter((p, i, a) => !i || !same(a[i - 1], p));
+  return [
+    'Draw one sigil: a single abstract glyph for ritual use.',
+    `Source letters, in order: ${[...letters].join(' ')}. Merge their strokes into one connected figure. Share stems and curves between letters, rotate and mirror them freely, and simplify until no letter can be read.`,
+    `Skeleton to interpret, as an SVG path in a 224 by 224 square centred on 0,0: ${pathData(pts, false)}. Keep its order of turns and its overall balance. You may curve, thicken, taper or ornament the strokes, and you may depart from it where the figure asks for it.`,
+    'Mark the start of the line with a small ring and the end with a short bar.',
+    `Style: ${STYLES[style]}.`,
+    'Rules: one glyph, centred, with clear space round it. Two tones only. No readable letters, words or numbers. No border, frame or extra symbols. No face or figure.',
+    target === 'svg'
+      ? 'Output: one self-contained SVG, viewBox -112 -112 224 224, strokes only, no text elements, nothing but the SVG in your reply.'
+      : 'Output: one square image.',
+  ].join('\n\n');
+}
+
 // strings of k letters over an alphabet of a: a!/(a-k)! without repeats, a^k with
 function strings(k, a, repeats) {
   let n = 1n;
@@ -128,7 +157,7 @@ function stats(letters, mode, a, repeats) {
 const root = typeof document !== 'undefined' && document.getElementById('sigil');
 if (root) {
   const $ = n => root.querySelector(`[name=${n}]`);
-  const out = root.querySelector('.sigil-out'), log = root.querySelector('.sigil-log');
+  const out = root.querySelector('.sigil-out'), log = root.querySelector('.sigil-log'), brief = $('prompt');
   let letters = '';
   const opts = (extra = {}) => ({ mode: $('mode').value, smooth: $('smooth').checked, guides: $('guides').checked, ...extra });
   const draw = () => {
@@ -138,6 +167,7 @@ if (root) {
     log.innerHTML = `<tr><th>Normalised</th><td>${clean || '(nothing yet)'}</td></tr>`
       + `<tr><th>Reduced</th><td>${letters} <span>(${letters.length} of ${clean.length})</span></td></tr>`
       + stats(letters, $('mode').value, $('vowels').checked ? 21 : 26, !$('repeats').checked);
+    brief.value = prompt(letters, { mode: $('mode').value, style: $('style').value, target: $('target').value });
   };
   root.addEventListener('input', draw);
   root.querySelector('.sigil-save').addEventListener('click', () => {
@@ -147,6 +177,12 @@ if (root) {
     a.download = 'sigil.svg';
     a.click();
     URL.revokeObjectURL(a.href);
+  });
+  const copy = root.querySelector('.sigil-copy');
+  copy.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(brief.value); } catch { brief.select(); document.execCommand('copy'); }
+    copy.textContent = 'Copied';
+    setTimeout(() => { copy.textContent = 'Copy the prompt'; }, 1500);
   });
   draw();
 }
