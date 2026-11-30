@@ -1,6 +1,6 @@
 # Chaos
 
-*Working notes on chaos magic for someone who already has Thelema, tantra, LaVey, ontological coaching, Jungian inner work and The Artist's Way in their hands. Unlinked from the rest of the site.*
+*Working notes on chaos magic for someone arriving with a full toolkit: Thelema, tantra, LaVey, ontological coaching, Jung, Campbell, Lanoff and The Artist's Way. Unlinked from the rest of the site.*
 
 Chaos magic says one thing the older systems only hint at: belief is a tool. You pick one up, use it at full strength, and put it down. What counts is whether the working did anything. You have done most of this already under other names. These notes show where the joins are, give you the procedures as steps and tables, and end with templates to copy into your own files.
 
@@ -16,6 +16,19 @@ The whole position fits in four lines.
 - **Results are the test.** Write down what you did and what happened. Keep the misses.
 
 The slogan is "Nothing is true, everything is permitted." Read it as a working rule. No description of the world is the final one, so you are free to work in whichever serves, and you answer for what you do with that freedom.
+
+### Myth as a tool
+
+Carroll says belief. Lanoff says myth. Campbell says mythology. They are pointing at one thing at three sizes, and each size has its own tool.
+
+| Size | What it is | Tool |
+|---|---|---|
+| A belief | One sentence you live inside | Sigil, or grounding the assessment |
+| A myth | A belief with characters and a plot | Paradigm week; the myth sheet |
+| A mythology | A whole cast and cosmos | Invocation; a pantheon worked for a season |
+| A life-shape | The plot you think your life is following | Campbell's journey, used as a map |
+
+A myth does more than a bare belief because it hands you a role, a sequence and an ending. That is why it grips harder, and why it is worth choosing on purpose. The working rule: strip a myth to see what it was doing, then decide whether to wear it, with a date for taking it off.
 
 Every working, in any tradition, runs the same loop:
 
@@ -223,13 +236,26 @@ What to expect: the banishing feels like acting for three or four days and then 
 
 **Thelema and the O.T.O.** Crowley gave chaos magic its founding sentence in 1909: by doing certain things certain results will follow, and don't give the things objective reality. "Delivered from the lust of result" (I:44) is Spare's forgetting, written down nine years before Spare printed his. The Book of Lies trains the same muscle as paradigm shifting: chapter 39 has you hold A and not-A until something gives. The sex magick of chapter 36 is a sigil charged by the loud road. What chaos magic drops is the story: the Aeon, the prophet, the grades, the one authorised book. The real disagreement is True Will. Thelema says you have one orbit and the work is to find it. Carroll says you are a committee of selves and can add members. You don't have to settle it. Work a month under each and read the diary.
 
-**Tantra.** You already treat the body as the instrument, and you know that arousal held and not spent is a state you can steer. That is the loud road done with skill. Deity practice is invocation with one extra step that chaos magic had to relearn: build the deity, become the deity, then dissolve the deity into nothing. The dissolving is what stops a practice turning into a possession or a religion. Mantra and breath are the quiet road. What chaos magic adds is permission to swap the pantheon. What tantra adds back is patience, and a lineage's hard-won knowledge of what goes wrong.
+**Tantra.** You already treat the body as the instrument, and you know that arousal held and not spent is a state you can steer. That is the loud road done with skill. Lanoff's Tantra Authority is the stripped version: breath, sound, movement, touch and attention as the working parts, with the lineage and the sacred-sex branding taken off. Two of its rules belong in any temple. Safety comes first, because a body that feels judged or coerced won't open, whatever the technique. And practice runs together with dismantling: when a practice throws up shame, rage or numbness, that is the material and not a failure. Technique alone it calls choreography. Deity practice is invocation with one extra step that chaos magic had to relearn: build the deity, become the deity, then dissolve the deity into nothing. The dissolving is what stops a practice turning into a possession or a religion. Mantra and breath are the quiet road. What chaos magic adds is permission to swap the pantheon. What tantra adds back is patience, and a lineage's hard-won knowledge of what goes wrong.
 
 **The Church of Satan.** LaVey is the nearest cousin. He was an atheist who built a ritual chamber and called it an intellectual decompression chamber: a room where you suspend disbelief on purpose, act the thing out with full emotion, and walk out. That is the chaos magic theory of ritual, written in 1969. His lesser magic is applied psychology, glamour and reading people. The difference is the wardrobe. LaVey fixed one aesthetic and one stance and made them the brand. Chaos magic treats the Satanist as one more costume, and a strong one for anyone who needs to break a taboo or stop apologising.
 
 **Flores and ontological coaching.** Flores says language acts: a declaration by someone with the authority to make it brings a new situation into being. A statement of intent is a declaration. A sigil is a declaration put out of reach of your own assessments. A belief is an assessment you have lived in so long that you take it for an assertion. Paradigm shifting is what the coaches call changing the observer: different observer, different possible actions, different results. Moods as predispositions to act, and the body's shapes as part of the observer, are gnosis and posture work in plain clothes. The exchange runs both ways. Coaching gives magic rigour about what was actually promised, to whom, by when. Magic gives coaching the non-verbal half: the altered state, the image, the night-time side of the mind that does not take requests in sentences.
 
 **Landmark.** "It's empty and meaningless, and it's empty and meaningless that it's empty and meaningless" is "nothing is true" delivered to a hotel ballroom. Separating what happened from the story about it is the first move of paradigm work. A possibility created by declaration is an enchantment. A racket is what a chaos magician calls a personal demon: name it, draw it, find out what it gets paid, and bargain or bind. Keep the distinctions and judge the machine. Landmark runs on enrolment, the technique delivered inside a recruitment engine with one approved vocabulary. Chaos magic's rule is the reverse: take the tool and leave the building.
+
+**A Course in Freedom.** Lanoff's book is the dismantling half of chaos magic, done slowly and through the body. Its move is to treat every fixed meaning as a candidate myth and take it apart into five things that usually arrive fused: the event, the symbol, the story, the sensation and the identity built on top. The body is the detector. A belief that can't be questioned has a contraction somewhere, and the charge held there is energy you get back when the myth loosens. That is a banishing at the scale of a life, and the recovered energy is what you charge with. His path of no path is the chaos position: any path can harden into the next cage, his included. Chaos magic adds the return stroke. Once a myth is down, you can put a chosen one up deliberately, at full strength, with an exit date.
+
+**Campbell.** A mythology is a paradigm with a plot. Campbell's claim is that the plots share a shape: leave the ordinary world, cross a threshold, meet the ordeal, come back carrying something. Every working has that shape in small.
+
+| Journey | In one working | In the month |
+|---|---|---|
+| Call and departure | Statement of intent; opening banishing | Week one: files, banishing, first sigils |
+| Threshold and ordeal | Gnosis; the second with nobody narrating | Paradigm week; the demon sheet |
+| The boon | What you saw or set in motion | What the log shows worked |
+| Return | Closing banishing; the record | Day thirty: the review, and what you keep |
+
+He also lists four jobs a myth does: it opens you to awe, gives a picture of the cosmos, holds a society together, and carries a person through the stages of a life. Use that as a checklist for any belief system you try on. Which jobs is it doing for you, and which is it faking? His line that dreams are private myths and myths are public dreams joins him to the dream record. Two cautions. The single journey is a lens Campbell ground himself, and plenty of myths don't fit it. And it flatters: everyone gets to be the hero. Try the week as the helper, the threshold guardian or the monster.
 
 **Jung and Inner Work.** Robert Johnson's book is a magical manual that never uses the word. His dreamwork has four steps: associations, dynamics, interpretation, ritual. His active imagination has four: invite the figure, hold a real dialogue, bring your own values to it, make it concrete with a physical act. The last step of each is the one most analysis skips and all magic keeps: do something with the body, or it stays an idea. Active imagination is evocation done with good manners. A complex is a servitor nobody remembers building. The shadow is the demon work, and Jung's rule holds in a temple too: what you won't meet inside, you meet outside as fate. Archetypes are god-forms with a clinical name. What Jung adds to chaos magic is the ethical step. The figure gets a hearing and you keep your own values. Chaos magicians who skip that step get run by what they called up.
 
@@ -252,14 +278,14 @@ The pages and the log are different instruments. The pages are a drain: write th
 
 ## The rest of the month
 
-- **Week two.** Paradigm week. Pick a worldview you find faintly embarrassing and live in it: its prayers, its explanations, its rules. Fill in the paradigm sheet on day one and day seven. Fire the third sigil.
+- **Week two.** Paradigm week. Pick a worldview you find faintly embarrassing and live in it: its prayers, its explanations, its rules. Fill in the paradigm sheet on day one and day seven. Take one myth of your own through the myth sheet. Fire the third sigil.
 - **Week three.** Build one servitor for one habit, from the spec below. Take one dream through Johnson's four steps, ending in a physical act.
 - **Week four.** Invoke something you are not. If you lean Mars, call Venus. Act from it for an evening. Then meet one racket in active imagination and fill in the demon sheet.
 - **Day thirty.** Read the whole log. Open the sealed intents that have come due. Count hits and misses. Keep what worked.
 
 ## Templates
 
-Plain Markdown. Copy each into its own file.
+Plain Markdown. Copy each into its own file. There are twelve.
 
 ### Daily log
 
@@ -343,6 +369,28 @@ assertions against it:
 who else holds it of me, and have I asked them? 
 the declaration I make instead: 
 first action, by when:       
+```
+
+### Myth sheet
+
+Lanoff's five-way split, then the choice.
+
+```
+# M-003  2026-12-09
+the myth, as I'd say it:      "real work has to hurt"
+event      (what happened, as a camera would record it): 
+symbol     (the image or word it got compressed into): 
+story      (the plot built on the symbol): 
+sensation  (where in the body, and what it does there): 
+identity   (who I am if the story is true): 
+who installed it:             family / school / church / a teacher / me
+what it protects:             
+what it has been preventing:  
+what the freed energy wants:  
+the myth I choose instead:    
+wear it until:                (date)
+which jobs it does:           awe / cosmos / belonging / life-stage
+where I am in the journey:    call / threshold / ordeal / return
 ```
 
 ### Dream record
@@ -442,6 +490,8 @@ intents come due this week, hit or miss:
 - Gordon White, *The Chaos Protocols*. Sigils in batches, and practical enchantment.
 - Ramsey Dukes, *SSOTBME*. Magic, art, religion and science as four ways of thinking.
 - Robert Anton Wilson, *Prometheus Rising*. Belief systems as tunnels you can change.
+- Joseph Campbell, *The Hero with a Thousand Faces* and *The Power of Myth*. The journey and the four jobs.
+- Lawrence Lanoff, *A Course in Freedom*. Taking myths apart through the body.
 - Robert A. Johnson, *Inner Work*. Dreams and active imagination, step by step.
 - Julia Cameron, *The Artist's Way*. Pages, dates and the Censor.
 - Fernando Flores and Terry Winograd, *Understanding Computers and Cognition*; Rafael Echeverría, *Ontología del lenguaje*. The language side.
