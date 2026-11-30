@@ -83,6 +83,35 @@ Two ways to get it wrong. One is to take the map for the ground: the believer, a
 
 The territory is where the work is done: the breath, the body, the card in your hand, the thing you did or didn't do today.
 
+### Nothing is true, everything is permitted
+
+The second rule follows from the first. If no map is the territory, no map is the last word. And if no map is the last word, none of them can forbid you anything.
+
+```mermaid
+flowchart TD
+  A[The map is not the territory] --> B[Nothing is true]
+  B --> C[Everything is permitted]
+  C --> D[So you choose]
+  D --> E[And you answer for it]
+  E --> F[Results are the test]
+  F --> A
+```
+
+The line is pinned on Hassan-i Sabbah, the eleventh-century master of Alamut, as his last words. There is no evidence he said it. It reached print through Nietzsche, then through a 1938 novel about Alamut, then through William Burroughs, and Carroll took it as the motto of chaos magic. Its pedigree is a story, which suits it.
+
+Each half gets misread.
+
+| Half | Misread as | Working reading | Check |
+|---|---|---|---|
+| Nothing is true | Nothing is real, nothing matters | No description is final. Each is true inside its own frame and for its own use | Can I state the opposite and work from that too? |
+| Everything is permitted | Anything goes; do as you like | No authority outside you signs off on your acts. The permission was always yours, and so is the bill | Would I own this in the log, by name? |
+
+The second half is the heavier one. Dostoevsky put it in a character's mouth as a horror: with no God, everything is permitted. Chaos magic takes the same sentence as a job description. If nothing outside you forbids, then nothing outside you excuses either. The book of rules was a comfort, and you have put it down.
+
+It is the same ground Thelema stands on. "There is no law beyond Do what thou wilt" (III:60) removes the outside lawgiver and leaves you with the harder question of what your will is. Permitted is not the same as willed. Most of what is permitted is not yours to do.
+
+The slogan is a map too. Treat it as you would any other: use it when a belief has you cornered, and put it down when it starts sounding like an excuse.
+
 ## Pattern, graph, tree, fractal
 
 This page is built the way you think. Four lenses, each asking one question.
@@ -163,7 +192,7 @@ The whole position fits in four lines.
 - **Gnosis is the engine.** Carroll's word for a moment of single-pointed mind in which the usual commentary stops. Whatever you put in front of yourself at that moment goes in deep.
 - **Results are the test.** Write down what you did and what happened. Keep the misses.
 
-The slogan is "Nothing is true, everything is permitted." Read it as a working rule. No description of the world is the final one, so you are free to work in whichever serves, and you answer for what you do with that freedom.
+The slogan is "Nothing is true, everything is permitted." It has its own passage above.
 
 ### Myth as a tool
 
