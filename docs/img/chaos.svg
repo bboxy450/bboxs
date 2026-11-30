@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="A five-pointed star with one letter of the word chaos at each point: C for confidence, H for honour, A for attentiveness, O for organisation, S for sympathy">
+<!-- Thelema, decoded. https://github.com/bboxy450/bboxs  CC0; a credit and link back are asked for:
+     https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md -->
+<style>
+  text { font: 13px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #0d0630; }
+  .s { font-size: 11px; fill: #40377a; }
+  .b { font-weight: 700; }
+  .l { stroke: #40377a; fill: none; stroke-width: 1.5; }
+  .f { fill: #f1edff; stroke: #b9aee6; stroke-width: 1.5; }
+  .g { stroke: #744900; fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .gd { fill: #744900; }
+  .bg { fill: #fdfcff; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #f7f4ff; } .s { fill: #c3bbea; } .l { stroke: #c3bbea; }
+    .f { fill: #100a2a; stroke: #3a2d80; } .g { stroke: #f7c95c; } .gd { fill: #f7c95c; } .bg { fill: #05030f; }
+  }
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="gd"/></marker></defs>
+<path d="M300.0 86.0L361.1 274.1L201.1 157.9L398.9 157.9L238.9 274.1z" class="l"/>
+<path d="M300.0 86.0L398.9 157.9L361.1 274.1L238.9 274.1L201.1 157.9z" class="l" stroke-width=".7"/>
+<circle cx="300.0" cy="86.0" r="15" class="f"/><text x="300.0" y="91.0" text-anchor="middle" class="b">C</text>
+<text x="300.0" y="44.0" text-anchor="middle" class="b">Confidence</text><text x="300.0" y="59.0" text-anchor="middle" class="s">act as if it will work</text>
+<circle cx="398.9" cy="157.9" r="15" class="f"/><text x="398.9" y="162.9" text-anchor="middle" class="b">H</text>
+<text x="428.9" y="155.9" text-anchor="start" class="b">Honour</text><text x="428.9" y="170.9" text-anchor="start" class="s">your word binds you</text>
+<circle cx="361.1" cy="274.1" r="15" class="f"/><text x="361.1" y="279.1" text-anchor="middle" class="b">A</text>
+<text x="387.1" y="296.1" text-anchor="start" class="b">Attentiveness</text><text x="387.1" y="311.1" text-anchor="start" class="s">notice, and write it down</text>
+<circle cx="238.9" cy="274.1" r="15" class="f"/><text x="238.9" y="279.1" text-anchor="middle" class="b">O</text>
+<text x="212.9" y="296.1" text-anchor="end" class="b">Organisation</text><text x="212.9" y="311.1" text-anchor="end" class="s">dates, files, follow-through</text>
+<circle cx="201.1" cy="157.9" r="15" class="f"/><text x="201.1" y="162.9" text-anchor="middle" class="b">S</text>
+<text x="171.1" y="155.9" text-anchor="end" class="b">Sympathy</text><text x="171.1" y="170.9" text-anchor="end" class="s">feel what is in the room</text>
+</svg>

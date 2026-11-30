@@ -23,6 +23,7 @@ mindmap
       Other decks
       I Ching
     Sigils
+      Hypersigil
       State
       Encode
       Charge
@@ -170,7 +171,7 @@ Belief, myth, mythology and model are one thing at four sizes, each inside the n
 | Ring | What it is | In Thelema | Tool for changing it |
 |---|---|---|---|
 | A belief | One sentence you live inside | "Every man and every woman is a star" | Sigil; grounding the assessment |
-| A myth | A story: characters, a plot, an ending | Three days in Cairo and a voice dictating | The myth sheet; paradigm week |
+| A myth | A story: characters, a plot, an ending | Three days in Cairo and a voice dictating | The myth sheet; paradigm week; a hypersigil |
 | A mythology | A cast and a cosmos | Nuit, Hadit, Horus, and the ages of the world | Invocation; a pantheon worked for a season |
 | A model | What you take all of it to be made of | Aiwass as a being, or as part of the brain | Do the same rite under another model |
 
@@ -290,6 +291,22 @@ flowchart LR
 Carroll also sorts magic into eight colours by purpose. It is a filing system. Use it to see which part of your life you never work on.
 
 ![Carroll's eight colours of magic as an eight-rayed star: octarine for magic itself, black for death, blue for wealth, red for war, yellow for the self, green for love, orange for thinking, purple for sex](img/colours.svg)
+
+### C.H.A.O.S.
+
+The technique is easy to learn. What decides if it works is the person using it. The tradition spells the word out as five qualities.
+
+![A five-pointed star with one letter of the word chaos at each point: confidence, honour, attentiveness, organisation and sympathy](img/chaos.svg)
+
+| | Quality | What it asks | Where you train it here |
+|---|---|---|---|
+| C | Confidence | During the rite, act as if it will work. Doubt belongs to the review, not the working | The banishing, done without irony |
+| H | Honour | Your word binds you. If you say you will be there, be there | The statement of intent, and every promise in the week |
+| A | Attentiveness | Notice what is happening, in you and round you, and write it down | The sit, the morning three, the log |
+| O | Organisation | Dates, files, follow-through. A check date that gets checked | The templates and the weekly review |
+| S | Sympathy | Feel what is in the room and in the other person. Phil Hine's own word here is sensitivity | Tantra's safety rule; reading a spread for someone else |
+
+Honour is the one that carries the weight. A sigil is a declaration, and a declaration is worth what the speaker's word is worth. Someone who breaks small promises all day has taught every part of themselves that their statements are noise. Flores would say the same of anyone trying to coordinate action. Keep your word in small things and your will has something to stand on.
 
 ## Banishing
 
@@ -564,6 +581,45 @@ A batch helps too. Gordon White's version is to fire several at once with one ne
 | Wheel or square | Sentence | Traced path | Any road |
 | Mantric | Sentence, respelled by sound and scrambled | A nonsense chant | Repeat until the words empty out |
 | Pictorial | An image of the outcome | A stylised drawing | Any road |
+| Hypersigil | A story with you in it | A serial work made over months | The making itself |
+
+### Hypersigils
+
+A sigil works at the smallest ring: one sentence, one glyph, one second. A hypersigil is the same act one ring out. It is a story, with characters and a plot, that you make over weeks or years with the change you want written into it. Grant Morrison named it, and his comic The Invisibles, which ran from 1994 to 2000, is the example everyone points to: he wrote himself in as a character, and reported that what he gave the character kept turning up in his own life.
+
+```mermaid
+flowchart LR
+  B[A belief: one sentence] --> S([Sigil: a glyph, fired in a second])
+  Y[A myth: a story with a plot] --> H([Hypersigil: a serial work, made over months])
+  G[A mythology: a cast and a cosmos] --> W([A built world that other people enter])
+  D[A model: what it is all made of] --> P([Paradigm shift: the same rite under another model])
+```
+
+| | Sigil | Hypersigil |
+|---|---|---|
+| Ring | A belief | A myth |
+| Input | A sentence | A plot: from here, through this, to there |
+| Form | One glyph | A comic, novel, album, game, journal, site |
+| Time | A second | Months or years |
+| Gnosis | A peak | Absorption while making it, again and again |
+| Release | Destroy it and forget | Publish it, or put each part out of your hands |
+| You are | Absent | In it, as a character |
+| Risk | Little | What you do to the character, you rehearse on yourself |
+
+It is self-similar, which is why it suits you. Every scene is a small statement of intent, every chapter a working with its own opening and close, and the whole thing one long sigil. Campbell's journey gives you the plot. The Artist's Way gives you the daily discipline of making. Lanoff's line that your story is your life gives you the reason.
+
+To build one:
+
+1. Write the change as a plot in three beats: where the character starts, what they pass through, where they end.
+2. Make the character you, under another name. Morrison's warning applies. He put his through torture and says he ended up in hospital. Coincidence or not, be kind to your stand-in.
+3. Choose a form you can keep up weekly, and set an end date.
+4. Write the change happening to the character before it has happened to you.
+5. Work in absorption. The hours when you forget yourself in the making are the charge.
+6. Let each part go when it is done. Publish it or seal it.
+7. Log what in your life starts to rhyme with it.
+8. End it on purpose, with a closing banishing. An unfinished hypersigil keeps running.
+
+Two honest notes. Any long piece of autobiographical art changes its maker, with or without the word magic; the hypersigil only does it deliberately. And these pages are one. You are writing down the person you mean to become, in a form you will keep rereading.
 
 ## Divination
 
@@ -1166,6 +1222,7 @@ This page was drafted by one. Check it the way you would check anything it tells
 - Phil Hine, *Condensed Chaos* and *Prime Chaos*. Start here.
 - Aleister Crowley, *The Book of Thoth*; Lon Milo DuQuette, *Understanding Aleister Crowley's Thoth Tarot*. The deck, from its maker and from its best explainer.
 - *The I Ching or Book of Changes*, Wilhelm and Baynes. The standard English text.
+- Grant Morrison, *The Invisibles* and *Supergods*; and his talk and essay "Pop Magic!". The hypersigil, from the person who named it.
 - Gordon White, *The Chaos Protocols*. Sigils in batches, and practical enchantment.
 - Alfred Korzybski, *Science and Sanity*; Gregory Bateson, *Steps to an Ecology of Mind*. The map and the territory, and the difference that makes a difference.
 - Benoit Mandelbrot, *The Fractal Geometry of Nature*; Douglas Hofstadter, *Gödel, Escher, Bach*. Self-similarity and strange loops, from the source.
