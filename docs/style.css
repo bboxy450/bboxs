@@ -242,3 +242,8 @@ pre.mermaid { font-size: .85rem; }
 .sigil-copy { margin-top: .7rem; }
 .oracle-note { color: var(--ink); margin: 0 0 1.2rem; }
 .oracle-note:empty { display: none; }
+.figs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin: 0 0 1.5rem; }
+.figs figure { margin: 0; }
+.figs img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+.figs figcaption { font-size: .9rem; line-height: 1.4; color: var(--dim); margin-top: .4rem; }
+@media (max-width: 30rem) { .figs { grid-template-columns: 1fr 1fr; } }

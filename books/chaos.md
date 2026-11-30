@@ -373,6 +373,30 @@ The builder below does steps 1 to 3 the same way and replaces the drawing with g
 
 The geometry is the deterministic half. Drawing is the other half, and it is where the sigil becomes yours. Under the drawing the builder writes a prompt you can hand to an image model or an LLM: the route of the line, a style, and the rules of a good sigil. The sentence is never in the prompt, so the wish stays sealed and the artist works blind, as it should. For an image model the letters are left out as well. In testing, a model told the letters drew them: a sigil for P and C came back with a large C in it. So the image prompt gives the route in words, as places on a clock face or cells of the square. One-word intents make thin sigils. "Peace" reduces to two letters and a single stroke. Use a phrase. Generate several, pick the one that pulls at you, and redraw it once by hand before you charge it. Your hand has to have been in it.
 
+### What came back
+
+These are from the first test of the prompt, made by an image model that was never told the intent. Left is the builder's own drawing on the wheel. The other two are what an artist made of the same letters. Test intents, not live workings, which is why they can be named.
+
+Mutual success:
+
+![The builder's sigil for the letters M T L S C: four straight strokes between points on a circle](img/sigils/mutual-success.svg "The builder")
+![A brush-and-ink sigil on rough paper: a ring at upper right, a sweeping loop and an arrow-like point at left, ending in a bar](img/sigils/mutual-success-brush.jpg "Ink and brush")
+![A violet neon sigil on black: a ring at upper left, two long loops and a stem ending in a bar](img/sigils/mutual-success-neon.jpg "Neon line, from the square layout")
+
+Abundance:
+
+![The builder's sigil for the letters B N D C: three straight strokes between points on a circle](img/sigils/abundance.svg "The builder")
+![A brush-and-ink sigil: a ring at the top, an upright crossed by a wide crescent, coming to a point below](img/sigils/abundance-brush.jpg "Ink and brush. One of the two that passed every check")
+![A violet neon sigil: a hooked upright at left, a loop below and a ring at upper right](img/sigils/abundance-neon.jpg "Neon line, square layout. The left side reads as a letter h: a failure")
+
+Clarity:
+
+![The builder's sigil for the letters C L R T Y: four straight strokes between points on a circle](img/sigils/clarity.svg "The builder")
+![A brush-and-ink sigil: a tall upright with a ring on top and a bar at its foot, wrapped by a swept triangle](img/sigils/clarity-brush.jpg "Ink and brush")
+![A violet neon sigil with a ring at left, a bar at right and a four-pointed star across the middle](img/sigils/clarity-neon.jpg "Neon line. The star is an extra motif nobody asked for: a failure")
+
+What to take from them. The artist's versions have more pull than the geometry: weight, speed, a body. That pull is what a sigil is for, since it has to hold your whole attention for one second. They are also less faithful, and that costs nothing, because the letters were only ever a way of getting to a shape you could not have planned. Reject any that show a letter or a borrowed symbol. Those bring their own meaning with them.
+
 ```mermaid
 flowchart LR
   S[Sentence] --> R[Reduced letters]

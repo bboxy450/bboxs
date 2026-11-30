@@ -52,9 +52,11 @@ def inline(s, page=''):
 
 
 def prose(lines, page=''):
-    """Paragraphs, ## and ### headings, - and 1. lists, | tables |, ![images](x.svg),
+    """Paragraphs, ## and ### headings, - and 1. lists, | tables |, ![images](x.svg "caption")
+    (several in a row make a gallery),
     ``` blocks and ```mermaid charts."""
-    out, para, items, steps, rows, code, lang = [], [], [], [], [], None, ''
+    out, para, items, steps, rows, imgs, code, lang = [], [], [], [], [], [], None, ''
+    image = re.compile(r'!\[([^\]]*)\]\(([\w./-]+)(?: "([^"]*)")?\)')
 
     def flush():
         if para:
@@ -66,6 +68,13 @@ def prose(lines, page=''):
         if steps:
             out.append('<ol>' + ''.join(f'<li>{inline(i, page)}</li>' for i in steps) + '</ol>')
             steps.clear()
+        if len(imgs) == 1 and not imgs[0][2]:
+            out.append(f'<figure class="fig"><img src="{imgs[0][1]}" alt="{html.escape(imgs[0][0])}" loading="lazy"></figure>')
+        elif imgs:
+            out.append('<div class="figs">' + ''.join(
+                f'<figure><img src="{src}" alt="{html.escape(alt)}" loading="lazy"><figcaption>{inline(cap or "", page)}</figcaption></figure>'
+                for alt, src, cap in imgs) + '</div>')
+        imgs.clear()
         if rows:
             head, body = rows[0], [r for r in rows[1:] if not set(''.join(r)) <= set('-: ')]
             out.append('<div class="tbl"><table><thead><tr>' + ''.join(f'<th>{inline(c, page)}</th>' for c in head)
@@ -89,10 +98,10 @@ def prose(lines, page=''):
             if not rows:
                 flush()
             rows.append([c.strip() for c in l.strip().strip('|').split('|')])
-        elif re.fullmatch(r'!\[([^\]]*)\]\(([\w./-]+)\)', l):
-            flush()
-            alt, src = re.fullmatch(r'!\[([^\]]*)\]\(([\w./-]+)\)', l).groups()
-            out.append(f'<figure class="fig"><img src="{src}" alt="{html.escape(alt)}" loading="lazy"></figure>')
+        elif image.fullmatch(l):
+            if not imgs:
+                flush()
+            imgs.append(image.fullmatch(l).groups())
         elif re.match(r'\d+\. ', l):
             steps.append(l.split('. ', 1)[1])
         elif l.startswith('### '):
