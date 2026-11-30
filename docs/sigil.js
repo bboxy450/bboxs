@@ -12,6 +12,9 @@
 //              square: letter i has value (i mod 9) + 1 and sits in that cell
 //              kamea:  same value, cell taken from the magic square of Saturn
 //   path       straight chords, or a Catmull-Rom spline through the points
+//   fractal    optionally, a smaller copy of the whole path at every vertex,
+//              and again on each copy. With k vertices the copies are scaled by
+//              s = k^(-1/D), which gives the figure similarity dimension D.
 //   prompt     the same letters and path, worded as a brief for an image model
 //              or an LLM. The sentence itself is never put in the prompt.
 //
@@ -67,6 +70,31 @@ function pathData(pts, smooth) {
   return d;
 }
 
+// Each level is a list of polylines: the whole path copied onto every vertex
+// of the level above, turned to face outward and scaled by s.
+export function fractal(pts, depth, D = 1.5) {
+  const k = pts.length;
+  if (k < 2 || depth < 1) return { s: 0, levels: [] };
+  const s = Math.pow(k, -1 / D), levels = [];
+  const at = (f, [px, py]) => {
+    const c = Math.cos(f.a), n = Math.sin(f.a);
+    return [f.x + f.m * (c * px - n * py), f.y + f.m * (n * px + c * py)];
+  };
+  let frames = [{ x: 0, y: 0, a: 0, m: 1 }];
+  for (let d = 0; d < depth && frames.length * k * k <= 20000; d++) {
+    const next = [];
+    for (const f of frames) {
+      for (const p of pts) {
+        const [x, y] = at(f, p);
+        next.push({ x, y, a: f.a + (p[0] || p[1] ? Math.atan2(p[1], p[0]) + Math.PI / 2 : 0), m: f.m * s });
+      }
+    }
+    levels.push(next.map(f => pts.map(p => at(f, p))));
+    frames = next;
+  }
+  return { s, levels };
+}
+
 function guide(mode) {
   if (mode === 'wheel') {
     return `<circle r="${R}"/>` + [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(c => {
@@ -80,7 +108,7 @@ function guide(mode) {
     + layout.map((n, i) => `<text x="${f((i % 3 - 1) * s - s / 2 + 9)}" y="${f((Math.floor(i / 3) - 1) * s - s / 2 + 11)}">${n}</text>`).join('');
 }
 
-export function sigil(letters, { mode = 'wheel', smooth = false, guides = true, ink = 'currentColor' } = {}) {
+export function sigil(letters, { mode = 'wheel', smooth = false, guides = true, ink = 'currentColor', depth = 0 } = {}) {
   const raw = [...letters].map(c => place(c, mode));
   const pts = [], rings = [];
   raw.forEach(p => {                        // two letters in one cell: stay and mark it
@@ -97,9 +125,14 @@ export function sigil(letters, { mode = 'wheel', smooth = false, guides = true, 
       + rings.map(p => `<circle cx="${f(p[0])}" cy="${f(p[1])}" r="9"/>`).join('')
       + (pts.length > 1 ? `<path d="M${f(x1 - nx)} ${f(y1 - ny)}L${f(x1 + nx)} ${f(y1 + ny)}"/>` : '');
   }
+  const { s, levels } = fractal(pts, depth);
+  const copies = levels.map((level, i) =>
+    `<path d="${level.map(line => pathData(line, smooth)).join('')}" stroke-width="${f(Math.max(3 * s ** (i + 1), 0.6))}"/>`).join('');
+  const fit = levels.length ? 1 - s : 1;
   const g = guides ? `<g class="guide" fill="none" stroke="currentColor" stroke-width=".6" font-size="8" text-anchor="middle" dominant-baseline="middle">${guide(mode)}</g>` : '';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-112 -112 224 224" role="img" aria-label="Sigil of the letters ${letters}">`
-    + g + `<g fill="none" stroke="${ink}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${mark}</g></svg>`;
+    + `<g transform="scale(${f(fit * 100) / 100})">` + g
+    + `<g fill="none" stroke="${ink}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${copies}${mark}</g></g></svg>`;
 }
 
 const STYLES = {
@@ -113,7 +146,7 @@ const STYLES = {
 };
 
 // A brief for an artist that is not you. It carries letters and geometry only.
-export function prompt(letters, { mode = 'wheel', style = 'brush', target = 'image' } = {}) {
+export function prompt(letters, { mode = 'wheel', style = 'brush', target = 'image', depth = 0 } = {}) {
   if (!letters) return '';
   const pts = [...letters].map(c => place(c, mode)).filter((p, i, a) => !i || !same(a[i - 1], p));
   return [
@@ -121,6 +154,7 @@ export function prompt(letters, { mode = 'wheel', style = 'brush', target = 'ima
     `Source letters, in order: ${[...letters].join(' ')}. Merge their strokes into one connected figure. Share stems and curves between letters, rotate and mirror them freely, and simplify until no letter can be read.`,
     `Skeleton to interpret, as an SVG path in a 224 by 224 square centred on 0,0: ${pathData(pts, false)}. Keep its order of turns and its overall balance. You may curve, thicken, taper or ornament the strokes, and you may depart from it where the figure asks for it.`,
     'Mark the start of the line with a small ring and the end with a short bar.',
+    ...(depth > 0 && pts.length > 1 ? [`Make it self-similar: at every turn of the line grow a smaller copy of the whole figure, facing outward, ${depth === 1 ? 'one level' : `${depth} levels`} deep, each level finer than the last. The first figure stays dominant.`] : []),
     `Style: ${STYLES[style]}.`,
     'Rules: one glyph, centred, with clear space round it. Two tones only. No readable letters, words or numbers. No border, frame or extra symbols. No face or figure.',
     target === 'svg'
@@ -136,7 +170,7 @@ function strings(k, a, repeats) {
   return n;
 }
 
-function stats(letters, mode, a, repeats) {
+function stats(letters, mode, a, repeats, depth) {
   const k = letters.length;
   if (!k) return '';
   const pts = [...letters].map(c => place(c, mode));
@@ -147,11 +181,16 @@ function stats(letters, mode, a, repeats) {
   const nodes = mode === 'wheel'
     ? [...letters].map(c => index(c)).join(' → ')
     : [...letters].map(c => value(c)).join(' → ');
+  const distinct = pts.filter((p, i) => !i || !same(pts[i - 1], p));
+  const { s, levels } = fractal(distinct, depth);
+  const self = levels.length
+    ? `<tr><th>Self-similar</th><td>${distinct.length} copies per level at scale ${s.toFixed(3)}, ${levels.length} deep: `
+      + `${levels.reduce((n, l) => n + l.length, 1).toLocaleString('en')} figures, dimension 1.5</td></tr>` : '';
   return `<tr><th>Nodes</th><td>${nodes}</td></tr>`
     + `<tr><th>Strokes</th><td>${Math.max(k - 1, 0)}</td></tr>`
     + `<tr><th>Length</th><td>${(len / R).toFixed(2)} R</td></tr>`
     + `<tr><th>Capacity</th><td>${bits.toFixed(1)} bits`
-    + (mode === 'wheel' ? ` (one of ${n.toLocaleString('en')} possible strings)` : ' at most; letters share cells') + `</td></tr>`;
+    + (mode === 'wheel' ? ` (one of ${n.toLocaleString('en')} possible strings)` : ' at most; letters share cells') + `</td></tr>` + self;
 }
 
 const root = typeof document !== 'undefined' && document.getElementById('sigil');
@@ -159,15 +198,15 @@ if (root) {
   const $ = n => root.querySelector(`[name=${n}]`);
   const out = root.querySelector('.sigil-out'), log = root.querySelector('.sigil-log'), brief = $('prompt');
   let letters = '';
-  const opts = (extra = {}) => ({ mode: $('mode').value, smooth: $('smooth').checked, guides: $('guides').checked, ...extra });
+  const opts = (extra = {}) => ({ mode: $('mode').value, smooth: $('smooth').checked, guides: $('guides').checked, depth: Number($('depth').value), ...extra });
   const draw = () => {
     const clean = normalise($('intent').value);
     letters = reduce(clean, { vowels: $('vowels').checked, repeats: $('repeats').checked });
     out.innerHTML = sigil(letters, opts());
     log.innerHTML = `<tr><th>Normalised</th><td>${clean || '(nothing yet)'}</td></tr>`
       + `<tr><th>Reduced</th><td>${letters} <span>(${letters.length} of ${clean.length})</span></td></tr>`
-      + stats(letters, $('mode').value, $('vowels').checked ? 21 : 26, !$('repeats').checked);
-    brief.value = prompt(letters, { mode: $('mode').value, style: $('style').value, target: $('target').value });
+      + stats(letters, $('mode').value, $('vowels').checked ? 21 : 26, !$('repeats').checked, Number($('depth').value));
+    brief.value = prompt(letters, { mode: $('mode').value, style: $('style').value, target: $('target').value, depth: Number($('depth').value) });
   };
   root.addEventListener('input', draw);
   root.querySelector('.sigil-save').addEventListener('click', () => {

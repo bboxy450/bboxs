@@ -37,6 +37,11 @@ mindmap
       Daily log
       Sealed intents
       Weekly review
+    Lenses
+      Pattern
+      Graph
+      Tree
+      Fractal
     Sources
       Thelema
       Tantra
@@ -47,6 +52,58 @@ mindmap
       Lanoff
       Cameron
 ```
+
+## Pattern, graph, tree, fractal
+
+This page is built the way you think. Four lenses, each asking one question.
+
+| Lens | Asks | Where it is on this page |
+|---|---|---|
+| Pattern | What repeats? | The loop. Banish, work, banish |
+| Graph | What connects to what? | A sigil as a walk between nodes. The Tree of Life: 10 nodes, 22 edges. What you bring, joined to the kit |
+| Tree | What contains what? | The map above. The I Ching as a binary tree six levels deep. The deck: 78 = 22 + 4 × (10 + 4) |
+| Fractal | Does the part look like the whole? | The same loop at every size. Fire of water. A whole Tree inside every sphere |
+
+The fractal one is the most useful. The loop of a working is the loop of a breath and the loop of a life.
+
+![The same four-step loop drawn at four sizes: each station of a large ring carries a smaller ring with its own four stations, from a life down to a breath](img/loops.svg)
+
+| Size | Leave | Cross | Meet | Return |
+|---|---|---|---|---|
+| A breath | Breathe in | The turn | The pause | Breathe out |
+| A sit | Banish | Count | The gap with nobody narrating | Log the breaks |
+| A working | Intent | Gnosis | The peak | Record |
+| A day | Pages | The morning three | The day itself | Evening log |
+| A month | Week one | Paradigm week | The demon sheet | Day thirty |
+| A life | Call | Threshold | Ordeal | Return |
+
+It means practice at one size is practice at all of them. Getting clean at closing a ten-minute sit is training for closing a year.
+
+The old systems are self-similar too, and that is much of why they hold so much in so little.
+
+```mermaid
+flowchart TD
+  O((One)) --> Y0[Yin]
+  O --> Y1[Yang]
+  Y0 --> A[Old yin]
+  Y0 --> B[Young yang]
+  Y1 --> C[Young yin]
+  Y1 --> D[Old yang]
+  A --> T1[Earth]
+  A --> T2[Mountain]
+  B --> T3[Water]
+  B --> T4[Wind]
+  C --> T5[Thunder]
+  C --> T6[Fire]
+  D --> T7[Lake]
+  D --> T8[Heaven]
+```
+
+That is the I Ching as a binary tree: one, two, four, eight. Three more doublings give the 64 hexagrams, and every hexagram is a path of six left-or-right choices from the root.
+
+![The sixteen Thoth court cards as a four by four grid: each cell is the element of its rank set inside the element of its suit, so the Queen of Wands is water of fire](img/courts.svg)
+
+The Thoth courts are four elements squared. The small cards are the ten spheres of the Tree repeated in four worlds, 4 × 10 = 40. Cards two to ten are also the zodiac cut finer, 12 signs × 3 = 36. And the tradition says every sphere holds a whole Tree, which is the definition of a fractal given four centuries before the word.
 
 ## What it is
 
@@ -289,6 +346,14 @@ The sigil is the path `p(r1) -> p(r2) -> ... -> p(rk)`, a walk on the complete g
 ![The magic square of Saturn, rows 4 9 2, 3 5 7 and 8 1 6, with the path 1, 3, 7, 4, 5, 8, 9, 7, 2 for the letters SLPVNHRGT drawn through it](img/kamea.svg)
 
 A square carries at most `k log2(9)` bits, 28.5 for k = 9, so it is a second lossy step. When two letters in a row land in one cell, the builder draws a ring there.
+
+**Self-similar.** With the option on, the builder grows a copy of the whole path on every vertex, turned to face outward and scaled by s, and then does the same to each copy. A path with k vertices makes k copies per level. Choosing
+
+```
+s = k^(-1/D)
+```
+
+gives the figure similarity dimension D, since k copies at scale s satisfy `k s^D = 1`. The builder uses D = 1.5, midway between a line and a filled plane. After n levels there are `1 + k + k^2 + ... + k^n` figures. `SLPVNHRGT` has k = 9, so s is 0.231 and three levels draw 820 figures. The sigil then holds its own shape at every size, and each corner carries the whole intent.
 
 **Curves.** The curved option runs a Catmull-Rom spline through the points. For the segment from P1 to P2, with P0 before and P3 after, the Bézier control points are:
 
@@ -876,6 +941,7 @@ intents come due this week, hit or miss:
 - **The one who sees through everything.** The chaos magician's own trap. "All belief is a tool" hardens into a belief, and into a pose of being above the people who merely believe. When you notice the pose, go and believe something for a week.
 - **Results as the whole point.** The sorcerer of chapter 27 gets every power and is still only himself. Results tell you the technique works. They don't tell you what is worth doing.
 - **Asking again.** Drawing until the cards agree with you turns an oracle into a mirror. One question, one draw, and live with it until the date.
+- **The pattern that fits everything.** A mind raised on graphs finds a graph in anything, and a fractal can be laid over any data at all. That it fits tells you nothing. Ask what the pattern predicts, write the prediction down, and check it.
 - **The diary that only records hits.** Coincidence is plentiful and memory edits in your favour. Write the prediction before the outcome.
 - **Never staying anywhere.** Swapping systems every fortnight feels like freedom and builds nothing. Depth needs a year in one place now and then.
 - **Templates in place of practice.** A full set of files is satisfying to an engineer and proves nothing. One banishing done beats ten specs written.
@@ -890,6 +956,8 @@ intents come due this week, hit or miss:
 - Aleister Crowley, *The Book of Thoth*; Lon Milo DuQuette, *Understanding Aleister Crowley's Thoth Tarot*. The deck, from its maker and from its best explainer.
 - *The I Ching or Book of Changes*, Wilhelm and Baynes. The standard English text.
 - Gordon White, *The Chaos Protocols*. Sigils in batches, and practical enchantment.
+- Benoit Mandelbrot, *The Fractal Geometry of Nature*; Douglas Hofstadter, *Gödel, Escher, Bach*. Self-similarity and strange loops, from the source.
+- The [Fractal Foundation](https://fractalfoundation.org). Free courses and software for drawing them.
 - Ramsey Dukes, *SSOTBME*. Magic, art, religion and science as four ways of thinking.
 - Robert Anton Wilson, *Prometheus Rising*. Belief systems as tunnels you can change.
 - Joseph Campbell, *The Hero with a Thousand Faces* and *The Power of Myth*. The journey and the four jobs.

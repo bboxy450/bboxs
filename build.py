@@ -335,6 +335,7 @@ SIGIL = '''<form id="sigil" class="sigil" onsubmit="return false">
 <label><input name="repeats" type="checkbox" checked> Drop repeats</label>
 <label><input name="smooth" type="checkbox"> Curve the strokes</label>
 <label><input name="guides" type="checkbox" checked> Show the layout</label>
+<label>Self-similar <select name="depth"><option value="0">Off</option><option value="1">1 level</option><option value="2">2 levels</option><option value="3">3 levels</option></select></label>
 </div>
 <div class="sigil-out" aria-live="polite"><noscript>The builder needs JavaScript. The hand method above needs a pen.</noscript></div>
 <div class="tbl"><table class="sigil-log"></table></div>
