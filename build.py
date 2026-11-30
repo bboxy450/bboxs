@@ -15,6 +15,7 @@ books/law.md, books/lies.md   one entry per verse or chapter:
     Tarot: The Star, Lust     optional: Thoth cards, named as in tarot.md
 books/tarot.md                tables of the 78 cards
 books/about.md                the front page
+books/chaos.md                an unlinked notes page (docs/chaos.html, noindex)
 
 The build fails (exit 1) if a verse is missing either column, if the verse
 counts are wrong, or if a Tarot line names a card that is not in tarot.md.
@@ -193,17 +194,18 @@ def stamp(f):
     return f'{f}?v={hashlib.sha256((OUT / f).read_bytes()).hexdigest()[:10]}'
 
 
-def page(name, title, desc, main):
+def page(name, title, desc, main, hidden=False):
     nav = ''.join(f'<a href="{f}.html"{" aria-current=page" if f == name else ""}>{t}</a>'
                   for f, t in (('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
     script = f'\n<script type="module" src="{stamp("void.js")}"></script>' if name == 'index' else ''
+    robots = '\n<meta name="robots" content="noindex, nofollow">' if hidden else ''
     doc = f'''<!doctype html>
 <html lang="en">
 {CREDIT}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
-<meta name="description" content="{html.escape(desc)}">
+<meta name="description" content="{html.escape(desc)}">{robots}
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta name="color-scheme" content="dark light">
@@ -288,6 +290,15 @@ def build_index():
          'Aleister Crowley\'s Book of the Law and Book of Lies, complete, with a straight adult reading beside every verse and the Thoth Tarot tied in.', main)
 
 
+def build_chaos():
+    """An unlinked notes page: no nav entry, no front-page row, noindex."""
+    lines = (SRC / 'chaos.md').read_text(encoding='utf-8').split('\n')
+    cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
+    main = (f'<header class="book"><h1>{html.escape(lines[0][2:])}</h1>\n{prose(lines[1:cut], "chaos")}</header>\n'
+            f'<div class="about">\n{prose(lines[cut:], "chaos")}\n</div>')
+    page('chaos', 'Chaos', 'Working notes on chaos magic.', main, hidden=True)
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     intro, suits, cards = read_tarot()
@@ -303,6 +314,7 @@ def main():
         errors.append('lies: chapters are not exactly 0 to 91 in order')
     build_tarot(intro, suits)
     build_index()
+    build_chaos()
     for e in errors:
         print('ERROR', e, file=sys.stderr)
     used = sum(1 for c in cards.values() if c['refs'])

@@ -20,6 +20,8 @@
 
 Two departures from the 1913 pages of *The Book of Lies*: the endnotes are left out, and four things that are pictures or typesetting in the original (the seal in chapter 49, the photograph in chapter 77, the sigil in chapter 87, the braces in chapter 47) are described in square brackets.
 
+- `books/chaos.md` is written for this project in our own words. It describes methods published by Austin Osman Spare, Peter Carroll, Ray Sherwin and Phil Hine, and ideas of Anton LaVey, Fernando Flores and Landmark, and quotes none of them beyond a phrase.
+
 ## Sources used for the corrections
 
 - The Old and New Comments on the Book of the Law give Crowley’s arithmetic at II:16, his English letter assignments at II:55, and his defence of eugenic killing at III:18. The compilation identifies subsequent commentators separately. [Collected comments](https://downloads.seaverns.com/Library/Occult/Crowley/Liber_AL_Commented.pdf)
