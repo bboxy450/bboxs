@@ -225,7 +225,7 @@ pre.mermaid { font-size: .85rem; }
 }
 .fig { margin: 0 0 1.5rem; }
 .fig img { display: block; width: 100%; max-width: 36rem; height: auto; margin: 0 auto; }
-.chart svg.pele-timeline { min-width: 40rem; max-width: none !important; }
+.chart svg.pele-timeline { min-width: 40rem; }
 .oracle .sigil-opts { margin: 0 0 .8rem; }
 .oracle-cards { list-style: none; padding: 0; margin: 0 0 1.2rem; display: flex; flex-wrap: wrap; gap: .6rem; }
 .oracle-cards li { border: 1px solid var(--line); border-radius: 6px; padding: .6rem .9rem; background: var(--bg2); }

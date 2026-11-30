@@ -28,11 +28,16 @@ mindmap
       Charge
       Forget
       Review
-    Myth
+    Models
+      Spirit
+      Energy
+      Mind
+      Information
+    Stories
       Belief
       Myth
       Mythology
-      Life-shape
+      Model
     Record
       Daily log
       Sealed intents
@@ -111,6 +116,64 @@ The second half is the heavier one. Dostoevsky put it in a character's mouth as 
 It is the same ground Thelema stands on. "There is no law beyond Do what thou wilt" (III:60) removes the outside lawgiver and leaves you with the harder question of what your will is. Permitted is not the same as willed. Most of what is permitted is not yours to do.
 
 The slogan is a map too. Treat it as you would any other: use it when a belief has you cornered, and put it down when it starts sounding like an excuse.
+
+### Four models, one practice
+
+People have explained magic four ways, one after another. Each explanation borrowed the best new idea of its day. The practices changed far less than the explanations did.
+
+![Four panels: spirit, energy, mind and information. Each says what a god is and what magic is under that model, with the date it arrived. A bracket over all four reads: pick the one that fits the job](img/models.svg)
+
+```mermaid
+timeline
+  Before 1700 : Spirit : Gods, angels and demons are persons : Magic is a deal with them
+  1770s on : Energy : Mesmer's magnetism, then od, vril, prana, orgone : Magic is a current you raise and aim
+  1900 on : Mind : Freud, Jung, Crowley in 1904, Spare : Magic is a way of talking to the unconscious
+  1948 on : Information : Shannon and Wiener, then cybermagic in 1987 : Magic is an edit to the code
+  1978 on : Meta-model : Chaos magic : All four are hats
+```
+
+Why this order. A social animal's first guess about anything that moves is that somebody is doing it, so the spirit model is the default of the human brain, and it is tens of thousands of years old. When electricity and magnetism arrived, invisible forces that act at a distance became respectable, and magic was redescribed as one of them. That is when "energy" and "vibrations" entered the vocabulary. When the unconscious was mapped, the spirits moved indoors. When machines began to carry messages and run programs, the world started to look like code. The explanation follows the newest machine:
+
+```mermaid
+timeline
+  1600s : Clockwork : The universe is a mechanism
+  1770s : Magnetism and electricity : Unseen forces, fluids, currents
+  1800s : Steam : Pressure, drives, release
+  1900s : Radio : Vibrations, frequencies, tuning in
+  1950s : The computer : Programs, codes, reality hacking
+  Now : Networks and language models : Patterns that run on many minds
+```
+
+No model is the true one. That is the map and the territory again. Each sees something the others miss, and each fails in its own way.
+
+| | Spirit | Energy | Mind | Information |
+|---|---|---|---|---|
+| A god is | A person out there | A kind of force | A part of you | A pattern that runs on minds |
+| A banishing | Tells them to leave | Clears and grounds the charge | Resets attention | Clears the state |
+| A sigil is | A signature, a letter to someone | A charged object | A command slipped past the censor | A compressed instruction |
+| Three cards are | A message | A reading of the current | A mirror | A random sample your pattern-matcher completes |
+| Best at | Devotion, awe, a relationship that lasts | Body work, sex, breath | Shadow, dreams, insight | Design, testing, sigils |
+| Goes wrong as | Obsession. "The spirit told me to" | Fake physics. Chasing sensations | "Only in your head." Endless self-analysis | Tech talk taken as truth |
+| You know it from | Grimoires. Aiwass as a separate being | Tantra, kundalini | Jung, Johnson, Cameron, LaVey | Flores. This page's hashes and graphs |
+
+Two things to notice. Crowley held two of these at once: in 1904 he wrote that spirits are portions of the brain, and he insisted to the end that Aiwass was a separate being. And this page is written mostly in the last two columns. That is a choice of hat, made because it is your native one. Wear the others on purpose now and then. A week of the spirit model, with a named god you actually talk to, will show you what the tidy columns leave out.
+
+### Stories inside stories
+
+Belief, myth, mythology and model are one thing at four sizes, each inside the next.
+
+![Four nested rings: a belief inside a myth inside a mythology inside a model](img/nest.svg)
+
+| Ring | What it is | In Thelema | Tool for changing it |
+|---|---|---|---|
+| A belief | One sentence you live inside | "Every man and every woman is a star" | Sigil; grounding the assessment |
+| A myth | A story: characters, a plot, an ending | Three days in Cairo and a voice dictating | The myth sheet; paradigm week |
+| A mythology | A cast and a cosmos | Nuit, Hadit, Horus, and the ages of the world | Invocation; a pantheon worked for a season |
+| A model | What you take all of it to be made of | Aiwass as a being, or as part of the brain | Do the same rite under another model |
+
+The story you tell about your own life is a myth at the second ring, and Campbell's journey is the commonest plot for it.
+
+Three rules cover the lot. The outer rings are harder to see, because you look through them and not at them. Changing an outer ring changes everything inside it at once, which is why switching model is the strongest move on this page. And each ring is still a map.
 
 ## Pattern, graph, tree, fractal
 
@@ -193,21 +256,6 @@ The whole position fits in four lines.
 - **Results are the test.** Write down what you did and what happened. Keep the misses.
 
 The slogan is "Nothing is true, everything is permitted." It has its own passage above.
-
-### Myth as a tool
-
-Carroll says belief. Lanoff says myth. Campbell says mythology. They are pointing at one thing at three sizes, and each size has its own tool.
-
-![Four nested rings: a belief inside a myth inside a mythology inside a life-shape, each with its tool](img/sizes.svg)
-
-| Size | What it is | Tool |
-|---|---|---|
-| A belief | One sentence you live inside | Sigil, or grounding the assessment |
-| A myth | A belief with characters and a plot | Paradigm week; the myth sheet |
-| A mythology | A whole cast and cosmos | Invocation; a pantheon worked for a season |
-| A life-shape | The plot you think your life is following | Campbell's journey, used as a map |
-
-A myth does more than a bare belief because it hands you a role, a sequence and an ending. That is why it grips harder, and why it is worth choosing on purpose. The working rule: strip a myth to see what it was doing, then decide whether to wear it, with a date for taking it off.
 
 Every working, in any tradition, runs the same loop:
 
@@ -1044,6 +1092,8 @@ intents come due this week, hit or miss:
 
 - Austin Osman Spare, *The Book of Pleasure* (1913). The source of the sigil method. Hard going.
 - Peter Carroll, *Liber Null & Psychonaut* and *Liber Kaos*. The founding manuals.
+- Frater U∴D∴, *Models of Magic*. The essay that set out the spirit, energy, psychological and information models.
+- *The Last Podcast on the Left*, episodes 230 and 231, on chaos magic. Rough, funny and a fair first map: fractals, hats, and the map that is not the territory.
 - Ray Sherwin, *The Book of Results*. Sigils, plainly.
 - Phil Hine, *Condensed Chaos* and *Prime Chaos*. Start here.
 - Aleister Crowley, *The Book of Thoth*; Lon Milo DuQuette, *Understanding Aleister Crowley's Thoth Tarot*. The deck, from its maker and from its best explainer.
