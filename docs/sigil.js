@@ -165,7 +165,7 @@ export function prompt(letters, { mode = 'wheel', style = 'brush', target = 'ima
   if (!letters) return '';
   const pts = [...letters].map(c => place(c, mode)).filter((p, i, a) => !i || !same(a[i - 1], p));
   const grow = depth > 0 && pts.length > 1
-    ? [`Make it self-similar: at every turn of the line grow a smaller copy of the whole figure, facing outward, ${depth === 1 ? 'one level' : `${depth} levels`} deep, each level finer than the last. The first figure stays dominant.`] : [];
+    ? [`Make it self-similar: at every turn of the line grow a smaller copy of the whole figure, facing outward, ${depth === 1 ? 'one level' : `${depth} levels`} deep and no deeper, each level finer than the last. The first figure stays dominant. The small copies carry no ring and no bar.`] : [];
   if (target === 'svg') {
     return [
       'Draw one sigil: a single abstract glyph for ritual use.',
@@ -184,11 +184,11 @@ export function prompt(letters, { mode = 'wheel', style = 'brush', target = 'ima
     : `A single mark at ${stops[0]}.`;
   return [
     'Draw one sigil: a single abstract glyph for ritual use, made of line alone. It is not writing and spells nothing.',
-    `${route} Follow those places in that order. Between them the line may bow, swell, thin and cross itself, and corners may be rounded or sharpened as the hand likes.`,
-    'Put one small open ring at one end of the line and one short bar across the other end.',
+    `${route} Make each of those places a bend in one continuous main stroke, in that order. Between them the line may bow, swell, thin and cross itself, and corners may be rounded or sharpened as the hand likes.`,
+    'Put the only ring, small and open, on one tip of that stroke, and the only bar, short, across the other tip.',
     ...grow,
     `Style: ${STYLES[style]}.`,
-    'Rules: one glyph, centred, with clear space round it. Two tones only. Nothing that looks like a letter or numeral of any alphabet. No separate motifs: no star, crescent, eye, dot or second ring. No border or frame. No face or figure.',
+    'Rules: one glyph, centred, with clear space round it. Two tones only. Nothing that looks like a letter or numeral of any alphabet; if the route begins to look like one, bend it until it does not. No separate motifs: no star, crescent, eye, dot or second ring. No border or frame. No face or figure.',
     'Output: one square image.',
   ].join('\n\n');
 }

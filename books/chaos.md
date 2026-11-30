@@ -375,7 +375,7 @@ The geometry is the deterministic half. Drawing is the other half, and it is whe
 
 ### What came back
 
-These are from the first test of the prompt, made by an image model that was never told the intent. Left is the builder's own drawing on the wheel. The other two are what an artist made of the same letters. Test intents, not live workings, which is why they can be named.
+These are from two tests of the prompt, made by an image model that was never told the intent. The first three rows used the first wording, which named the letters. Left is the builder's own drawing on the wheel. The other two are what an artist made of the same letters. Test intents, not live workings, which is why they can be named.
 
 Mutual success:
 
@@ -394,6 +394,15 @@ Clarity:
 ![The builder's sigil for the letters C L R T Y: four straight strokes between points on a circle](img/sigils/clarity.svg "The builder")
 ![A brush-and-ink sigil: a tall upright with a ring on top and a bar at its foot, wrapped by a swept triangle](img/sigils/clarity-brush.jpg "Ink and brush")
 ![A violet neon sigil with a ring at left, a bar at right and a four-pointed star across the middle](img/sigils/clarity-neon.jpg "Neon line. The star is an extra motif nobody asked for: a failure")
+
+The second wording, which is what the builder writes now. It names no letters and gives the route as places. Three of the four repeated intents came back usable, against one of four the first time.
+
+![A brush sigil: a ring at the bottom, a low zigzag of two sweeps, and a long stroke rising to a bar at upper right](img/sigils/mutual-success-v2.jpg "Mutual success, ink. It keeps the builder's turns")
+![A violet neon sigil: a loop running down the right, round the foot and up the left, with a ring and a bar at the top](img/sigils/clarity-v2.jpg "Clarity, neon")
+![A sigil cut in shallow relief in dark stone: a ring at left, a line climbing to a peak and dropping to a bar at right](img/sigils/clarity-stone-v2.jpg "Clarity, cut in stone")
+![A fine pen sigil with four long crossing strokes and a small flourished copy of the figure at three of its corners](img/sigils/mutual-success-fractal-v2.jpg "Mutual success, self-similar, one level. The copies repeat the ring and bar; the prompt now forbids that")
+![A gold neon sigil: one connected line with a ring at upper right and a bar at the bottom](img/sigils/abundance-v2.jpg "Abundance and ease, neon")
+![A brush sigil whose tall peak and cross-stroke form a capital A](img/sigils/peace-v2.jpg "Peace in this house, ink. It reads as a capital A: a failure. Throw it back and generate again")
 
 What to take from them. The artist's versions have more pull than the geometry: weight, speed, a body. That pull is what a sigil is for, since it has to hold your whole attention for one second. They are also less faithful, and that costs nothing, because the letters were only ever a way of getting to a shape you could not have planned. Reject any that show a letter or a borrowed symbol. Those bring their own meaning with them.
 
