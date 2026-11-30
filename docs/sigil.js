@@ -145,21 +145,51 @@ const STYLES = {
   wax: 'pressed into red sealing wax, seen from above',
 };
 
-// A brief for an artist that is not you. It carries letters and geometry only.
+// Where a point is, in words an image model can follow: a clock position on
+// the wheel, a named cell on a square.
+function where([x, y], mode) {
+  if (mode === 'wheel') {
+    const half = Math.round((Math.atan2(y, x) * 180 / Math.PI + 90 + 360) % 360 / 15) % 24;
+    const hour = Math.floor(half / 2) || 12;
+    return half % 2 ? `half past ${hour}` : `${hour} o'clock`;
+  }
+  const col = x < -1 ? 'left' : x > 1 ? 'right' : 'centre', row = y < -1 ? 'upper' : y > 1 ? 'lower' : 'middle';
+  return row === 'middle' ? (col === 'centre' ? 'the centre' : `the middle ${col}`)
+    : col === 'centre' ? (row === 'upper' ? 'the top centre' : 'the bottom centre') : `the ${row} ${col}`;
+}
+
+// A brief for an artist that is not you. It never carries the sentence. For an
+// image model it carries no letters either: a named letter comes back drawn as
+// that letter. The wording was tested on generated images; see ATTRIBUTION.md.
 export function prompt(letters, { mode = 'wheel', style = 'brush', target = 'image', depth = 0 } = {}) {
   if (!letters) return '';
   const pts = [...letters].map(c => place(c, mode)).filter((p, i, a) => !i || !same(a[i - 1], p));
+  const grow = depth > 0 && pts.length > 1
+    ? [`Make it self-similar: at every turn of the line grow a smaller copy of the whole figure, facing outward, ${depth === 1 ? 'one level' : `${depth} levels`} deep, each level finer than the last. The first figure stays dominant.`] : [];
+  if (target === 'svg') {
+    return [
+      'Draw one sigil: a single abstract glyph for ritual use.',
+      `Source letters, in order: ${[...letters].join(' ')}. Merge their strokes into one connected figure. Share stems and curves between letters, rotate and mirror them freely, and simplify until no letter can be read.`,
+      `Skeleton to interpret, as an SVG path in a 224 by 224 square centred on 0,0: ${pathData(pts, false)}. Keep its order of turns and its overall balance. You may curve, thicken and taper the strokes.`,
+      'Put one small open ring at the start of the line and one short bar across its end.',
+      ...grow,
+      `Style: ${STYLES[style]}.`,
+      'Rules: one glyph, centred. No text elements, no border, no separate motifs.',
+      'Output: one self-contained SVG, viewBox -112 -112 224 224, strokes only, nothing but the SVG in your reply.',
+    ].join('\n\n');
+  }
+  const stops = pts.map(p => where(p, mode));
+  const route = pts.length > 1
+    ? `${mode === 'wheel' ? 'Picture a clock face filling the square. The line runs from rim to rim' : 'Picture the square cut into nine cells. The line runs from cell to cell'}: it starts at ${stops[0]}, goes to ${stops.slice(1, -1).map(s => `${s}, then to `).join('')}${stops[stops.length - 1]}, and ends there.`
+    : `A single mark at ${stops[0]}.`;
   return [
-    'Draw one sigil: a single abstract glyph for ritual use.',
-    `Source letters, in order: ${[...letters].join(' ')}. Merge their strokes into one connected figure. Share stems and curves between letters, rotate and mirror them freely, and simplify until no letter can be read.`,
-    `Skeleton to interpret, as an SVG path in a 224 by 224 square centred on 0,0: ${pathData(pts, false)}. Keep its order of turns and its overall balance. You may curve, thicken, taper or ornament the strokes, and you may depart from it where the figure asks for it.`,
-    'Mark the start of the line with a small ring and the end with a short bar.',
-    ...(depth > 0 && pts.length > 1 ? [`Make it self-similar: at every turn of the line grow a smaller copy of the whole figure, facing outward, ${depth === 1 ? 'one level' : `${depth} levels`} deep, each level finer than the last. The first figure stays dominant.`] : []),
+    'Draw one sigil: a single abstract glyph for ritual use, made of line alone. It is not writing and spells nothing.',
+    `${route} Follow those places in that order. Between them the line may bow, swell, thin and cross itself, and corners may be rounded or sharpened as the hand likes.`,
+    'Put one small open ring at one end of the line and one short bar across the other end.',
+    ...grow,
     `Style: ${STYLES[style]}.`,
-    'Rules: one glyph, centred, with clear space round it. Two tones only. No readable letters, words or numbers. No border, frame or extra symbols. No face or figure.',
-    target === 'svg'
-      ? 'Output: one self-contained SVG, viewBox -112 -112 224 224, strokes only, no text elements, nothing but the SVG in your reply.'
-      : 'Output: one square image.',
+    'Rules: one glyph, centred, with clear space round it. Two tones only. Nothing that looks like a letter or numeral of any alphabet. No separate motifs: no star, crescent, eye, dot or second ring. No border or frame. No face or figure.',
+    'Output: one square image.',
   ].join('\n\n');
 }
 
@@ -203,8 +233,9 @@ if (root) {
     const clean = normalise($('intent').value);
     letters = reduce(clean, { vowels: $('vowels').checked, repeats: $('repeats').checked });
     out.innerHTML = sigil(letters, opts());
+    const thin = letters.length && letters.length < 4 ? ' Thin: under four letters makes a poor sigil. Use a phrase, or keep the vowels.' : '';
     log.innerHTML = `<tr><th>Normalised</th><td>${clean || '(nothing yet)'}</td></tr>`
-      + `<tr><th>Reduced</th><td>${letters} <span>(${letters.length} of ${clean.length})</span></td></tr>`
+      + `<tr><th>Reduced</th><td>${letters} <span>(${letters.length} of ${clean.length})${thin}</span></td></tr>`
       + stats(letters, $('mode').value, $('vowels').checked ? 21 : 26, !$('repeats').checked, Number($('depth').value));
     brief.value = prompt(letters, { mode: $('mode').value, style: $('style').value, target: $('target').value, depth: Number($('depth').value) });
   };

@@ -312,7 +312,7 @@ The builder below does steps 1 to 3 the same way and replaces the drawing with g
 
 {{sigil}}
 
-The geometry is the deterministic half. Drawing is the other half, and it is where the sigil becomes yours. Under the drawing the builder writes a prompt you can hand to an image model or an LLM: the reduced letters, the path as a skeleton, a style, and the rules of a good sigil. The sentence is never in the prompt, so the wish stays sealed and the artist works blind, as it should. Generate several, pick the one that pulls at you, and redraw it once by hand before you charge it. Your hand has to have been in it.
+The geometry is the deterministic half. Drawing is the other half, and it is where the sigil becomes yours. Under the drawing the builder writes a prompt you can hand to an image model or an LLM: the route of the line, a style, and the rules of a good sigil. The sentence is never in the prompt, so the wish stays sealed and the artist works blind, as it should. For an image model the letters are left out as well. In testing, a model told the letters drew them: a sigil for P and C came back with a large C in it. So the image prompt gives the route in words, as places on a clock face or cells of the square. One-word intents make thin sigils. "Peace" reduces to two letters and a single stroke. Use a phrase. Generate several, pick the one that pulls at you, and redraw it once by hand before you charge it. Your hand has to have been in it.
 
 ```mermaid
 flowchart LR
