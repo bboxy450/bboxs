@@ -350,8 +350,9 @@ SIGIL = '''<form id="sigil" class="sigil" onsubmit="return false">
 
 
 ORACLE = '''<div id="oracle" class="sigil oracle">
-<div class="sigil-opts"><button type="button" data-draw="1">Draw one Thoth card</button><button type="button" data-draw="3">Draw three</button></div>
+<div class="sigil-opts"><button type="button" data-draw="3">Draw the morning three</button><button type="button" data-draw="1">Draw one card</button></div>
 <ol class="oracle-cards" aria-live="polite"></ol>
+<p class="oracle-note"></p>
 <div class="sigil-opts"><button type="button" data-cast>Cast a hexagram</button></div>
 <div class="oracle-hex" aria-live="polite"><noscript>The oracles need JavaScript. Cards and coins do not.</noscript></div>
 </div>'''

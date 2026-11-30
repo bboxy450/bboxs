@@ -5,7 +5,9 @@
 // The two oracles on the chaos page. No dependencies.
 //
 //   Thoth: draws cards without replacement from the 78 and links each to
-//          its note on the tarot page.
+//          its note on the tarot page. For three cards it also reads the
+//          centre card's dignity: same element strengthens, a friendly one
+//          supports, the opposed one weakens (Fire and Water, Air and Earth).
 //   I Ching: six throws of three coins, bottom line first. Heads counts 3,
 //          tails 2, so a line is 6, 7, 8 or 9. 6 and 9 are changing lines.
 //          The hexagram number comes from the King Wen table below.
@@ -28,6 +30,25 @@ export const DECK = [...TRUMPS, ...['Wands', 'Cups', 'Swords', 'Disks'].flatMap(
 export function draw(n) {                   // n different cards, in order
   const deck = [...DECK], out = [];
   for (let i = 0; i < n; i++) out.push(deck.splice(below(deck.length), 1)[0]);
+  return out;
+}
+
+const SUIT = { Wands: 'Fire', Cups: 'Water', Swords: 'Air', Disks: 'Earth' };
+const TRUMP = { 'The Fool': 'Air', 'The Emperor': 'Fire', 'The Hierophant': 'Earth', 'The Lovers': 'Air',
+  'The Chariot': 'Water', 'Adjustment': 'Air', 'The Hermit': 'Earth', 'Lust': 'Fire', 'The Hanged Man': 'Water',
+  'Death': 'Water', 'Art': 'Fire', 'The Devil': 'Earth', 'The Star': 'Air', 'The Moon': 'Water',
+  'The Aeon': 'Fire', 'The Universe': 'Earth' };   // the rest are planets and stand alone
+const OPPOSED = { Fire: 'Water', Water: 'Fire', Air: 'Earth', Earth: 'Air' };
+
+export const element = card => SUIT[card.split(' of ')[1]] || TRUMP[card] || null;
+
+export function dignity([left, centre, right]) {
+  const c = element(centre), l = element(left), r = element(right);
+  if (!c) return `${centre} is a planetary trump and stands on its own.`;
+  const effect = e => (!e ? 'stands apart' : e === c ? 'strengthens it' : e === OPPOSED[c] ? 'weakens it' : 'supports it');
+  const side = (name, e) => `${name}${e ? ` (${e})` : ''} ${effect(e)}`;
+  let out = `${centre} (${c}) is the matter. ${side(left, l)}. ${side(right, r)}.`;
+  if (l && r && OPPOSED[l] === r) out += ' The two outer cards oppose each other and mostly cancel.';
   return out;
 }
 
@@ -89,11 +110,12 @@ function label(h) {
 const root = typeof document !== 'undefined' && document.getElementById('oracle');
 if (root) {
   const cards = root.querySelector('.oracle-cards'), hex = root.querySelector('.oracle-hex');
-  const SPREAD = ['Behind the question', 'Now', 'Heading'];
+  const SPREAD = ['Left', 'Centre', 'Right'], note = root.querySelector('.oracle-note');
   root.querySelectorAll('[data-draw]').forEach(button => button.addEventListener('click', () => {
     const n = Number(button.dataset.draw), drawn = draw(n);
     cards.innerHTML = drawn.map((c, i) =>
       `<li>${n === 3 ? `<span>${SPREAD[i]}</span>` : ''}<a href="tarot.html#${slug(c)}">${c}</a></li>`).join('');
+    note.textContent = n === 3 ? dignity(drawn) : '';
   }));
   root.querySelector('[data-cast]').addEventListener('click', () => {
     const values = cast();

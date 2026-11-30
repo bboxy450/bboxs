@@ -374,15 +374,66 @@ flowchart LR
 
 The mechanism is the one on the [tarot page](https://bboxy450.github.io/bboxs/tarot.html): a question, a random symbol, and a mind that can't leave the two unjoined. What it joins them with is usually something you half knew. It feels as if the oracle knew, and that feeling is part of how it works: you give the answer a hearing you would not give your own opinion.
 
+### The morning three
+
+Three Thoth cards every morning is already the centre of your practice. Two things make it sharper: reading the three as one sentence, and keeping score.
+
+There are two ways to lay three, and they answer different questions.
+
+| Layout | Left | Centre | Right | Asks |
+|---|---|---|---|---|
+| As time | Behind | Now | Heading | Where is this going? |
+| As dignity | Colours the centre | The matter itself | Colours the centre | What is today made of? |
+
+The second is how the Golden Dawn read, and it is what the Thoth deck was built for, since it has no reversals. The centre card is the subject. Its neighbours strengthen or weaken it by element.
+
+```mermaid
+flowchart LR
+  L[Left card] -- same element: strengthens --> C([Centre card])
+  R[Right card] -- opposed element: weakens --> C
+  C --> S[One sentence for the day]
+```
+
+| Centre | Strengthened by | Supported by | Weakened by |
+|---|---|---|---|
+| Wands, Fire | Wands | Swords, Disks | Cups |
+| Cups, Water | Cups | Swords, Disks | Wands |
+| Swords, Air | Swords | Wands, Cups | Disks |
+| Disks, Earth | Disks | Wands, Cups | Swords |
+
+A trump takes the element of its sign: Lust is Fire, Death is Water. A planetary trump such as the Magus or the Tower stands on its own. If the two outer cards oppose each other, they mostly cancel and the centre reads plain. The draw button below works this out for you.
+
+The routine, in five lines:
+
+1. Banish, shuffle, lay three.
+2. Look before you think. Which card pulled your eye, and what did your body do?
+3. Read the centre, then what each neighbour does to it.
+4. Write one sentence for the day. Make it something that could turn out wrong.
+5. At night, mark it: right, wrong, or can't tell.
+
+Step five is what turns a habit into an instrument. After a month you know how often your morning sentence holds, and which cards you read well.
+
+Keep a tally, and know the base rates before you call anything a sign.
+
+| In a week of 21 cards | Expect |
+|---|---|
+| Trumps | About 6 |
+| Each suit | About 4 |
+| Some card turning up twice | 93 weeks in 100 |
+| Some card turning up three times | 13 weeks in 100 |
+| One named card turning up at all | 24 weeks in 100 |
+
+So a card twice in a week is ordinary. A week of nine trumps, or one suit missing, or the same card three times, is worth a line in the log.
+
 ### Which oracle
 
 ```mermaid
 flowchart TD
   Q{What kind of question?}
-  Q -- What is going on in me or between us --> T[Thoth: one card or three]
+  Q -- What is going on in me or between us --> T[Thoth: three cards on the question]
   Q -- How is this changing, and how do I act --> Y[I Ching]
   Q -- Yes or no --> X[Rewrite the question]
-  Q -- What should today be about --> O[One card at dawn]
+  Q -- What is today made of --> O[The morning three]
   X --> Q
 ```
 
@@ -467,7 +518,7 @@ The buttons use the browser's secure random source. Real cards and coins put you
 
 ## The first week
 
-Three fixed pieces every day. Mornings: morning pages, banish, sit for ten minutes. Evenings: banish, then five lines in the log. On top of that, one new thing a day.
+Four fixed pieces every day. Mornings: morning pages, banish, sit for ten minutes, lay the three cards. Evenings: banish, mark the morning's sentence, then five lines in the log. On top of that, one new thing a day.
 
 | Day | New today | Log |
 |---|---|---|
@@ -567,7 +618,7 @@ He also lists four jobs a myth does: it opens you to awe, gives a picture of the
 |---|---|---|---|
 | On waking | Dream record, before anything else | Jung, Johnson | 5 |
 | Morning | Morning pages, unread and unedited | Cameron | 25 |
-| Morning | Banish, then sit, then one card | Chaos, yoga, Thoth | 15 |
+| Morning | Banish, sit, then the three cards | Chaos, yoga, Thoth | 20 |
 | Day | One declared intent for the day, with its conditions | Flores | 1 |
 | Evening | Banish, then the log | Chaos | 8 |
 | Weekly | Artist date; one working; the review | Cameron, chaos | 120 |
@@ -575,7 +626,7 @@ He also lists four jobs a myth does: it opens you to awe, gives a picture of the
 ```mermaid
 pie title A day, in minutes
   "Morning pages" : 25
-  "Banish, sit, one card" : 15
+  "Banish, sit, three cards" : 20
   "Evening banish and log" : 8
   "Dream record" : 5
   "Intent for the day" : 1
@@ -609,7 +660,9 @@ Plain Markdown. Copy each into its own file. There are thirteen.
 ## 2026-12-01 Tue
 sleep: 7h   mood on waking: flat / ok / bright
 dream: (one line, or "none")
-card of the day: 
+three cards (left / centre / right): 
+the day in one sentence, written in the morning: 
+at night: right / wrong / can't tell
 pages: y/n   banish am: y/n   sit: 10 min, 14 breaks   banish pm: y/n
 intent for the day: 
 what I did: 
@@ -806,6 +859,10 @@ the bargain, with a date:
 | workings                | 1      |        |
 | artist date             | 1      |        |
 | sleep, average          | 7h     |        |
+| morning sentence right  | count  |        |
+| trumps of 21            | ~6     |        |
+| wands / cups / swords / disks | ~4 each |  |
+| cards seen 3 times      | rare   |        |
 
 what worked: 
 what I avoided: 

@@ -240,3 +240,5 @@ pre.mermaid { font-size: .85rem; }
 .sigil h4 { font: 700 1rem/1.4 var(--plain); margin: 1.5rem 0 .6rem; }
 .sigil textarea { display: block; width: 100%; margin-top: .3rem; font: 400 .9rem/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--ink); background: var(--bg2); border: 1px solid var(--line); border-radius: 6px; padding: .7rem; resize: vertical; }
 .sigil-copy { margin-top: .7rem; }
+.oracle-note { color: var(--ink); margin: 0 0 1.2rem; }
+.oracle-note:empty { display: none; }

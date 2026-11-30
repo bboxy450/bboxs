@@ -14,9 +14,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-110 -110 220 220'%3E%3Crect x='-110' y='-110' width='220' height='220' rx='40' fill='%2305030f'/%3E%3Cpath d='M0-100 87 50-87-50 0 100 87-50-87 50Z' fill='none' stroke='%23f5c451' stroke-width='10'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=7ddb4a1562">
+<link rel="stylesheet" href="style.css?v=59c4317f3f">
 <script type="module" src="sigil.js?v=b6fe7a9b49"></script>
-<script type="module" src="oracle.js?v=c56686161b"></script>
+<script type="module" src="oracle.js?v=cbc298ace0"></script>
 <script type="module" src="charts.js?v=aef5b01824"></script>
 <a class="skip" href="#main">Skip to the text</a>
 <nav class="top" aria-label="Site"><a class="home" href="index.html" aria-label="Thelema, decoded: home"><svg class="mark" viewBox="-110 -110 220 220" aria-hidden="true"><circle r="104"/><path d="M0-100 87 50-87-50 0 100 87-50-87 50Z"/></svg><span>Thelema, decoded</span></a><div><a href="law.html">Book of the Law</a><a href="lies.html">Book of Lies</a><a href="tarot.html">Tarot</a></div></nav>
@@ -238,13 +238,30 @@ B2 = P2 - (P3 - P1) / 6</code></pre>
   D2 --&gt; L[Log]
   L --&gt; Q</pre>
 <p>The mechanism is the one on the <a href="https://bboxy450.github.io/bboxs/tarot.html">tarot page</a>: a question, a random symbol, and a mind that can’t leave the two unjoined. What it joins them with is usually something you half knew. It feels as if the oracle knew, and that feeling is part of how it works: you give the answer a hearing you would not give your own opinion.</p>
+<h3 id="the-morning-three">The morning three</h3>
+<p>Three Thoth cards every morning is already the centre of your practice. Two things make it sharper: reading the three as one sentence, and keeping score.</p>
+<p>There are two ways to lay three, and they answer different questions.</p>
+<div class="tbl"><table><thead><tr><th>Layout</th><th>Left</th><th>Centre</th><th>Right</th><th>Asks</th></tr></thead><tbody><tr><td>As time</td><td>Behind</td><td>Now</td><td>Heading</td><td>Where is this going?</td></tr><tr><td>As dignity</td><td>Colours the centre</td><td>The matter itself</td><td>Colours the centre</td><td>What is today made of?</td></tr></tbody></table></div>
+<p>The second is how the Golden Dawn read, and it is what the Thoth deck was built for, since it has no reversals. The centre card is the subject. Its neighbours strengthen or weaken it by element.</p>
+<pre class="mermaid">flowchart LR
+  L[Left card] -- same element: strengthens --&gt; C([Centre card])
+  R[Right card] -- opposed element: weakens --&gt; C
+  C --&gt; S[One sentence for the day]</pre>
+<div class="tbl"><table><thead><tr><th>Centre</th><th>Strengthened by</th><th>Supported by</th><th>Weakened by</th></tr></thead><tbody><tr><td>Wands, Fire</td><td>Wands</td><td>Swords, Disks</td><td>Cups</td></tr><tr><td>Cups, Water</td><td>Cups</td><td>Swords, Disks</td><td>Wands</td></tr><tr><td>Swords, Air</td><td>Swords</td><td>Wands, Cups</td><td>Disks</td></tr><tr><td>Disks, Earth</td><td>Disks</td><td>Wands, Cups</td><td>Swords</td></tr></tbody></table></div>
+<p>A trump takes the element of its sign: Lust is Fire, Death is Water. A planetary trump such as the Magus or the Tower stands on its own. If the two outer cards oppose each other, they mostly cancel and the centre reads plain. The draw button below works this out for you.</p>
+<p>The routine, in five lines:</p>
+<ol><li>Banish, shuffle, lay three.</li><li>Look before you think. Which card pulled your eye, and what did your body do?</li><li>Read the centre, then what each neighbour does to it.</li><li>Write one sentence for the day. Make it something that could turn out wrong.</li><li>At night, mark it: right, wrong, or can’t tell.</li></ol>
+<p>Step five is what turns a habit into an instrument. After a month you know how often your morning sentence holds, and which cards you read well.</p>
+<p>Keep a tally, and know the base rates before you call anything a sign.</p>
+<div class="tbl"><table><thead><tr><th>In a week of 21 cards</th><th>Expect</th></tr></thead><tbody><tr><td>Trumps</td><td>About 6</td></tr><tr><td>Each suit</td><td>About 4</td></tr><tr><td>Some card turning up twice</td><td>93 weeks in 100</td></tr><tr><td>Some card turning up three times</td><td>13 weeks in 100</td></tr><tr><td>One named card turning up at all</td><td>24 weeks in 100</td></tr></tbody></table></div>
+<p>So a card twice in a week is ordinary. A week of nine trumps, or one suit missing, or the same card three times, is worth a line in the log.</p>
 <h3 id="which-oracle">Which oracle</h3>
 <pre class="mermaid">flowchart TD
   Q{What kind of question?}
-  Q -- What is going on in me or between us --&gt; T[Thoth: one card or three]
+  Q -- What is going on in me or between us --&gt; T[Thoth: three cards on the question]
   Q -- How is this changing, and how do I act --&gt; Y[I Ching]
   Q -- Yes or no --&gt; X[Rewrite the question]
-  Q -- What should today be about --&gt; O[One card at dawn]
+  Q -- What is today made of --&gt; O[The morning three]
   X --&gt; Q</pre>
 <div class="tbl"><table><thead><tr><th>Oracle</th><th>Unit</th><th>Outcomes</th><th>Bits</th><th>Good at</th></tr></thead><tbody><tr><td>Thoth, one card</td><td>A picture</td><td>78</td><td>6.3</td><td>A state, a mood, what is being avoided</td></tr><tr><td>Thoth, three cards in order</td><td>A sentence</td><td>456,456</td><td>18.8</td><td>A story: behind, now, heading</td></tr><tr><td>I Ching, one hexagram</td><td>A situation</td><td>64</td><td>6.0</td><td>Where you stand</td></tr><tr><td>I Ching, with changing lines</td><td>A situation and its next one</td><td>4,096</td><td>12.0</td><td>Timing, and how to move</td></tr></tbody></table></div>
 <p>A yes-or-no question wastes either oracle. One bit is all you asked for, and you will argue with it anyway.</p>
@@ -279,15 +296,16 @@ B2 = P2 - (P3 - P1) / 6</code></pre>
 <h3 id="cast-here">Cast here</h3>
 <p>The buttons use the browser’s secure random source. Real cards and coins put your hands in it, and the handling is part of what gets you into the right state. Use this when you have neither with you. Nothing is saved.</p>
 <div id="oracle" class="sigil oracle">
-<div class="sigil-opts"><button type="button" data-draw="1">Draw one Thoth card</button><button type="button" data-draw="3">Draw three</button></div>
+<div class="sigil-opts"><button type="button" data-draw="3">Draw the morning three</button><button type="button" data-draw="1">Draw one card</button></div>
 <ol class="oracle-cards" aria-live="polite"></ol>
+<p class="oracle-note"></p>
 <div class="sigil-opts"><button type="button" data-cast>Cast a hexagram</button></div>
 <div class="oracle-hex" aria-live="polite"><noscript>The oracles need JavaScript. Cards and coins do not.</noscript></div>
 </div>
 <h3 id="reading-well">Reading well</h3>
 <ol><li>Write the question down before you draw. One sentence, open, about you.</li><li>Banish. A reading is a working.</li><li>Draw once. The second draw is you shopping for a better answer.</li><li>Say what you see before you look anything up: the picture, the detail that caught you, the feeling.</li><li>Then the book. Thoth: the title, the neighbours, the notes. I Ching: the hexagram, then only the moving lines.</li><li>End with one action and a date.</li><li>Log it, and come back on the date.</li></ol>
 <h2 id="the-first-week">The first week</h2>
-<p>Three fixed pieces every day. Mornings: morning pages, banish, sit for ten minutes. Evenings: banish, then five lines in the log. On top of that, one new thing a day.</p>
+<p>Four fixed pieces every day. Mornings: morning pages, banish, sit for ten minutes, lay the three cards. Evenings: banish, mark the morning’s sentence, then five lines in the log. On top of that, one new thing a day.</p>
 <div class="tbl"><table><thead><tr><th>Day</th><th>New today</th><th>Log</th></tr></thead><tbody><tr><td>1</td><td>Set up the files from the templates below. Learn the banishing by heart</td><td>What the banishing felt like, in three words</td></tr><tr><td>2</td><td>The quiet road. Sit and count breaths from one to ten and round again. Each time you lose count, make a tally mark and restart</td><td>Number of breaks. Crowley’s word, from <a href="lies.html#c47">chapter 47</a></td></tr><tr><td>3</td><td>Write five statements of intent. Check each against the rules. Keep the three smallest</td><td>Which rule each one first failed</td></tr><tr><td>4</td><td>Make three sigils by hand. Run the same sentences through the builder and compare. Seal the intents</td><td>Sigil ids and hashes only</td></tr><tr><td>5</td><td>The loud road with no sigil. Ten minutes of shaking, dancing or hard exercise, then stand still. Find the second when nobody is narrating</td><td>How long the gap lasted, by your guess</td></tr><tr><td>6</td><td>Fire one sigil by the quiet road and one by a loud road. Leave the third for next week</td><td>Road, peak 0 to 5, anything odd</td></tr><tr><td>7</td><td>No new practice. Read the week’s log straight through and fill in the weekly review</td><td>The review</td></tr></tbody></table></div>
 <p>What to expect: the banishing feels like acting for three or four days and then stops feeling like acting. The breath count gets worse before it gets better, because you start noticing breaks you used to miss.</p>
 <h2 id="what-you-already-have">What you already have</h2>
@@ -340,10 +358,10 @@ B2 = P2 - (P3 - P1) / 6</code></pre>
 <p><strong>The Artist’s Way.</strong> You have already lived a twelve-week magical retirement. Morning pages are a daily banishing by pen: three pages that drain the commentary so the rest of the day has room. The artist date is deliberate input, a small weekly offering to the part of you that makes things. Cameron’s Censor is the same figure Carroll calls the psychic censor, the voice that edits out anything that doesn’t fit. Her synchronicity is what a magician logs as a result. And the book runs on a chosen belief, the Great Creator, that you were told to work inside whether you held it or not. That is paradigm shifting, taught kindly. Keep the pages. They are the best-tested daily practice on this list.</p>
 <p><strong>Everything else you have tried.</strong> Moving through several spiritualities is paradigm shifting done by accident. The difference now is that you choose the paradigm, set the dates and take notes.</p>
 <h3 id="how-the-pieces-sit-in-a-day">How the pieces sit in a day</h3>
-<div class="tbl"><table><thead><tr><th>When</th><th>Practice</th><th>From</th><th>Minutes</th></tr></thead><tbody><tr><td>On waking</td><td>Dream record, before anything else</td><td>Jung, Johnson</td><td>5</td></tr><tr><td>Morning</td><td>Morning pages, unread and unedited</td><td>Cameron</td><td>25</td></tr><tr><td>Morning</td><td>Banish, then sit, then one card</td><td>Chaos, yoga, Thoth</td><td>15</td></tr><tr><td>Day</td><td>One declared intent for the day, with its conditions</td><td>Flores</td><td>1</td></tr><tr><td>Evening</td><td>Banish, then the log</td><td>Chaos</td><td>8</td></tr><tr><td>Weekly</td><td>Artist date; one working; the review</td><td>Cameron, chaos</td><td>120</td></tr></tbody></table></div>
+<div class="tbl"><table><thead><tr><th>When</th><th>Practice</th><th>From</th><th>Minutes</th></tr></thead><tbody><tr><td>On waking</td><td>Dream record, before anything else</td><td>Jung, Johnson</td><td>5</td></tr><tr><td>Morning</td><td>Morning pages, unread and unedited</td><td>Cameron</td><td>25</td></tr><tr><td>Morning</td><td>Banish, sit, then the three cards</td><td>Chaos, yoga, Thoth</td><td>20</td></tr><tr><td>Day</td><td>One declared intent for the day, with its conditions</td><td>Flores</td><td>1</td></tr><tr><td>Evening</td><td>Banish, then the log</td><td>Chaos</td><td>8</td></tr><tr><td>Weekly</td><td>Artist date; one working; the review</td><td>Cameron, chaos</td><td>120</td></tr></tbody></table></div>
 <pre class="mermaid">pie title A day, in minutes
   "Morning pages" : 25
-  "Banish, sit, one card" : 15
+  "Banish, sit, three cards" : 20
   "Evening banish and log" : 8
   "Dream record" : 5
   "Intent for the day" : 1</pre>
@@ -362,7 +380,9 @@ B2 = P2 - (P3 - P1) / 6</code></pre>
 <pre><code>## 2026-12-01 Tue
 sleep: 7h   mood on waking: flat / ok / bright
 dream: (one line, or "none")
-card of the day: 
+three cards (left / centre / right): 
+the day in one sentence, written in the morning: 
+at night: right / wrong / can't tell
 pages: y/n   banish am: y/n   sit: 10 min, 14 breaks   banish pm: y/n
 intent for the day: 
 what I did: 
@@ -504,6 +524,10 @@ the bargain, with a date: </code></pre>
 | workings                | 1      |        |
 | artist date             | 1      |        |
 | sleep, average          | 7h     |        |
+| morning sentence right  | count  |        |
+| trumps of 21            | ~6     |        |
+| wands / cups / swords / disks | ~4 each |  |
+| cards seen 3 times      | rare   |        |
 
 what worked: 
 what I avoided: 
