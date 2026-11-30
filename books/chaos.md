@@ -53,6 +53,36 @@ mindmap
       Cameron
 ```
 
+### The map is not the territory
+
+Korzybski's sentence, from 1931, is the rule under every other rule on this page. Belief as a tool, myth as a tool, nothing is true: each is this one line applied.
+
+![On the left the territory, an irregular landscape. On the right the map, the same shape reduced to a few straight edges on a grid. An arrow from territory to map says leave things out. An arrow back says act, then look again](img/map.svg)
+
+He meant three things by it.
+
+1. A map is not what it describes. The word is not the thing.
+2. A map leaves things out. That is what makes it usable, and where it fails.
+3. A map can be mapped. You can describe your description, without end, and none of the layers is the ground.
+
+Everything here is a map, this page included.
+
+| Map | Territory |
+|---|---|
+| The glyph | The change you want |
+| Three cards on the table | Your morning |
+| The hexagram | The situation |
+| Nuit, Hadit, the Tree of Life | What it is like to be here |
+| The log | The day |
+| The loop, the tables, the fractal | Your practice |
+| The word "I" | Whatever is reading this |
+
+Your teachers said it in their own terms. Crowley told his students not to give the gods objective reality. Lanoff says all stories are incorrect. Flores separates an assessment from an assertion. Landmark separates what happened from the story. Campbell says a myth read as fact is a myth misread.
+
+Two ways to get it wrong. One is to take the map for the ground: the believer, and also the engineer who has drawn a lovely diagram. The other is to throw the maps away because none is true. You can't act without one. Pick the map by what it lets you do, hold it firmly while you use it, and check it against what happens.
+
+The territory is where the work is done: the breath, the body, the card in your hand, the thing you did or didn't do today.
+
 ## Pattern, graph, tree, fractal
 
 This page is built the way you think. Four lenses, each asking one question.
@@ -944,6 +974,7 @@ intents come due this week, hit or miss:
 - **The pattern that fits everything.** A mind raised on graphs finds a graph in anything, and a fractal can be laid over any data at all. That it fits tells you nothing. Ask what the pattern predicts, write the prediction down, and check it.
 - **The diary that only records hits.** Coincidence is plentiful and memory edits in your favour. Write the prediction before the outcome.
 - **Never staying anywhere.** Swapping systems every fortnight feels like freedom and builds nothing. Depth needs a year in one place now and then.
+- **The map for the territory.** A page of charts this tidy is easy to mistake for the thing. It is a description of a practice, and the practice is elsewhere.
 - **Templates in place of practice.** A full set of files is satisfying to an engineer and proves nothing. One banishing done beats ten specs written.
 - **The body's limits.** Sleep loss, fasting, drugs and long solitary trance all work, and all can tip a mind over. The people who get hurt are mostly the ones working alone, hard, with no one to tell them they have gone strange. Have someone.
 
@@ -956,6 +987,7 @@ intents come due this week, hit or miss:
 - Aleister Crowley, *The Book of Thoth*; Lon Milo DuQuette, *Understanding Aleister Crowley's Thoth Tarot*. The deck, from its maker and from its best explainer.
 - *The I Ching or Book of Changes*, Wilhelm and Baynes. The standard English text.
 - Gordon White, *The Chaos Protocols*. Sigils in batches, and practical enchantment.
+- Alfred Korzybski, *Science and Sanity*; Gregory Bateson, *Steps to an Ecology of Mind*. The map and the territory, and the difference that makes a difference.
 - Benoit Mandelbrot, *The Fractal Geometry of Nature*; Douglas Hofstadter, *Gödel, Escher, Bach*. Self-similarity and strange loops, from the source.
 - The [Fractal Foundation](https://fractalfoundation.org). Free courses and software for drawing them.
 - Ramsey Dukes, *SSOTBME*. Magic, art, religion and science as four ways of thinking.
