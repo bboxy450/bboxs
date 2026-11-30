@@ -213,3 +213,13 @@ thead th { font-weight: 700; border-bottom: 2px solid var(--line); white-space: 
 .sigil button:hover { border-color: var(--gold); }
 .sigil-out .guide { color: var(--dim); }
 .sigil-out .guide text { fill: currentColor; stroke: none; }
+
+/* charts drawn by Pele (docs/charts.js) */
+.chart { margin: 0 0 1.5rem; overflow-x: auto; }
+.chart svg { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+pre.mermaid { font-size: .85rem; }
+.chart, .pele {
+  --pele-bg: var(--bg); --pele-fg: var(--ink); --pele-muted: var(--dim); --pele-line: var(--dim);
+  --pele-surface: var(--bg2); --pele-surface-alt: var(--bg); --pele-border: var(--line); --pele-accent: var(--gold);
+  --pele-font: var(--plain);
+}

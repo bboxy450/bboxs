@@ -32,10 +32,16 @@ A myth does more than a bare belief because it hands you a role, a sequence and 
 
 Every working, in any tradition, runs the same loop:
 
-```
-intent -> statement -> symbol -> gnosis -> release -> forget -> record -> review
-   ^                                                                        |
-   +------------------------------------------------------------------------+
+```mermaid
+flowchart LR
+  A[Intent] --> B[Statement]
+  B --> C[Symbol]
+  C --> D[Gnosis]
+  D --> E[Release]
+  E --> F[Forget]
+  F --> G[Record]
+  G --> H[Review]
+  H --> A
 ```
 
 ## The kit
@@ -66,6 +72,16 @@ Every banishing has the same five parts, whatever the language.
 | Quarters | Turn to four directions and mark each with a gesture and a sound | The orienting reflex: you have looked all round and the space is yours |
 | Declare | Say one sentence from the centre | Sets the frame for what follows |
 | Cut | Clap, stamp or laugh | A hard edge. The state ends cleanly |
+
+```mermaid
+flowchart LR
+  A[Arrive] --> B[Axis]
+  B --> C[Quarters]
+  C --> D[Declare]
+  D --> W([The working])
+  W --> E[Axis, quarters, declare again]
+  E --> F[Cut]
+```
 
 ### A three-minute banishing
 
@@ -114,6 +130,24 @@ The one-way property is the whole design. A wish you can read stays in the part 
 | 5. Release | Destroy it, banish, do something absorbing | Ends the working |
 | 6. Forget | Don't check, don't brood | Keeps wanting and doubt off it |
 | 7. Review | Open the sealed intent on the check date | Hit or miss, written down |
+
+```mermaid
+flowchart TD
+  S[Statement of intent] --> N[Normalise: letters only]
+  N --> R[Reduce: drop vowels and repeats]
+  R --> H[By hand: overlay and simplify]
+  R --> W[Builder: wheel or square]
+  H --> G([Glyph])
+  W --> G
+  G --> X[Rest a day]
+  X --> C[Charge at the peak]
+  C --> D[Destroy and banish]
+  D --> F[Forget]
+  F --> V{Check date}
+  V -- hit --> L[Log]
+  V -- miss --> L
+  L --> S
+```
 
 ### The statement of intent
 
@@ -233,6 +267,40 @@ Three fixed pieces every day. Mornings: morning pages, banish, sit for ten minut
 What to expect: the banishing feels like acting for three or four days and then stops feeling like acting. The breath count gets worse before it gets better, because you start noticing breaks you used to miss.
 
 ## What you already have
+
+```mermaid
+flowchart LR
+  subgraph have[What you bring]
+    T[Thelema]
+    X[Tantra]
+    V[LaVey]
+    F[Flores]
+    M[Landmark]
+    N[Lanoff]
+    C[Campbell]
+    J[Jung]
+    A[Cameron]
+  end
+  subgraph kit[The kit]
+    I[Statement of intent]
+    G[Gnosis]
+    R[The ritual room]
+    P[Paradigm shifting]
+    Y[Myth as a map]
+    E[Evocation]
+    B[Daily banishing]
+  end
+  T --> I
+  F --> I
+  T --> G
+  X --> G
+  V --> R
+  M --> P
+  N --> P
+  C --> Y
+  J --> E
+  A --> B
+```
 
 **Thelema and the O.T.O.** Crowley gave chaos magic its founding sentence in 1909: by doing certain things certain results will follow, and don't give the things objective reality. "Delivered from the lust of result" (I:44) is Spare's forgetting, written down nine years before Spare printed his. The Book of Lies trains the same muscle as paradigm shifting: chapter 39 has you hold A and not-A until something gives. The sex magick of chapter 36 is a sigil charged by the loud road. What chaos magic drops is the story: the Aeon, the prophet, the grades, the one authorised book. The real disagreement is True Will. Thelema says you have one orbit and the work is to find it. Carroll says you are a committee of selves and can add members. You don't have to settle it. Work a month under each and read the diary.
 

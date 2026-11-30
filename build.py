@@ -52,8 +52,8 @@ def inline(s, page=''):
 
 
 def prose(lines, page=''):
-    """Paragraphs, ## and ### headings, - and 1. lists, | tables | and ``` blocks."""
-    out, para, items, steps, rows, code = [], [], [], [], [], None
+    """Paragraphs, ## and ### headings, - and 1. lists, | tables |, ``` blocks and ```mermaid charts."""
+    out, para, items, steps, rows, code, lang = [], [], [], [], [], None, ''
 
     def flush():
         if para:
@@ -76,13 +76,14 @@ def prose(lines, page=''):
     for l in lines:
         if code is not None:
             if l.startswith('```'):
-                out.append('<pre><code>' + html.escape('\n'.join(code), quote=False) + '</code></pre>')
+                text = html.escape('\n'.join(code), quote=False)
+                out.append(f'<pre class="mermaid">{text}</pre>' if lang == 'mermaid' else f'<pre><code>{text}</code></pre>')
                 code = None
             else:
                 code.append(l)
         elif l.startswith('```'):
             flush()
-            code = []
+            code, lang = [], l[3:].strip()
         elif l.startswith('|'):
             if not rows:
                 flush()
@@ -228,8 +229,8 @@ def page(name, title, desc, main, hidden=False, module=''):
                   for f, t in (('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
     script = f'\n<script type="module" src="{stamp("void.js")}"></script>' if name == 'index' else ''
     robots = '\n<meta name="robots" content="noindex, nofollow">' if hidden else ''
-    if module:
-        script = f'\n<script type="module" src="{stamp(module)}"></script>'
+    for m in module.split():
+        script += f'\n<script type="module" src="{stamp(m)}"></script>'
     doc = f'''<!doctype html>
 <html lang="en">
 {CREDIT}
@@ -346,7 +347,7 @@ def build_chaos():
             f'<div class="about notes">\n{prose(lines[cut:], "chaos")}\n</div>')
     if '<p>{{sigil}}</p>' not in main:
         errors.append('chaos: the {{sigil}} line that places the builder is missing')
-    page('chaos', 'Chaos', 'Working notes on chaos magic.', main.replace('<p>{{sigil}}</p>', SIGIL), hidden=True, module='sigil.js')
+    page('chaos', 'Chaos', 'Working notes on chaos magic.', main.replace('<p>{{sigil}}</p>', SIGIL), hidden=True, module='sigil.js charts.js')
 
 
 def main():
