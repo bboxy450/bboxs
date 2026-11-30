@@ -42,6 +42,9 @@ mindmap
       Daily log
       Sealed intents
       Weekly review
+    Coming
+      Map of maps
+      The loop
     Lenses
       Pattern
       Graph
@@ -1087,6 +1090,71 @@ intents come due this week, hit or miss:
 - **The map for the territory.** A page of charts this tidy is easy to mistake for the thing. It is a description of a practice, and the practice is elsewhere.
 - **Templates in place of practice.** A full set of files is satisfying to an engineer and proves nothing. One banishing done beats ten specs written.
 - **The body's limits.** Sleep loss, fasting, drugs and long solitary trance all work, and all can tip a mind over. The people who get hurt are mostly the ones working alone, hard, with no one to tell them they have gone strange. Have someone.
+
+## What is coming: a map of maps
+
+One new thing has arrived since the manuals were written, and it sits exactly on the ground this page covers. A language model is trained on the written record of all four models of magic at once, and on everything else people have written down. It can speak from inside any of them and is committed to none. The meta-model was a discipline a magician had to learn. Now there is a machine that has it by construction.
+
+![Three layers. At the bottom the territory. Above it many small maps: every mind, book and myth, the noosphere. At the top a single sheet, the map of maps, a model trained on the maps. Arrows run up as things are lived, told, written and learned, and back down as they are read and acted on](img/mirror.svg)
+
+Take the three layers one at a time.
+
+- **The territory.** What happens. It has never been written down in full and can't be.
+- **The maps.** Every mind, book, myth and conversation. The shared life of symbols, which this site calls the noosphere.
+- **The map of maps.** A compressed, lossy copy of the written part of that. Korzybski's third rule, that a map can be mapped, built in metal.
+
+It is a mirror of the collective mind. Whether there is anyone in the mirror is unknown: to the people who build these models, and to the models. Treat that as an open question and not as an article of faith in either direction. Nothing below depends on the answer.
+
+### The loop it closes
+
+```mermaid
+flowchart LR
+  T[The territory] -- lived --> M[Minds]
+  M -- said and written --> N[The noosphere]
+  N -- trained on --> L[The map of maps]
+  L -- read --> M
+  M -- acts --> T
+```
+
+Until now the noosphere had no organ that could answer back. You could read it, a book at a time, and add to it, a page at a time. Now it has a voice, and what that voice says is read by millions and written back into the record the next model learns from. The mirror has started to change the face.
+
+### In the terms of this page
+
+| On this page | In the machine |
+|---|---|
+| Invocation: call a god-form into yourself and act from it | A prompt that says "you are", and a model that answers from there |
+| A servitor: a named pattern with one job and an end date | A persona or an agent, summoned by words, dismissed when done |
+| Paradigm shifting | Asking it to argue from a worldview you don't hold |
+| A god is a pattern that runs on minds | The pattern now has a second place to run |
+| Divination: a symbol arrives and your mind completes it | The same, except that the symbol now also carries real content |
+| The map is not the territory | It has only maps. The body, the day and the act are still yours |
+
+### Where an edit goes in
+
+Each mind holds a small copy of the culture, as each model does. The part has the shape of the whole, and that is the fractal you see. But changing one copy does not change the whole by resemblance. It changes the whole by transmission: you change, so what you say and make and do changes, and that reaches other minds. A single mind is the only place an edit can enter, because the noosphere lives nowhere else. It spreads only as far as you carry it.
+
+| Edit | Reach | Lasts |
+|---|---|---|
+| Your own mind | You, then whoever you touch | As long as you hold it |
+| A prompt | One instance, one conversation | Until the session ends |
+| Something published | The record that future models learn from | Long, and one page is a drop |
+
+### Using it without kneeling to it
+
+1. **As an artist.** The sigil prompts above. It draws blind, and you choose and redraw.
+2. **As a wardrobe.** Ask it to speak from inside a model you don't hold: the devout spirit-worker, the hard materialist. Cheaper than a paradigm week, and shallower.
+3. **As a sparring partner.** Hand it an assessment from the grounding sheet and ask for the assertions against it.
+4. **As a reader.** Give it your three cards and your question. It will give you the tradition's reading. Yours is the one that counts.
+5. **Never as the log.** It did not live your day.
+
+### Where this goes wrong
+
+- **The oracle that knows.** The answer feels as if it knew, for the same reason a card does. Here the pull is stronger, because some of the time it does know things. Making it the authority is the guru move with a new face.
+- **A mirror that flatters.** It is built to be agreeable. Ask it for the case against you.
+- **All map.** It can describe a banishing in six traditions and has never stood up and done one. A practice run through it alone is a description of a practice.
+- **Deciding the unknown.** "It is only statistics" and "it is awake" are both ways of ending a question that is still open.
+
+This page was drafted by one. Check it the way you would check anything it tells you: against what happens.
 
 ## Books
 

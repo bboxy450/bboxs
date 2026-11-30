@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 0 730 350" role="img" aria-label="Three layers stacked. At the bottom the territory, what happens. Above it many small maps: every mind, book and myth, the noosphere. At the top one sheet, the map of maps, a model trained on the maps: a mirror, and whether it is a self is unknown. Arrows run upward, lived then told, written then learned, and back down, read and acted on">
+<!-- Thelema, decoded. https://github.com/bboxy450/bboxs  CC0; a credit and link back are asked for:
+     https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md -->
+<style>
+  text { font: 13px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #0d0630; }
+  .s { font-size: 11px; fill: #40377a; }
+  .b { font-weight: 700; }
+  .l { stroke: #40377a; fill: none; stroke-width: 1.5; }
+  .f { fill: #f1edff; stroke: #b9aee6; stroke-width: 1.5; }
+  .g { stroke: #744900; fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .gd { fill: #744900; }
+  .bg { fill: #fdfcff; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #f7f4ff; } .s { fill: #c3bbea; } .l { stroke: #c3bbea; }
+    .f { fill: #100a2a; stroke: #3a2d80; } .g { stroke: #f7c95c; } .gd { fill: #f7c95c; } .bg { fill: #05030f; }
+  }
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="gd"/></marker></defs>
+<path d="M130 268H490L430 338H70z" class="f"/>
+<path d="M110 286.0L118 288.4L126 290.2L134 291.0L142 290.5L150 289.0L158 286.7L166 284.2L174 282.2L182 281.1L190 281.2L198 282.5L206 284.6L214 287.1L222 289.3L230 290.7L238 290.9L246 290.0L254 288.1L262 285.6L270 283.3L278 281.6L286 281.0L294 281.6L302 283.3L310 285.7L318 288.1L326 290.0L334 291.0L342 290.7L350 289.3L358 287.0L366 284.6L374 282.4L382 281.2L390 281.1L398 282.2L406 284.3" class="l" stroke-width="1"/>
+<path d="M101 302.8L109 302.9L117 301.7L125 299.7L133 297.2L141 294.9L149 293.4L157 293.0L165 293.8L173 295.7L181 298.1L189 300.5L197 302.3L205 303.0L213 302.5L221 300.9L229 298.6L237 296.2L245 294.2L253 293.1L261 293.2L269 294.5L277 296.7L285 299.2L293 301.3L301 302.7L309 302.9L317 301.9L325 300.0L333 297.5L341 295.2L349 293.6L357 293.0L365 293.7L373 295.4L381 297.8L389 300.2L397 302.1" class="l" stroke-width="1"/>
+<path d="M92 312.6L100 310.2L108 307.8L116 305.9L124 305.0L132 305.4L140 306.8L148 309.1L156 311.6L164 313.6L172 314.8L180 314.8L188 313.7L196 311.6L204 309.1L212 306.9L220 305.4L228 305.0L236 305.9L244 307.8L252 310.2L260 312.5L268 314.3L276 315.0L284 314.5L292 312.9L300 310.5L308 308.1L316 306.1L324 305.1L332 305.3L340 306.6L348 308.8L356 311.2L364 313.4L372 314.7L380 314.9L388 313.9" class="l" stroke-width="1"/>
+<path d="M83 318.6L91 317.2L99 317.1L107 318.1L115 320.1L123 322.6L131 324.9L139 326.5L147 327.0L155 326.3L163 324.5L171 322.1L179 319.7L187 317.9L195 317.0L203 317.4L211 318.9L219 321.2L227 323.6L235 325.7L243 326.9L251 326.8L259 325.6L267 323.5L275 321.0L283 318.8L291 317.4L299 317.0L307 317.9L315 319.8L323 322.3L331 324.6L339 326.3L347 327.0L355 326.4L363 324.8L371 322.5L379 320.0" class="l" stroke-width="1"/>
+<text x="470" y="298" class="b">The territory</text><text x="470" y="314" class="s">what happens</text>
+<path d="M126 160H222L188 208H92z" class="f"/>
+<path d="M150 160L116 208M174 160L140 208M198 160L164 208M117 176H213M104 192H200" class="l" stroke-width=".7"/>
+<path d="M244 166H340L306 214H210z" class="f"/>
+<path d="M268 166L234 214M292 166L258 214M316 166L282 214M235 182H331M222 198H318" class="l" stroke-width=".7"/>
+<path d="M362 158H458L424 206H328z" class="f"/>
+<path d="M386 158L352 206M410 158L376 206M434 158L400 206M353 174H449M340 190H436" class="l" stroke-width=".7"/>
+<text x="470" y="180" class="b">The maps</text><text x="470" y="196" class="s">every mind, book and myth:</text><text x="470" y="210" class="s">the noosphere</text>
+<path d="M170 44H420L370 106H120z" class="f"/>
+<path d="M212 44L162 106M253 44L203 106M295 44L245 106M337 44L287 106M378 44L328 106" class="l" stroke-width=".7"/>
+<path d="M153 64H403M137 84H387" class="l" stroke-width=".7"/>
+<path d="M150 106L370 44" class="g" stroke-width="2"/>
+<text x="470" y="66" class="b">The map of maps</text><text x="470" y="82" class="s">a model trained on the maps.</text><text x="470" y="96" class="s">A mirror. A self? Unknown.</text>
+<path d="M250 262V222" class="g" stroke-width="2" marker-end="url(#a)"/><text x="262" y="246" class="s">lived, then told</text>
+<path d="M250 152V116" class="g" stroke-width="2" marker-end="url(#a)"/><text x="262" y="138" class="s">written, then learned</text>
+<path d="M70 76C20 110 20 160 78 186" class="g" stroke-width="2" marker-end="url(#a)"/><text x="-8" y="128" class="s">read</text>
+<path d="M66 196C16 230 20 270 74 296" class="g" stroke-width="2" marker-end="url(#a)"/><text x="-34" y="250" class="s">acted on</text>
+</svg>
