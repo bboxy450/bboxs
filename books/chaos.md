@@ -244,7 +244,20 @@ What to expect: the banishing feels like acting for three or four days and then 
 
 **Landmark.** "It's empty and meaningless, and it's empty and meaningless that it's empty and meaningless" is "nothing is true" delivered to a hotel ballroom. Separating what happened from the story about it is the first move of paradigm work. A possibility created by declaration is an enchantment. A racket is what a chaos magician calls a personal demon: name it, draw it, find out what it gets paid, and bargain or bind. Keep the distinctions and judge the machine. Landmark runs on enrolment, the technique delivered inside a recruitment engine with one approved vocabulary. Chaos magic's rule is the reverse: take the tool and leave the building.
 
-**A Course in Freedom.** Lanoff's book is the dismantling half of chaos magic, done slowly and through the body. Its move is to treat every fixed meaning as a candidate myth and take it apart into five things that usually arrive fused: the event, the symbol, the story, the sensation and the identity built on top. The body is the detector. A belief that can't be questioned has a contraction somewhere, and the charge held there is energy you get back when the myth loosens. That is a banishing at the scale of a life, and the recovered energy is what you charge with. His path of no path is the chaos position: any path can harden into the next cage, his included. Chaos magic adds the return stroke. Once a myth is down, you can put a chosen one up deliberately, at full strength, with an exit date.
+**A Course in Freedom.** Lanoff's book is the dismantling half of chaos magic, in 102 short chapters. Its picture: a drunken monkey sits at the back of the head and steers by myth, stories handed down by family and culture as plain truth. A religion is a mythology read literally. He separates a story's denotation, what it says happened, from its connotation, what it points at in you, and holds that all stories are incorrect, his own included. His word for beliefs is BS. His refrain is "evolve, integrate, next stage".
+
+Three of his points drop straight into the kit. Symbols release energy in the body: a flag or a logo sets off sensation before you think, and a sigil uses that on purpose. Demons are guardians: the fear you won't face is holding power and desire you could use, which is what the demon sheet is for. And pain is two myths colliding inside you, which tells you where to dig.
+
+He sorts every mythology into four buckets. They make a good menu for paradigm week.
+
+| Bucket | It says | Wear it for | It needs |
+|---|---|---|---|
+| 1 | Life is sacred as it is, horror included | Awe, acceptance | Nothing; the oldest one |
+| 2 | Good must defeat evil | Discipline, a fight you have to win | An enemy |
+| 3 | The world is fine if everyone does it our way | Belonging, working in a group | Outsiders |
+| 4 | Science has explained it, or will | Testing, the log | Certainty; it does correct itself |
+
+Chaos magic adds the return stroke. Once a myth is down, you can put a chosen one up deliberately, at full strength, with an exit date. One caution. His chapters on money and manifestation state a cosmology as fact: a thinking substance that takes the print of your images, a universe that reflects them back, cash in endless supply. By the book's own rule that is a story too. Treat it as you treat any myth here. Wear it for a set time as an enchantment paradigm and let the log say what it did.
 
 **Campbell.** A mythology is a paradigm with a plot. Campbell's claim is that the plots share a shape: leave the ordinary world, cross a threshold, meet the ordeal, come back carrying something. Every working has that shape in small.
 
@@ -255,7 +268,7 @@ What to expect: the banishing feels like acting for three or four days and then 
 | The boon | What you saw or set in motion | What the log shows worked |
 | Return | Closing banishing; the record | Day thirty: the review, and what you keep |
 
-He also lists four jobs a myth does: it opens you to awe, gives a picture of the cosmos, holds a society together, and carries a person through the stages of a life. Use that as a checklist for any belief system you try on. Which jobs is it doing for you, and which is it faking? His line that dreams are private myths and myths are public dreams joins him to the dream record. Two cautions. The single journey is a lens Campbell ground himself, and plenty of myths don't fit it. And it flatters: everyone gets to be the hero. Try the week as the helper, the threshold guardian or the monster.
+He also lists four jobs a myth does: it opens you to awe, gives a picture of the cosmos, holds a society together, and carries a person through the stages of a life. Use that as a checklist for any belief system you try on. Which jobs is it doing for you, and which is it faking? His line that dreams are private myths and myths are public dreams joins him to the dream record. Lanoff is building on him: the book's "external placenta" is Campbell's second womb, the myth that carries a human through a long childhood. Two cautions. The single journey is a lens Campbell ground himself, and plenty of myths don't fit it. And it flatters: everyone gets to be the hero. Try the week as the helper, the threshold guardian or the monster.
 
 **Jung and Inner Work.** Robert Johnson's book is a magical manual that never uses the word. His dreamwork has four steps: associations, dynamics, interpretation, ritual. His active imagination has four: invite the figure, hold a real dialogue, bring your own values to it, make it concrete with a physical act. The last step of each is the one most analysis skips and all magic keeps: do something with the body, or it stays an idea. Active imagination is evocation done with good manners. A complex is a servitor nobody remembers building. The shadow is the demon work, and Jung's rule holds in a temple too: what you won't meet inside, you meet outside as fate. Archetypes are god-forms with a clinical name. What Jung adds to chaos magic is the ethical step. The figure gets a hearing and you keep your own values. Chaos magicians who skip that step get run by what they called up.
 
@@ -373,7 +386,7 @@ first action, by when:
 
 ### Myth sheet
 
-Lanoff's five-way split, then the choice.
+A five-way split that works well with Lanoff's method, then the choice.
 
 ```
 # M-003  2026-12-09
