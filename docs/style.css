@@ -223,3 +223,6 @@ pre.mermaid { font-size: .85rem; }
   --pele-surface: var(--bg2); --pele-surface-alt: var(--bg); --pele-border: var(--line); --pele-accent: var(--gold);
   --pele-font: var(--plain);
 }
+.fig { margin: 0 0 1.5rem; }
+.fig img { display: block; width: 100%; max-width: 36rem; height: auto; margin: 0 auto; }
+.chart svg.pele-timeline { min-width: 40rem; max-width: none !important; }

@@ -52,7 +52,8 @@ def inline(s, page=''):
 
 
 def prose(lines, page=''):
-    """Paragraphs, ## and ### headings, - and 1. lists, | tables |, ``` blocks and ```mermaid charts."""
+    """Paragraphs, ## and ### headings, - and 1. lists, | tables |, ![images](x.svg),
+    ``` blocks and ```mermaid charts."""
     out, para, items, steps, rows, code, lang = [], [], [], [], [], None, ''
 
     def flush():
@@ -88,6 +89,10 @@ def prose(lines, page=''):
             if not rows:
                 flush()
             rows.append([c.strip() for c in l.strip().strip('|').split('|')])
+        elif re.fullmatch(r'!\[([^\]]*)\]\(([\w./-]+)\)', l):
+            flush()
+            alt, src = re.fullmatch(r'!\[([^\]]*)\]\(([\w./-]+)\)', l).groups()
+            out.append(f'<figure class="fig"><img src="{src}" alt="{html.escape(alt)}" loading="lazy"></figure>')
         elif re.match(r'\d+\. ', l):
             steps.append(l.split('. ', 1)[1])
         elif l.startswith('### '):

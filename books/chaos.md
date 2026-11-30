@@ -4,7 +4,64 @@
 
 Chaos magic says one thing the older systems only hint at: belief is a tool. You pick one up, use it at full strength, and put it down. What counts is whether the working did anything. You have done most of this already under other names. These notes show where the joins are, give you the procedures as steps and tables, and end with templates to copy into your own files.
 
+## The map
+
+```mermaid
+mindmap
+  root((Chaos))
+    Banishing
+      Arrive
+      Axis
+      Quarters
+      Declare
+      Cut
+    Gnosis
+      Quiet road
+      Loud road
+    Sigils
+      State
+      Encode
+      Charge
+      Forget
+      Review
+    Myth
+      Belief
+      Myth
+      Mythology
+      Life-shape
+    Record
+      Daily log
+      Sealed intents
+      Weekly review
+    Sources
+      Thelema
+      Tantra
+      LaVey
+      Flores
+      Jung
+      Campbell
+      Lanoff
+      Cameron
+```
+
 ## What it is
+
+```mermaid
+timeline
+  1904 : The Book of the Law
+  1909 : Crowley, Liber O
+  1913 : Spare, The Book of Pleasure : Crowley, The Book of Lies
+  1949 : Campbell, The Hero with a Thousand Faces
+```
+
+```mermaid
+timeline
+  1969 : LaVey, The Satanic Bible
+  1978 : Carroll, Liber Null : Sherwin, The Book of Results
+  1986 : Flores and Winograd : Johnson, Inner Work
+  1992 : Cameron, The Artist's Way : Carroll, Liber Kaos
+  1995 : Hine, Condensed Chaos
+```
 
 Two Englishmen, Peter Carroll and Ray Sherwin, put it together in 1978. They kept Crowley's techniques, threw out his religion, and took their method from the artist Austin Osman Spare, who had been drawing wishes into sigils since before 1913. Phil Hine wrote the clearest manuals in the 1990s.
 
@@ -20,6 +77,8 @@ The slogan is "Nothing is true, everything is permitted." Read it as a working r
 ### Myth as a tool
 
 Carroll says belief. Lanoff says myth. Campbell says mythology. They are pointing at one thing at three sizes, and each size has its own tool.
+
+![Four nested rings: a belief inside a myth inside a mythology inside a life-shape, each with its tool](img/sizes.svg)
 
 | Size | What it is | Tool |
 |---|---|---|
@@ -57,7 +116,9 @@ flowchart LR
 | Divination | Put a question beside something random | Hearing what you half know |
 | Diary | Date, act, state, outcome | The only thing here that stops you fooling yourself |
 
-Carroll also sorts magic into eight colours by purpose: octarine for magic itself, black for death, blue for wealth, red for war, yellow for the self, green for love, orange for thinking, purple for sex. It is a filing system. Use it to see which part of your life you never work on.
+Carroll also sorts magic into eight colours by purpose. It is a filing system. Use it to see which part of your life you never work on.
+
+![Carroll's eight colours of magic as an eight-rayed star: octarine for magic itself, black for death, blue for wealth, red for war, yellow for the self, green for love, orange for thinking, purple for sex](img/colours.svg)
 
 ## Banishing
 
@@ -72,6 +133,8 @@ Every banishing has the same five parts, whatever the language.
 | Quarters | Turn to four directions and mark each with a gesture and a sound | The orienting reflex: you have looked all round and the space is yours |
 | Declare | Say one sentence from the centre | Sets the frame for what follows |
 | Cut | Clap, stamp or laugh | A hard edge. The state ends cleanly |
+
+![The banishing drawn on the body and the room: five vowels from brow to the base of the spine, then four quarters, turning left from east to north, west and south](img/banishing.svg)
 
 ```mermaid
 flowchart LR
@@ -116,6 +179,16 @@ A sigil is a hash of an intent. The engineering sense is exact.
 | Lossy | Many inputs share a digest | Many sentences reduce to the same letters |
 | One-way | You can't recover the input | You can't read the wish off the glyph |
 | Short | Fixed small size | A few strokes |
+
+Two different sentences, one sigil:
+
+```mermaid
+flowchart LR
+  A["I sleep seven hours a night"] --> R[Reduce]
+  B["As I sleep, even hours ignite"] --> R
+  R --> L[SLPVNHRGT]
+  L --> G([One glyph])
+```
 
 The one-way property is the whole design. A wish you can read stays in the part of your mind that argues with it: wants it too much, doubts it, checks for it daily. Crowley called that the lust of result (I:44). The glyph carries the intent somewhere your commentary can't follow.
 
@@ -192,15 +265,11 @@ p(i) = ( R cos θ(i), R sin θ(i) )
 
 The sigil is the path `p(r1) -> p(r2) -> ... -> p(rk)`, a walk on the complete graph with 26 nodes. Two letters d steps apart on the wheel are joined by a chord of length `2R sin(πd/26)`. The map from reduced string to path loses nothing, because the ring and the bar mark the direction. `SLPVNHRGT` is the walk 18, 11, 15, 21, 13, 7, 17, 6, 19.
 
-**Squares.** Give letter i the value `(i mod 9) + 1`. That is the usual English stand-in for the Hebrew table the Golden Dawn used. Three letters share each value, and only I and R share 9. Place value n in a 3 × 3 grid and join the cells in order. The planetary version uses the magic square of Saturn, where every row, column and diagonal sums to 15:
+**Squares.** Give letter i the value `(i mod 9) + 1`. That is the usual English stand-in for the Hebrew table the Golden Dawn used. Three letters share each value, and only I and R share 9. Place value n in a 3 × 3 grid and join the cells in order. The planetary version uses the magic square of Saturn, where every row, column and diagonal sums to 15.
 
-```
-4 9 2
-3 5 7
-8 1 6
-```
+![The magic square of Saturn, rows 4 9 2, 3 5 7 and 8 1 6, with the path 1, 3, 7, 4, 5, 8, 9, 7, 2 for the letters SLPVNHRGT drawn through it](img/kamea.svg)
 
-`SLPVNHRGT` becomes 1, 3, 7, 4, 5, 8, 9, 7, 2. A square carries at most `k log2(9)` bits, 28.5 for k = 9, so it is a second lossy step. When two letters in a row land in one cell, the builder draws a ring there.
+A square carries at most `k log2(9)` bits, 28.5 for k = 9, so it is a second lossy step. When two letters in a row land in one cell, the builder draws a ring there.
 
 **Curves.** The curved option runs a Catmull-Rom spline through the points. For the segment from P1 to P2, with P0 before and P3 after, the Bézier control points are:
 
@@ -210,6 +279,25 @@ B2 = P2 - (P3 - P1) / 6
 ```
 
 ### Charging
+
+```mermaid
+quadrantChart
+  title Roads to gnosis
+  x-axis Quiet --> Loud
+  y-axis Gentle --> Risky
+  quadrant-1 Loud and risky
+  quadrant-2 Quiet and risky
+  quadrant-3 Quiet and gentle
+  quadrant-4 Loud and gentle
+  Breath count: [0.12, 0.1]
+  Mantra: [0.3, 0.16]
+  Laughter: [0.68, 0.1]
+  Dancing: [0.8, 0.22]
+  Sex: [0.88, 0.32]
+  Exertion: [0.93, 0.44]
+  Fasting, no sleep: [0.2, 0.8]
+  Death posture: [0.62, 0.9]
+```
 
 | Road | Method | Time | Note |
 |---|---|---|---|
@@ -329,6 +417,8 @@ Chaos magic adds the return stroke. Once a myth is down, you can put a chosen on
 
 **Campbell.** A mythology is a paradigm with a plot. Campbell's claim is that the plots share a shape: leave the ordinary world, cross a threshold, meet the ordeal, come back carrying something. Every working has that shape in small.
 
+![Campbell's journey as a circle: the call at the top, down across the threshold into the unknown, the ordeal at the bottom, the boon, and the return to the ordinary world, each matched to a step of a working](img/journey.svg)
+
 | Journey | In one working | In the month |
 |---|---|---|
 | Call and departure | Statement of intent; opening banishing | Week one: files, banishing, first sigils |
@@ -355,9 +445,27 @@ He also lists four jobs a myth does: it opens you to awe, gives a picture of the
 | Evening | Banish, then the log | Chaos | 8 |
 | Weekly | Artist date; one working; the review | Cameron, chaos | 120 |
 
+```mermaid
+pie title A day, in minutes
+  "Morning pages" : 25
+  "Banish and sit" : 13
+  "Evening banish and log" : 8
+  "Dream record" : 5
+  "Intent for the day" : 1
+```
+
 The pages and the log are different instruments. The pages are a drain: write them, don't reread them. The log is a lab notebook: short, dated and reread every week.
 
 ## The rest of the month
+
+```mermaid
+timeline
+  Week 1 : Banishing by heart : Breath count : Three sigils
+  Week 2 : Paradigm week : Myth sheet : Third sigil fired
+  Week 3 : One servitor : One dream, four steps
+  Week 4 : Invocation : Demon sheet
+  Day 30 : Read the log : Open sealed intents : Keep what worked
+```
 
 - **Week two.** Paradigm week. Pick a worldview you find faintly embarrassing and live in it: its prayers, its explanations, its rules. Fill in the paradigm sheet on day one and day seven. Take one myth of your own through the myth sheet. Fire the third sigil.
 - **Week three.** Build one servitor for one habit, from the spec below. Take one dream through Johnson's four steps, ending in a physical act.
@@ -454,7 +562,16 @@ first action, by when:
 
 ### Myth sheet
 
-A five-way split that works well with Lanoff's method, then the choice.
+A five-way split that works well with Lanoff's method, then the choice. The five usually arrive fused. The sheet pulls them apart.
+
+```mermaid
+flowchart LR
+  E[Event] --> S[Symbol]
+  S --> T[Story]
+  T --> N[Sensation]
+  N --> I[Identity]
+  I -. colours the next .-> E
+```
 
 ```
 # M-003  2026-12-09

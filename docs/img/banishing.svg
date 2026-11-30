@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" role="img" aria-label="The banishing: five vowels down the body, then four quarters turning left from east">
+<!-- Thelema, decoded. https://github.com/bboxy450/bboxs  CC0; a credit and link back are asked for:
+     https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md -->
+<style>
+  text { font: 13px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #0d0630; }
+  .s { font-size: 11px; fill: #40377a; }
+  .b { font-weight: 700; }
+  .l { stroke: #40377a; fill: none; stroke-width: 1.5; }
+  .f { fill: #f1edff; stroke: #b9aee6; stroke-width: 1.5; }
+  .g { stroke: #744900; fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .gd { fill: #744900; }
+  .bg { fill: #fdfcff; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #f7f4ff; } .s { fill: #c3bbea; } .l { stroke: #c3bbea; }
+    .f { fill: #100a2a; stroke: #3a2d80; } .g { stroke: #f7c95c; } .gd { fill: #f7c95c; } .bg { fill: #05030f; }
+  }
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="gd"/></marker></defs>
+<text x="120" y="24" text-anchor="middle" class="b">Axis: five vowels, top to bottom</text>
+<circle cx="120" cy="62" r="22" class="f"/>
+<path d="M120 84V250M120 108L78 170M120 108L162 170M120 250L92 322M120 250L148 322" class="l"/>
+<circle cx="120" cy="62" r="6" class="gd"/><text x="176" y="66" class="b">ee</text><text x="204" y="66" class="s">brow</text>
+<circle cx="120" cy="98" r="6" class="gd"/><text x="176" y="102" class="b">eh</text><text x="204" y="102" class="s">throat</text>
+<circle cx="120" cy="140" r="6" class="gd"/><text x="176" y="144" class="b">ah</text><text x="204" y="144" class="s">heart</text>
+<circle cx="120" cy="190" r="6" class="gd"/><text x="176" y="194" class="b">oh</text><text x="204" y="194" class="s">belly</text>
+<circle cx="120" cy="238" r="6" class="gd"/><text x="176" y="242" class="b">oo</text><text x="204" y="242" class="s">base of the spine</text>
+<text x="500" y="24" text-anchor="middle" class="b">Quarters: face east, turn left</text>
+<circle cx="500" cy="180" r="96" class="f"/>
+<circle cx="500" cy="180" r="5" class="gd"/><text x="500" y="202" text-anchor="middle" class="s">you</text>
+<circle cx="500" cy="84" r="13" class="bg"/><circle cx="500" cy="84" r="13" class="l"/><text x="500" y="88" text-anchor="middle" class="b">1</text><text x="500" y="62" text-anchor="middle">East</text>
+<circle cx="404" cy="180" r="13" class="bg"/><circle cx="404" cy="180" r="13" class="l"/><text x="404" y="184" text-anchor="middle" class="b">2</text><text x="374" y="184" text-anchor="middle">North</text>
+<circle cx="500" cy="276" r="13" class="bg"/><circle cx="500" cy="276" r="13" class="l"/><text x="500" y="280" text-anchor="middle" class="b">3</text><text x="500" y="306" text-anchor="middle">West</text>
+<circle cx="596" cy="180" r="13" class="bg"/><circle cx="596" cy="180" r="13" class="l"/><text x="596" y="184" text-anchor="middle" class="b">4</text><text x="626" y="184" text-anchor="middle">South</text>
+<path d="M489.9 122.9A58 58 0 0 0 442.9 169.9" class="g" stroke-width="2" marker-end="url(#a)"/>
+<path d="M442.9 190.1A58 58 0 0 0 489.9 237.1" class="g" stroke-width="2" marker-end="url(#a)"/>
+<path d="M510.1 237.1A58 58 0 0 0 557.1 190.1" class="g" stroke-width="2" marker-end="url(#a)"/>
+<text x="500" y="328" text-anchor="middle" class="s">a circle or star drawn at each, breath pushed through it</text>
+</svg>
