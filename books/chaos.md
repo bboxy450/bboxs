@@ -205,6 +205,22 @@ No model is the true one. That is the map and the territory again. Each sees som
 | Goes wrong as | Obsession. "The spirit told me to" | Fake physics. Chasing sensations | "Only in your head." Endless self-analysis | "Quantum" as a magic word | Tech talk taken as truth |
 | You know it from | Grimoires. Aiwass as a separate being | Tantra, kundalini | Jung, Johnson, Cameron, LaVey | Carroll's later books. Any talk of odds | Flores. This page's hashes and graphs |
 
+### The words outlive the models
+
+Each model left its vocabulary in ordinary speech, and people go on using the words long after they have stopped holding the model.
+
+| Model | Words still in everyday use |
+|---|---|
+| Spirit | Inspired, possessed, haunted, enthusiasm, a guiding spirit |
+| Energy | Magnetic, mesmerised, charged, drained, good and bad vibes |
+| Mind | Ego, repressed, projecting, a complex, in denial |
+| Chance | The odds, a quantum leap, the butterfly effect |
+| Information | Programmed, reprogram, hard-wired, bandwidth, download, glitch |
+
+The last row is the one that changed how people talk about changing themselves. Before computers the word was conditioning, from the behaviourists and their laboratory animals. Once there were programs, a habit became a program and changing it became reprogramming. John Lilly wrote of programming and metaprogramming the human biocomputer in 1968. Neuro-linguistic programming took its name in the 1970s. Robert Anton Wilson carried metaprogramming into magic, and Phil Hine uses both generations of the word, deconditioning and metaprogramming, on the same page.
+
+It is a useful map and it bends the territory in one place. A program is installed once and then runs. A brain changes by repetition, more as a path is worn than as a file is copied. Say reprogram if it helps you start. Expect it to take as long as wearing a path.
+
 ### What quantum theory added
 
 It added three ideas and a vocabulary. Chance is real and not only ignorance: some outcomes are undecided until they happen. The observer is part of the experiment, since measuring a thing changes what can be said about it. And things that have interacted stay linked in ways that distance doesn't break. Chaos theory, forty years later, added a fourth: in a tangled system a small cause can end in a large effect. The movement took its name in those years.
