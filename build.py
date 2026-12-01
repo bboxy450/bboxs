@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Thelema, decoded: https://github.com/bboxy450/bboxs
+# Chaos, modernized: https://github.com/bboxy450/bboxs
 # Builds docs/*.html from books/*.md. No dependencies. Run: python3 build.py
 # Released under CC0. If you reuse this, please keep a credit and a link:
 # https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md
@@ -15,7 +15,7 @@ books/law.md, books/lies.md   one entry per verse or chapter:
     Tarot: The Star, Lust     optional: Thoth cards, named as in tarot.md
 books/tarot.md                tables of the 78 cards
 books/about.md                the front page
-books/chaos.md                an unlinked notes page (docs/chaos.html, noindex)
+books/chaos.md                the practice page: prose, tables, charts, two tools
 
 The build fails (exit 1) if a verse is missing either column, if the verse
 counts are wrong, or if a Tarot line names a card that is not in tarot.md.
@@ -26,7 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 SRC, OUT = ROOT / 'books', ROOT / 'docs'
 REPO = 'https://github.com/bboxy450/bboxs'
-CREDIT = ('<!-- Thelema, decoded. Source and credit: ' + REPO +
+CREDIT = ('<!-- Chaos, modernized. Source and credit: ' + REPO +
           '/blob/main/ATTRIBUTION.md. CC0; a credit and link back are asked for. -->')
 errors = []
 
@@ -238,11 +238,10 @@ def stamp(f):
     return f'{f}?v={hashlib.sha256((OUT / f).read_bytes()).hexdigest()[:10]}'
 
 
-def page(name, title, desc, main, hidden=False, module=''):
+def page(name, title, desc, main, module=''):
     nav = ''.join(f'<a href="{f}.html"{" aria-current=page" if f == name else ""}>{t}</a>'
-                  for f, t in (('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
+                  for f, t in (('chaos', 'Chaos'), ('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
     script = f'\n<script type="module" src="{stamp("void.js")}"></script>' if name == 'index' else ''
-    robots = '\n<meta name="robots" content="noindex, nofollow">' if hidden else ''
     for m in module.split():
         script += f'\n<script type="module" src="{stamp(m)}"></script>'
     doc = f'''<!doctype html>
@@ -251,7 +250,7 @@ def page(name, title, desc, main, hidden=False, module=''):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
-<meta name="description" content="{html.escape(desc)}">{robots}
+<meta name="description" content="{html.escape(desc)}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta name="color-scheme" content="dark light">
@@ -262,11 +261,11 @@ def page(name, title, desc, main, hidden=False, module=''):
 <link rel="preload" href="fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{stamp("style.css")}">{script}
 <a class="skip" href="#main">Skip to the text</a>
-<nav class="top" aria-label="Site"><a class="home" href="index.html" aria-label="Thelema, decoded: home">{MARK}<span>Thelema, decoded</span></a><div>{nav}</div></nav>
+<nav class="top" aria-label="Site"><a class="home" href="index.html" aria-label="Chaos, modernized: home">{MARK}<span>Chaos, modernized</span></a><div>{nav}</div></nav>
 <main id="main" class="{name}">
 {main}
 </main>
-<footer><p>Do what thou wilt shall be the whole of the Law. Love is the law, love under will.</p>
+<footer><p>Nothing is true, everything is permitted. The map is not the territory.</p>
 <p>Original texts are in the public domain. Readings, code and design are CC0. <a href="{REPO}">Source on GitHub</a></p></footer>
 </html>
 '''
@@ -326,14 +325,15 @@ def build_index():
     title = lines[0][2:]
     cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
     rows = ''.join(f'<a class="row" href="{f}.html"><span class="rt">{t}</span><span class="rd">{d}</span><span class="rc">{n}</span></a>' for f, n, t, d in (
+        ('chaos', 'the practice', 'Chaos', 'Banishing, sigils, divination, the four models, a first month, and templates to copy.'),
         ('law', '220 verses', 'The Book of the Law', 'Liber AL vel Legis, 1904. Three chapters on love, joy and force.'),
         ('lies', '92 chapters', 'The Book of Lies', 'Liber 333, 1913. Paradoxes, working rituals, sex jokes and love letters.'),
         ('tarot', '78 cards', 'The Thoth Tarot', 'What each card means, how it reads in a spread, and every verse that points at it.')))
     main = (f'<header class="hero"><div><h1>{html.escape(title)}</h1>\n{prose(lines[1:cut])}'
-            f'<p class="law">Do what thou wilt shall be the whole of the Law.</p></div>{sigil()}</header>\n'
+            f'<p class="law">Nothing is true, everything is permitted.</p></div>{sigil()}</header>\n'
             f'<nav class="rows">{rows}</nav>\n<div class="about">\n{prose(lines[cut:])}\n</div>')
-    page('index', 'Thelema, decoded: the Book of the Law and the Book of Lies in plain words',
-         'Aleister Crowley\'s Book of the Law and Book of Lies, complete, with a straight adult reading beside every verse and the Thoth Tarot tied in.', main)
+    page('index', 'Chaos, modernized: chaos magic as a practice, with Crowley and the Thoth Tarot in plain words',
+         'Chaos magic as a working practice: banishing, sigils, divination, templates. With Aleister Crowley\'s Book of the Law and Book of Lies in plain words and the Thoth Tarot.', main)
 
 
 SIGIL = '''<form id="sigil" class="sigil" onsubmit="return false">
@@ -369,7 +369,7 @@ ORACLE = '''<div id="oracle" class="sigil oracle">
 
 
 def build_chaos():
-    """An unlinked notes page: no nav entry, no front-page row, noindex."""
+    """The practice page: prose, tables, charts and two small tools."""
     lines = (SRC / 'chaos.md').read_text(encoding='utf-8').split('\n')
     cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
     jump = '<nav class="jump">' + ''.join(
@@ -380,7 +380,9 @@ def build_chaos():
         if f'<p>{mark}</p>' not in main:
             errors.append(f'chaos: the {mark} line that places a tool is missing')
         main = main.replace(f'<p>{mark}</p>', tool)
-    page('chaos', 'Chaos', 'Working notes on chaos magic.', main, hidden=True, module='sigil.js oracle.js charts.js')
+    page('chaos', 'Chaos magic as a working practice',
+         'Banishing, sigils with a builder, divination with Thoth and the I Ching, the four models of magic, a first month and templates.',
+         main, module='sigil.js oracle.js charts.js')
 
 
 def main():

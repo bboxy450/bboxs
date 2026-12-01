@@ -1,4 +1,6 @@
-# Thelema, decoded
+# Chaos, modernized
+
+Chaos magic as a working practice, built on plain readings of its sources.
 
 Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete, with a straight adult reading beside every verse and the Thoth Tarot tied in.
 
@@ -12,7 +14,7 @@ Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete,
 | `books/lies.md` | Liber 333: chapters 0 to 91, each with its reading |
 | `books/tarot.md` | The 78 Thoth cards in plain words |
 | `books/about.md` | The front page |
-| `books/chaos.md` | Working notes on chaos magic: banishing, sigils, a first week, templates. Built to `docs/chaos.html`, linked from nowhere and marked noindex |
+| `books/chaos.md` | The practice page: banishing, sigils, divination, the four models, a first month, templates. Built to `docs/chaos.html` with charts and two small tools |
 | `docs/charts.js` | Draws each ` ```mermaid ` block on a notes page as an SVG chart (flowchart, mindmap, timeline, quadrant or pie), using Pele vendored in `docs/vendor/pele/` |
 | `docs/img/` | Hand-drawn SVG figures for the notes page. Each carries its own light and dark colours. Placed with `![alt](img/name.svg)` |
 | `docs/oracle.js` | The two oracles on that page: a Thoth draw that links to the tarot notes, and a three-coin I Ching cast with the King Wen table |

@@ -1,6 +1,6 @@
 # How we read here
 
-This repository publishes hard esoteric books with a straight reading beside every passage. The first two are Crowley's *Book of the Law* and *Book of Lies*. These are the rules those readings were written under. Follow them for any work added later.
+This repository is the site *Chaos, modernized*. It publishes hard esoteric books with a straight reading beside every passage, and one practice page, `books/chaos.md`, that turns the same stance into steps, tables, charts and tools. The first two books are Crowley's *Book of the Law* and *Book of Lies*. These are the rules those readings were written under. Follow them for any work added later.
 
 ## The stance
 

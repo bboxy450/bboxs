@@ -1,4 +1,4 @@
-/* Thelema, decoded. https://github.com/bboxy450/bboxs
+/* Chaos, modernized. https://github.com/bboxy450/bboxs
    CC0. If you reuse this design, a credit and a link back are asked for:
    https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md
 
@@ -65,7 +65,7 @@ p { margin: 0 0 1rem; }
 .top a { text-decoration: none; color: var(--dim); padding: .4rem 0; }
 .top a:hover, .top a[aria-current] { color: var(--ink); }
 .top a[aria-current] { box-shadow: 0 2px 0 var(--gold); }
-.top div { display: flex; gap: clamp(1rem, 2.5vw, 2rem); white-space: nowrap; }
+.top div { display: flex; gap: clamp(.7rem, 2.5vw, 2rem); white-space: nowrap; overflow-x: auto; }
 .home { display: flex; align-items: center; gap: .6rem; font: 1.25rem var(--text); }
 .home span { color: var(--ink); }
 .mark { width: 1.5rem; height: 1.5rem; fill: none; stroke: var(--gold); stroke-width: 8; stroke-linejoin: round; }

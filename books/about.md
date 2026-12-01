@@ -1,6 +1,12 @@
-# Thelema, decoded
+# Chaos, modernized
 
-Aleister Crowley’s Book of the Law and Book of Lies, with each passage explained in plain English.
+Chaos magic as a working practice, with Crowley’s Book of the Law and Book of Lies explained in plain English and the Thoth Tarot beside them.
+
+## Where to start
+
+Chaos magic treats belief as a tool. You pick one up, use it at full strength, put it down, and judge it by what happened. [The Chaos page](https://bboxy450.github.io/bboxs/chaos.html) is the practice: a banishing, sigils with a builder you can use, divination with the Thoth deck and the I Ching, a first month, and templates to copy. It is written in steps, tables and charts.
+
+The other three pages are the ground it grew from. Chaos magic kept Crowley’s techniques and dropped his religion, so his two hardest books are here in full with a plain reading beside every passage, and the tarot deck he designed is explained card by card.
 
 ## Magick is a technique
 

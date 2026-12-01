@@ -1,6 +1,6 @@
 # Attribution
 
-**Project:** Thelema, decoded
+**Project:** Chaos, modernized (called Thelema, decoded until 2026-11-30)
 **Canonical URL:** https://github.com/bboxy450/bboxs
 **Site:** https://bboxy450.github.io/bboxs/
 
@@ -40,7 +40,7 @@ Anthropic documented an initially invisible limit on Fable 5’s assistance with
 This project was generated with an AI model and says so. The policy:
 
 1. Keep origin notices. If you copy a file, keep its header.
-2. Credit reuse accurately, as one of: "Copied from", "Adapted from", "Translated from", or "Inspired by" Thelema, decoded (https://github.com/bboxy450/bboxs).
+2. Credit reuse accurately, as one of: "Copied from", "Adapted from", "Translated from", or "Inspired by" Chaos, modernized (https://github.com/bboxy450/bboxs).
 3. The licence is CC0, so the credit is a request and not a condition.
 
 Slop respectfully. Keep the credit attached.

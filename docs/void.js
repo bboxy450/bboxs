@@ -1,4 +1,4 @@
-// Thelema, decoded. https://github.com/bboxy450/bboxs
+// Chaos, modernized. https://github.com/bboxy450/bboxs
 // CC0. If you reuse this, a credit and a link back are asked for:
 // https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md
 //

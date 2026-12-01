@@ -1,8 +1,8 @@
 # Chaos
 
-*Working notes on chaos magic for someone arriving with a full toolkit: Thelema, tantra, LaVey, ontological coaching, Jung, Campbell, Lanoff and The Artist's Way. Unlinked from the rest of the site.*
+*Chaos magic as a working practice, for people who arrive with a toolkit already: Thelema, tantra, LaVey, ontological coaching, Jung, Campbell, Lanoff, The Artist's Way.*
 
-Chaos magic says one thing the older systems only hint at: belief is a tool. You pick one up, use it at full strength, and put it down. What counts is whether the working did anything. You have done most of this already under other names. These notes show where the joins are, give you the procedures as steps and tables, and end with templates to copy into your own files.
+Chaos magic says one thing the older systems only hint at: belief is a tool. You pick one up, use it at full strength, and put it down. What counts is whether the working did anything. If you have worked in any of those traditions, you have done most of this already under other names. This page shows where the joins are, gives the procedures as steps and tables, and ends with templates to copy into your own files.
 
 ## The map
 
@@ -86,7 +86,7 @@ Everything here is a map, this page included.
 | The loop, the tables, the fractal | Your practice |
 | The word "I" | Whatever is reading this |
 
-Your teachers said it in their own terms. Crowley told his students not to give the gods objective reality. Lanoff says all stories are incorrect. Flores separates an assessment from an assertion. Landmark separates what happened from the story. Campbell says a myth read as fact is a myth misread.
+The older teachers said it in their own terms. Crowley told his students not to give the gods objective reality. Lanoff says all stories are incorrect. Flores separates an assessment from an assertion. Landmark separates what happened from the story. Campbell says a myth read as fact is a myth misread.
 
 Two ways to get it wrong. One is to take the map for the ground: the believer, and also the engineer who has drawn a lovely diagram. The other is to throw the maps away because none is true. You can't act without one. Pick the map by what it lets you do, hold it firmly while you use it, and check it against what happens.
 
@@ -160,7 +160,7 @@ No model is the true one. That is the map and the territory again. Each sees som
 | Goes wrong as | Obsession. "The spirit told me to" | Fake physics. Chasing sensations | "Only in your head." Endless self-analysis | Tech talk taken as truth |
 | You know it from | Grimoires. Aiwass as a separate being | Tantra, kundalini | Jung, Johnson, Cameron, LaVey | Flores. This page's hashes and graphs |
 
-Two things to notice. Crowley held two of these at once: in 1904 he wrote that spirits are portions of the brain, and he insisted to the end that Aiwass was a separate being. And this page is written mostly in the last two columns. That is a choice of hat, made because it is your native one. Wear the others on purpose now and then. A week of the spirit model, with a named god you actually talk to, will show you what the tidy columns leave out.
+Two things to notice. Crowley held two of these at once: in 1904 he wrote that spirits are portions of the brain, and he insisted to the end that Aiwass was a separate being. And this page is written mostly in the last two columns. That is a choice of hat, the one an engineer reaches for first. Wear the others on purpose now and then. A week of the spirit model, with a named god you actually talk to, will show you what the tidy columns leave out.
 
 ### Stories inside stories
 
@@ -181,12 +181,12 @@ Three rules cover the lot. The outer rings are harder to see, because you look t
 
 ## Pattern, graph, tree, fractal
 
-This page is built the way you think. Four lenses, each asking one question.
+This page is built from four lenses, each asking one question.
 
 | Lens | Asks | Where it is on this page |
 |---|---|---|
 | Pattern | What repeats? | The loop. Banish, work, banish |
-| Graph | What connects to what? | A sigil as a walk between nodes. The Tree of Life: 10 nodes, 22 edges. What you bring, joined to the kit |
+| Graph | What connects to what? | A sigil as a walk between nodes. The Tree of Life: 10 nodes, 22 edges. The traditions, joined to the kit |
 | Tree | What contains what? | The map above. The I Ching as a binary tree six levels deep. The deck: 78 = 22 + 4 × (10 + 4) |
 | Fractal | Does the part look like the whole? | The same loop at every size. Fire of water. A whole Tree inside every sphere |
 
@@ -606,7 +606,7 @@ flowchart LR
 | You are | Absent | In it, as a character |
 | Risk | Little | What you do to the character, you rehearse on yourself |
 
-It is self-similar, which is why it suits you. Every scene is a small statement of intent, every chapter a working with its own opening and close, and the whole thing one long sigil. Campbell's journey gives you the plot. The Artist's Way gives you the daily discipline of making. Lanoff's line that your story is your life gives you the reason.
+It is self-similar. Every scene is a small statement of intent, every chapter a working with its own opening and close, and the whole thing one long sigil. Campbell's journey gives you the plot. The Artist's Way gives you the daily discipline of making. Lanoff's line that your story is your life gives you the reason.
 
 To build one:
 
@@ -623,7 +623,7 @@ Two honest notes. Any long piece of autobiographical art changes its maker, with
 
 ## Divination
 
-Your main instrument is already here. Divination is how the loop gets its eyes: it tells you what to aim at before a working, and how to read what came back after one.
+Divination is how the loop gets its eyes: it tells you what to aim at before a working, and how to read what came back after one.
 
 ```mermaid
 flowchart LR
@@ -640,7 +640,7 @@ The mechanism is the one on the [tarot page](https://bboxy450.github.io/bboxs/ta
 
 ### The morning three
 
-Three Thoth cards every morning is already the centre of your practice. Two things make it sharper: reading the three as one sentence, and keeping score.
+Three Thoth cards every morning is a complete daily practice on its own. Two things make it sharper: reading the three as one sentence, and keeping score.
 
 There are two ways to lay three, and they answer different questions.
 
@@ -712,7 +712,7 @@ A yes-or-no question wastes either oracle. One bit is all you asked for, and you
 
 ### Three decks
 
-You have read with all three families. They are different instruments.
+There are three families of deck, and they are different instruments.
 
 | | Thoth | Rider-Waite-Smith | Marseille |
 |---|---|---|---|
@@ -796,11 +796,13 @@ Four fixed pieces every day. Mornings: morning pages, banish, sit for ten minute
 
 What to expect: the banishing feels like acting for three or four days and then stops feeling like acting. The breath count gets worse before it gets better, because you start noticing breaks you used to miss.
 
-## What you already have
+## If you come from elsewhere
+
+Each paragraph is for readers who know that tradition. Skip the ones you don't.
 
 ```mermaid
 flowchart LR
-  subgraph have[What you bring]
+  subgraph have[Where you come from]
     T[Thelema]
     X[Tantra]
     V[LaVey]
@@ -834,7 +836,7 @@ flowchart LR
 
 **Thelema and the O.T.O.** Crowley gave chaos magic its founding sentence in 1909: by doing certain things certain results will follow, and don't give the things objective reality. "Delivered from the lust of result" (I:44) is Spare's forgetting, written down nine years before Spare printed his. The Book of Lies trains the same muscle as paradigm shifting: chapter 39 has you hold A and not-A until something gives. The sex magick of chapter 36 is a sigil charged by the loud road. What chaos magic drops is the story: the Aeon, the prophet, the grades, the one authorised book. The real disagreement is True Will. Thelema says you have one orbit and the work is to find it. Carroll says you are a committee of selves and can add members. You don't have to settle it. Work a month under each and read the diary.
 
-**Tantra.** You already treat the body as the instrument, and you know that arousal held and not spent is a state you can steer. That is the loud road done with skill. Lanoff's Tantra Authority is the stripped version: breath, sound, movement, touch and attention as the working parts, with the lineage and the sacred-sex branding taken off. Two of its rules belong in any temple. Safety comes first, because a body that feels judged or coerced won't open, whatever the technique. And practice runs together with dismantling: when a practice throws up shame, rage or numbness, that is the material and not a failure. Technique alone it calls choreography. Deity practice is invocation with one extra step that chaos magic had to relearn: build the deity, become the deity, then dissolve the deity into nothing. The dissolving is what stops a practice turning into a possession or a religion. Mantra and breath are the quiet road. What chaos magic adds is permission to swap the pantheon. What tantra adds back is patience, and a lineage's hard-won knowledge of what goes wrong.
+**Tantra.** Tantra already treats the body as the instrument, and teaches that arousal held and not spent is a state you can steer. That is the loud road done with skill. Lanoff's Tantra Authority is the stripped version: breath, sound, movement, touch and attention as the working parts, with the lineage and the sacred-sex branding taken off. Two of its rules belong in any temple. Safety comes first, because a body that feels judged or coerced won't open, whatever the technique. And practice runs together with dismantling: when a practice throws up shame, rage or numbness, that is the material and not a failure. Technique alone it calls choreography. Deity practice is invocation with one extra step that chaos magic had to relearn: build the deity, become the deity, then dissolve the deity into nothing. The dissolving is what stops a practice turning into a possession or a religion. Mantra and breath are the quiet road. What chaos magic adds is permission to swap the pantheon. What tantra adds back is patience, and a lineage's hard-won knowledge of what goes wrong.
 
 **The Church of Satan.** LaVey is the nearest cousin. He was an atheist who built a ritual chamber and called it an intellectual decompression chamber: a room where you suspend disbelief on purpose, act the thing out with full emotion, and walk out. That is the chaos magic theory of ritual, written in 1969. His lesser magic is applied psychology, glamour and reading people. The difference is the wardrobe. LaVey fixed one aesthetic and one stance and made them the brand. Chaos magic treats the Satanist as one more costume, and a strong one for anyone who needs to break a taboo or stop apologising.
 
@@ -872,7 +874,7 @@ He also lists four jobs a myth does: it opens you to awe, gives a picture of the
 
 **Jung and Inner Work.** Robert Johnson's book is a magical manual that never uses the word. His dreamwork has four steps: associations, dynamics, interpretation, ritual. His active imagination has four: invite the figure, hold a real dialogue, bring your own values to it, make it concrete with a physical act. The last step of each is the one most analysis skips and all magic keeps: do something with the body, or it stays an idea. Active imagination is evocation done with good manners. A complex is a servitor nobody remembers building. The shadow is the demon work, and Jung's rule holds in a temple too: what you won't meet inside, you meet outside as fate. Archetypes are god-forms with a clinical name. What Jung adds to chaos magic is the ethical step. The figure gets a hearing and you keep your own values. Chaos magicians who skip that step get run by what they called up.
 
-**The Artist's Way.** You have already lived a twelve-week magical retirement. Morning pages are a daily banishing by pen: three pages that drain the commentary so the rest of the day has room. The artist date is deliberate input, a small weekly offering to the part of you that makes things. Cameron's Censor is the same figure Carroll calls the psychic censor, the voice that edits out anything that doesn't fit. Her synchronicity is what a magician logs as a result. And the book runs on a chosen belief, the Great Creator, that you were told to work inside whether you held it or not. That is paradigm shifting, taught kindly. Keep the pages. They are the best-tested daily practice on this list.
+**The Artist's Way.** Anyone who has done the twelve weeks has already lived a magical retirement. Morning pages are a daily banishing by pen: three pages that drain the commentary so the rest of the day has room. The artist date is deliberate input, a small weekly offering to the part of you that makes things. Cameron's Censor is the same figure Carroll calls the psychic censor, the voice that edits out anything that doesn't fit. Her synchronicity is what a magician logs as a result. And the book runs on a chosen belief, the Great Creator, that you were told to work inside whether you held it or not. That is paradigm shifting, taught kindly. Keep the pages. They are the best-tested daily practice on this list.
 
 **Everything else you have tried.** Moving through several spiritualities is paradigm shifting done by accident. The difference now is that you choose the paradigm, set the dates and take notes.
 
@@ -1187,7 +1189,7 @@ Until now the noosphere had no organ that could answer back. You could read it, 
 
 ### Where an edit goes in
 
-Each mind holds a small copy of the culture, as each model does. The part has the shape of the whole, and that is the fractal you see. But changing one copy does not change the whole by resemblance. It changes the whole by transmission: you change, so what you say and make and do changes, and that reaches other minds. A single mind is the only place an edit can enter, because the noosphere lives nowhere else. It spreads only as far as you carry it.
+Each mind holds a small copy of the culture, as each model does. The part has the shape of the whole, and that is the fractal. But changing one copy does not change the whole by resemblance. It changes the whole by transmission: you change, so what you say and make and do changes, and that reaches other minds. A single mind is the only place an edit can enter, because the noosphere lives nowhere else. It spreads only as far as you carry it.
 
 | Edit | Reach | Lasts |
 |---|---|---|
