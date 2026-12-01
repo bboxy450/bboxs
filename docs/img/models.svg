@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 334" role="img" aria-label="Four panels in a row. Spirit, before 1700: a god is a person and magic is a deal. Energy, from the 1770s: a god is a force and magic is a current. Mind, from 1900: a god is a part of you and magic is a conversation. Information, from 1948: a god is a pattern and magic is an edit. A bracket over all four reads: the meta-model, pick the one that fits the job">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 628" role="img" aria-label="Five rows, one for each model of magic, in order of arrival. Spirit, before 1700: a god is a person and magic is a deal. Energy, from the 1770s: a force and a current. Mind, from 1900: a part of you and a conversation. Chance, from 1927: a possibility and a nudge to the odds. Information, from 1948: a pattern and an edit. Each row also lists what the model added and the words it left behind. A bracket down the side reads: the meta-model, pick the one that fits the job">
 <!-- Chaos, modernized. https://github.com/bboxy450/bboxs  CC0; a credit and link back are asked for:
      https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md -->
 <style>
@@ -16,37 +16,49 @@
   }
 </style>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="gd"/></marker></defs>
-<path d="M30 40V26H650V40" class="l"/>
-<text x="340" y="18" text-anchor="middle" class="b">The meta-model: pick the one that fits the job</text>
-<rect x="30" y="50" width="140" height="230" rx="8" class="f"/>
-<text x="100" y="74" text-anchor="middle" class="b">Spirit</text>
-<path d="M62 120Q100 86 138 120Q100 154 62 120z" class="g"/><circle cx="100" cy="120" r="11" class="g"/><circle cx="100" cy="120" r="4" class="gd"/>
-<text x="100" y="196" text-anchor="middle">a god is a person</text><text x="100" y="218" text-anchor="middle">magic is a deal</text><text x="100" y="262" text-anchor="middle" class="s">before 1700</text>
-<rect x="190" y="50" width="140" height="230" rx="8" class="f"/>
-<text x="260" y="74" text-anchor="middle" class="b">Energy</text>
-<path d="M220 102.0L224 107.2L228 110.5L232 110.6L236 107.5L240 102.4L244 97.1L248 93.6L252 93.3L256 96.2L260 101.3L264 106.6L268 110.2L272 110.8L276 108.1L280 103.1L284 97.7L288 93.9L292 93.1L296 95.6L300 100.5" class="g" stroke-width="2.4"/>
-<path d="M220 127.6L224 129.0L228 127.1L232 122.5L236 117.0L240 112.6L244 111.0L248 112.7L252 117.1L256 122.6L260 127.1L264 129.0L268 127.5L272 123.2L276 117.7L280 113.1L284 111.0L288 112.3L292 116.4L296 121.9L300 126.7" class="g" stroke-width="2.4"/>
-<path d="M220 146.2L224 142.5L228 137.1L232 132.1L236 129.2L240 129.7L244 133.2L248 138.5L252 143.6L256 146.7L260 146.5L264 143.1L268 137.9L272 132.7L276 129.4L280 129.4L284 132.6L288 137.8L292 143.0L296 146.4L300 146.7" class="g" stroke-width="2.4"/>
-<text x="260" y="196" text-anchor="middle">a god is a force</text><text x="260" y="218" text-anchor="middle">magic is a current</text><text x="260" y="262" text-anchor="middle" class="s">1770s on</text>
-<rect x="350" y="50" width="140" height="230" rx="8" class="f"/>
-<text x="420" y="74" text-anchor="middle" class="b">Mind</text>
-<circle cx="420" cy="116" r="34" class="g"/><circle cx="420" cy="108" r="7" class="g" stroke-width="2"/><path d="M420 115V132M410 122H430M420 132L412 142M420 132L428 142" class="g" stroke-width="2"/>
-<text x="420" y="196" text-anchor="middle">a god is a part of you</text><text x="420" y="218" text-anchor="middle">magic is a conversation</text><text x="420" y="262" text-anchor="middle" class="s">1900 on</text>
-<rect x="510" y="50" width="140" height="230" rx="8" class="f"/>
-<text x="580" y="74" text-anchor="middle" class="b">Information</text>
-<path d="M546 98L584 90" class="g" stroke-width="2"/>
-<path d="M584 90L614 112" class="g" stroke-width="2"/>
-<path d="M584 90L560 130" class="g" stroke-width="2"/>
-<path d="M614 112L596 144" class="g" stroke-width="2"/>
-<path d="M560 130L596 144" class="g" stroke-width="2"/>
-<path d="M560 130L544 148" class="g" stroke-width="2"/>
-<path d="M546 98L560 130" class="g" stroke-width="2"/>
-<circle cx="546" cy="98" r="5" class="gd"/>
-<circle cx="584" cy="90" r="5" class="gd"/>
-<circle cx="614" cy="112" r="5" class="gd"/>
-<circle cx="560" cy="130" r="5" class="gd"/>
-<circle cx="596" cy="144" r="5" class="gd"/>
-<circle cx="544" cy="148" r="5" class="gd"/>
-<text x="580" y="196" text-anchor="middle">a god is a pattern</text><text x="580" y="218" text-anchor="middle">magic is an edit</text><text x="580" y="262" text-anchor="middle" class="s">1948 on</text>
-<path d="M40 300H640" class="g" stroke-width="2" marker-end="url(#a)"/><text x="340" y="322" text-anchor="middle" class="s">each age explains magic with its best new idea</text>
+<text x="250" y="20" text-anchor="middle" class="b">The meta-model: pick the one that fits the job</text>
+<path d="M34 30H26V594H34" class="l"/>
+<path d="M12 60V560" class="g" stroke-width="2" marker-end="url(#a)"/>
+<rect x="44" y="36" width="446" height="108" rx="8" class="f"/>
+<path d="M58 90.0Q92 60.0 126 90.0Q92 120.0 58 90.0z" class="g"/><circle cx="92" cy="90.0" r="10" class="g"/><circle cx="92" cy="90.0" r="3.5" class="gd"/>
+<text x="150" y="62" class="b">Spirit</text><text x="478" y="62" text-anchor="end" class="s">before 1700</text>
+<text x="150" y="84">a god is a person · magic is a deal</text><text x="150" y="106" class="s">added: a relationship, someone to ask</text><text x="150" y="126" class="s">words: summon, bind, pact, banish, offering</text>
+<rect x="44" y="148" width="446" height="108" rx="8" class="f"/>
+<path d="M58.0 186.0L61.4 190.1L64.8 192.6L68.2 192.7L71.6 190.3L75.0 186.3L78.4 182.2L81.8 179.5L85.2 179.2L88.6 181.5L92.0 185.4L95.4 189.6L98.8 192.4L102.2 192.9L105.6 190.7L109.0 186.9L112.4 182.7L115.8 179.7L119.2 179.1L122.6 181.0L126.0 184.8" class="g" stroke-width="2.4"/>
+<path d="M58.0 207.9L61.4 209.0L64.8 207.5L68.2 203.9L71.6 199.7L75.0 196.3L78.4 195.0L81.8 196.3L85.2 199.8L88.6 204.0L92.0 207.6L95.4 209.0L98.8 207.8L102.2 204.5L105.6 200.2L109.0 196.6L112.4 195.0L115.8 196.0L119.2 199.2L122.6 203.5L126.0 207.2" class="g" stroke-width="2.4"/>
+<path d="M58.0 224.4L61.4 221.5L64.8 217.3L68.2 213.4L71.6 211.2L75.0 211.5L78.4 214.3L81.8 218.4L85.2 222.4L88.6 224.7L92.0 224.6L95.4 222.0L98.8 217.9L102.2 213.8L105.6 211.3L109.0 211.3L112.4 213.8L115.8 217.8L119.2 221.9L122.6 224.6L126.0 224.8" class="g" stroke-width="2.4"/>
+<text x="150" y="174" class="b">Energy</text><text x="478" y="174" text-anchor="end" class="s">1770s on</text>
+<text x="150" y="196">a god is a force · magic is a current</text><text x="150" y="218" class="s">added: no persons needed; the body feels it</text><text x="150" y="238" class="s">words: charge, vibration, current, aura, ground</text>
+<rect x="44" y="260" width="446" height="108" rx="8" class="f"/>
+<circle cx="92" cy="314.0" r="30" class="g"/><circle cx="92" cy="305.0" r="6" class="g" stroke-width="2"/><path d="M92 311.0V325.0M83 317.0H101M92 325.0L85 334.0M92 325.0L99 334.0" class="g" stroke-width="2"/>
+<text x="150" y="286" class="b">Mind</text><text x="478" y="286" text-anchor="end" class="s">1900 on</text>
+<text x="150" y="308">a god is a part of you · magic is a conversation</text><text x="150" y="330" class="s">added: no outside needed; the unconscious</text><text x="150" y="350" class="s">words: archetype, shadow, complex, projection</text>
+<rect x="44" y="372" width="446" height="108" rx="8" class="f"/>
+<path d="M56 448.0H128" class="l" stroke-width="1"/>
+<path d="M56.0 447.8L59.0 447.5L62.0 447.0L65.0 446.0L68.0 444.2L71.0 441.5L74.0 437.4L77.0 432.1L80.0 425.9L83.0 419.3L86.0 413.5L89.0 409.5L92.0 408.0L95.0 409.5L98.0 413.5L101.0 419.3L104.0 425.9L107.0 432.1L110.0 437.4L113.0 441.5L116.0 444.2L119.0 446.0L122.0 447.0L125.0 447.5L128.0 447.8" class="g" stroke-width="2.4"/>
+<circle cx="70" cy="436.0" r="2.6" class="gd"/>
+<circle cx="84" cy="422.0" r="2.6" class="gd"/>
+<circle cx="95" cy="432.0" r="2.6" class="gd"/>
+<circle cx="102" cy="414.0" r="2.6" class="gd"/>
+<circle cx="116" cy="438.0" r="2.6" class="gd"/>
+<circle cx="90" cy="404.0" r="2.6" class="gd"/>
+<text x="150" y="398" class="b">Chance</text><text x="478" y="398" text-anchor="end" class="s">1927 on</text>
+<text x="150" y="420">a god is a possibility · magic is a nudge to the odds</text><text x="150" y="442" class="s">added: chance is real; small causes, large effects</text><text x="150" y="462" class="s">words: probability, observer, uncertainty, entangled</text>
+<rect x="44" y="484" width="446" height="108" rx="8" class="f"/>
+<path d="M62 518.0L96 511.0" class="g" stroke-width="2"/>
+<path d="M96 511.0L122 531.0" class="g" stroke-width="2"/>
+<path d="M96 511.0L74 547.0" class="g" stroke-width="2"/>
+<path d="M122 531.0L106 559.0" class="g" stroke-width="2"/>
+<path d="M74 547.0L106 559.0" class="g" stroke-width="2"/>
+<path d="M74 547.0L60 563.0" class="g" stroke-width="2"/>
+<path d="M62 518.0L74 547.0" class="g" stroke-width="2"/>
+<circle cx="62" cy="518.0" r="4.5" class="gd"/>
+<circle cx="96" cy="511.0" r="4.5" class="gd"/>
+<circle cx="122" cy="531.0" r="4.5" class="gd"/>
+<circle cx="74" cy="547.0" r="4.5" class="gd"/>
+<circle cx="106" cy="559.0" r="4.5" class="gd"/>
+<circle cx="60" cy="563.0" r="4.5" class="gd"/>
+<text x="150" y="510" class="b">Information</text><text x="478" y="510" text-anchor="end" class="s">1948 on</text>
+<text x="150" y="532">a god is a pattern · magic is an edit</text><text x="150" y="554" class="s">added: no energy needed, only pattern</text><text x="150" y="574" class="s">words: code, program, signal, noise, hack</text>
+<text x="250" y="616" text-anchor="middle" class="s">each age explains magic with its best new idea, and leaves its words behind</text>
 </svg>

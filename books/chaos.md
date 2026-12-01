@@ -33,6 +33,7 @@ mindmap
       Spirit
       Energy
       Mind
+      Chance
       Information
     Stories
       Belief
@@ -121,11 +122,26 @@ It is the same ground Thelema stands on. "There is no law beyond Do what thou wi
 
 The slogan is a map too. Treat it as you would any other: use it when a belief has you cornered, and put it down when it starts sounding like an excuse.
 
+### Any belief will do, if it moves you
+
+A belief does not have to be old, or true, or anyone else's. It has to hold your feeling for the length of the working. Phil Hine's example is a friend facing a computing exam who could not think of a god for programmers. He invoked Mr Spock: learned everything about him, went about saying Spock's lines until he was thoroughly Spockified, and got an A. Hine has worked with Lovecraft's monsters and with Narnia on the same footing as the Qabalah.
+
+Two rules come with it. Inside the rite, behave as if it is real, whatever you think outside. And give yourself a reason it could work. Hine calls this a belief buffer: any account, scientific or silly, that lets you act with full confidence. The reason does not have to be right. It has to let you commit.
+
 ### What follows in practice
 
-- **Technique carries the effect.** Strip any ritual from any tradition and you find the same parts: a statement of intent, an altered state, a symbol, a release. The costume is optional. It is also useful, because the body believes costume.
-- **Gnosis is the engine.** Carroll's word for a moment of single-pointed mind in which the usual commentary stops. Whatever you put in front of yourself at that moment goes in deep.
-- **Results are the test.** Write down what you did and what happened. Keep the misses.
+Hine gives chaos magic six working principles. They are the best short statement of the discipline.
+
+| Principle | In plain words | Where it is on this page |
+|---|---|---|
+| No dogma | You may change your mind, contradict yourself, and be wrong | Paradigm week |
+| Experience first | Don't take anyone's word. Try it and see | The log |
+| Technical excellence | Free does not mean sloppy. Practise until it works | The banishing by heart; the first month |
+| Deconditioning | Loosen the beliefs you did not choose, about yourself above all | The myth sheet; grounding an assessment |
+| Diverse approaches | Take tools from anywhere: religion, fiction, science, television | Every bridge on this page |
+| Gnosis | Learn to enter altered states at will, by stillness or by overload | The two roads |
+
+Under all six: strip any ritual and you find the same parts. A statement of intent, an altered state, a symbol, a release. The costume is optional. It is also useful, because the body believes costume.
 
 ## Where it comes from
 
@@ -148,22 +164,23 @@ timeline
 
 Two Englishmen, Peter Carroll and Ray Sherwin, put it together in 1978. They kept Crowley's techniques, threw out his religion, and took their method from the artist Austin Osman Spare, who had been drawing wishes into sigils since before 1913. Phil Hine wrote the clearest manuals in the 1990s.
 
-### Four models, one practice
+### Five models, one practice
 
-People have explained magic four ways, one after another. Each explanation borrowed the best new idea of its day. The practices changed far less than the explanations did.
+People have explained magic five ways, one after another. Each explanation borrowed the best new idea of its day. The practices changed far less than the explanations did.
 
-![Four panels: spirit, energy, mind and information. Each says what a god is and what magic is under that model, with the date it arrived. A bracket over all four reads: pick the one that fits the job](img/models.svg)
+![Five rows: spirit, energy, mind, chance and information. Each says what a god is and what magic is under that model, what the model added, the words it left behind, and the date it arrived. A bracket down the side reads: pick the one that fits the job](img/models.svg)
 
 ```mermaid
 timeline
   Before 1700 : Spirit : Gods, angels and demons are persons : Magic is a deal with them
   1770s on : Energy : Mesmer's magnetism, then od, vril, prana, orgone : Magic is a current you raise and aim
   1900 on : Mind : Freud, Jung, Crowley in 1904, Spare : Magic is a way of talking to the unconscious
+  1927 on : Chance : Quantum theory, then chaos theory in the 1960s : Magic is a nudge to the odds
   1948 on : Information : Shannon and Wiener, then cybermagic in 1987 : Magic is an edit to the code
-  1978 on : Meta-model : Chaos magic : All four are hats
+  1978 on : Meta-model : Chaos magic : All five are hats
 ```
 
-Why this order. A social animal's first guess about anything that moves is that somebody is doing it, so the spirit model is the default of the human brain, and it is tens of thousands of years old. When electricity and magnetism arrived, invisible forces that act at a distance became respectable, and magic was redescribed as one of them. That is when "energy" and "vibrations" entered the vocabulary. When the unconscious was mapped, the spirits moved indoors. When machines began to carry messages and run programs, the world started to look like code. The explanation follows the newest machine:
+Why this order. A social animal's first guess about anything that moves is that somebody is doing it, so the spirit model is the default of the human brain, and it is tens of thousands of years old. When electricity and magnetism arrived, invisible forces that act at a distance became respectable, and magic was redescribed as one of them. That is when "energy" and "vibrations" entered the vocabulary. When the unconscious was mapped, the spirits moved indoors. When physics found that chance is built into the world, and then that a small push can end in a large change, magic was redescribed as working on the odds. When machines began to carry messages and run programs, the world started to look like code. The explanation follows the newest machine:
 
 ```mermaid
 timeline
@@ -171,23 +188,39 @@ timeline
   1770s : Magnetism and electricity : Unseen forces, fluids, currents
   1800s : Steam : Pressure, drives, release
   1900s : Radio : Vibrations, frequencies, tuning in
+  1920s : The atom : Probability, the observer, uncertainty
   1950s : The computer : Programs, codes, reality hacking
   Now : Networks and language models : Patterns that run on many minds
 ```
 
 No model is the true one. That is the map and the territory again. Each sees something the others miss, and each fails in its own way.
 
-| | Spirit | Energy | Mind | Information |
-|---|---|---|---|---|
-| A god is | A person out there | A kind of force | A part of you | A pattern that runs on minds |
-| A banishing | Tells them to leave | Clears and grounds the charge | Resets attention | Clears the state |
-| A sigil is | A signature, a letter to someone | A charged object | A command slipped past the censor | A compressed instruction |
-| Three cards are | A message | A reading of the current | A mirror | A random sample your pattern-matcher completes |
-| Best at | Devotion, awe, a relationship that lasts | Body work, sex, breath | Shadow, dreams, insight | Design, testing, sigils |
-| Goes wrong as | Obsession. "The spirit told me to" | Fake physics. Chasing sensations | "Only in your head." Endless self-analysis | Tech talk taken as truth |
-| You know it from | Grimoires. Aiwass as a separate being | Tantra, kundalini | Jung, Johnson, Cameron, LaVey | Flores. This page's hashes and graphs |
+| | Spirit | Energy | Mind | Chance | Information |
+|---|---|---|---|---|---|
+| A god is | A person out there | A kind of force | A part of you | A possibility | A pattern that runs on minds |
+| A banishing | Tells them to leave | Clears and grounds the charge | Resets attention | Resets the dice | Clears the state |
+| A sigil is | A signature, a letter to someone | A charged object | A command slipped past the censor | A weight on one outcome | A compressed instruction |
+| Three cards are | A message | A reading of the current | A mirror | A fair draw | A random sample your pattern-matcher completes |
+| Best at | Devotion, awe, a relationship that lasts | Body work, sex, breath | Shadow, dreams, insight | Choosing what to aim at | Design, testing, sigils |
+| Goes wrong as | Obsession. "The spirit told me to" | Fake physics. Chasing sensations | "Only in your head." Endless self-analysis | "Quantum" as a magic word | Tech talk taken as truth |
+| You know it from | Grimoires. Aiwass as a separate being | Tantra, kundalini | Jung, Johnson, Cameron, LaVey | Carroll's later books. Any talk of odds | Flores. This page's hashes and graphs |
 
-Two things to notice. Crowley held two of these at once: in 1904 he wrote that spirits are portions of the brain, and he insisted to the end that Aiwass was a separate being. And this page is written mostly in the last two columns. That is a choice of hat, the one an engineer reaches for first. Wear the others on purpose now and then. A week of the spirit model, with a named god you actually talk to, will show you what the tidy columns leave out.
+### What quantum theory added
+
+It added three ideas and a vocabulary. Chance is real and not only ignorance: some outcomes are undecided until they happen. The observer is part of the experiment, since measuring a thing changes what can be said about it. And things that have interacted stay linked in ways that distance doesn't break. Chaos theory, forty years later, added a fourth: in a tangled system a small cause can end in a large effect. The movement took its name in those years.
+
+| It gave magic | The word | What a magician does with it |
+|---|---|---|
+| Real chance | Probability | Aims where the outcome is still open, and thinks in odds |
+| The observer | Measurement, collapse | Treats attention as an act |
+| Linkage | Entanglement, non-local | An old idea, sympathy between things once joined, in new clothes |
+| Small cause, large effect | The butterfly effect | Looks for the small push at the right moment |
+
+The honest part. The physics is about very small things, and none of it says that wanting something shifts the odds of it. As physics, "quantum" explains nothing about a sigil. As a model it is the soberest of the five, because it tells you where not to waste a working. A sigil for a job you have applied for is aimed at an open outcome. A sigil for a lottery win is aimed at odds no nudge will move. Phil Hine folds this model into the last one and calls the pair cybernetic: the universe runs on chance, and a storm in the brain makes a small change that grows.
+
+Hine adds three working notes on the models. The spirit model is the oldest and explains the most. The mind model is the one to use with a sceptic. And when you find yourself defending a model more than changing it, it is time to take it off.
+
+Two more things to notice. Crowley held two of these at once: in 1904 he wrote that spirits are portions of the brain, and he insisted to the end that Aiwass was a separate being. And this page is written mostly in the mind and information columns. That is a choice of hat, the one an engineer reaches for first. Wear the others on purpose now and then. A week of the spirit model, with a named god you actually talk to, will show you what the tidy columns leave out.
 
 ### Stories inside stories
 
@@ -803,6 +836,19 @@ pie title A day, in minutes
 
 The pages and the log are different instruments. The pages are a drain: write them, don't reread them. The log is a lab notebook: short, dated and reread every week.
 
+### Small exercises for any day
+
+These are Phil Hine's, restated. Each loosens a belief by a small act.
+
+| Exercise | What you do |
+|---|---|
+| Be wrong | Make a confident claim, let someone knock it down, and admit it at once and fully |
+| Read across | Read a hobby magazine you have no interest in. Then read two that hate each other, back to back |
+| Hold two | Take two beliefs that exclude each other and hold both for a day |
+| Everyone is a Buddha | Treat every person you meet as enlightened and waiting for you to catch up. Start with the ones you avoid |
+| Hear the fool | Take the author you think is rubbish and read them without your inner heckler |
+| Three explanations | For anything odd that happens: one magical, one material, one silly |
+
 ### The first week
 
 One new thing a day, on top of the daily pieces.
@@ -870,6 +916,10 @@ what I did:
 what I noticed: 
 check date:     2027-01-06
 result:         (leave empty until the check date)
+three explanations, once there is a result:
+  in the model I used: 
+  strictly material:   
+  plainly silly:       
 ```
 
 ### Sigil log and sealed intents
@@ -1140,11 +1190,12 @@ He also lists four jobs a myth does: it opens you to awe, gives a picture of the
 
 ## Where it goes wrong
 
-- **The one who sees through everything.** The chaos magician's own trap. "All belief is a tool" hardens into a belief, and into a pose of being above the people who merely believe. When you notice the pose, go and believe something for a week.
+- **The one who sees through everything.** The chaos magician's own trap. "All belief is a tool" hardens into a belief, and into a pose of being above the people who merely believe. Hine calls the late stage magus-itis, and gives the symptom: you catch yourself calling other people the herd. The Book of the Law does exactly that at II:25. When you notice the pose, go and believe something for a week.
+- **Changing your mind and nothing else.** Accepting a new belief in your head is easy. Hine's point is that deconditioning only counts when you act from the new position and take what it stirs up. A belief you pulled down grows back, often in another shape.
 - **Results as the whole point.** The sorcerer of chapter 27 gets every power and is still only himself. Results tell you the technique works. They don't tell you what is worth doing.
 - **Asking again.** Drawing until the cards agree with you turns an oracle into a mirror. One question, one draw, and live with it until the date.
 - **The pattern that fits everything.** A mind raised on graphs finds a graph in anything, and a fractal can be laid over any data at all. That it fits tells you nothing. Ask what the pattern predicts, write the prediction down, and check it.
-- **The diary that only records hits.** Coincidence is plentiful and memory edits in your favour. Write the prediction before the outcome.
+- **The diary that only records hits.** Coincidence is plentiful and memory edits in your favour. Write the prediction before the outcome. Hine's fix for the other half: give every result, failures included, three explanations. One in the terms of the system you used, one strictly material, one plainly silly.
 - **Never staying anywhere.** Swapping systems every fortnight feels like freedom and builds nothing. Depth needs a year in one place now and then.
 - **The map for the territory.** A page of charts this tidy is easy to mistake for the thing. It is a description of a practice, and the practice is elsewhere.
 - **Templates in place of practice.** A full set of files is satisfying to an engineer and proves nothing. One banishing done beats ten specs written.
@@ -1222,7 +1273,7 @@ This page was drafted by one. Check it the way you would check anything it tells
 - Frater U∴D∴, *Models of Magic*. The essay that set out the spirit, energy, psychological and information models.
 - *The Last Podcast on the Left*, episodes 230 and 231, on chaos magic. Rough, funny and a fair first map: fractals, hats, and the map that is not the territory.
 - Ray Sherwin, *The Book of Results*. Sigils, plainly.
-- Phil Hine, *Condensed Chaos* and *Prime Chaos*. Start here.
+- Phil Hine, *Condensed Chaos* and *Prime Chaos*. Start here. The first, shorter version of *Condensed Chaos*, from 1992, is [free to read](http://www.textfiles.com/occult/ERIS/cc.txt).
 - Aleister Crowley, *The Book of Thoth*; Lon Milo DuQuette, *Understanding Aleister Crowley's Thoth Tarot*. The deck, from its maker and from its best explainer.
 - *The I Ching or Book of Changes*, Wilhelm and Baynes. The standard English text.
 - Grant Morrison, *The Invisibles* and *Supergods*; and his talk and essay "Pop Magic!". The hypersigil, from the person who named it.
