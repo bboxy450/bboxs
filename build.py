@@ -372,8 +372,12 @@ def build_chaos():
     """The practice page: prose, tables, charts and two small tools."""
     lines = (SRC / 'chaos.md').read_text(encoding='utf-8').split('\n')
     cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
-    jump = '<nav class="jump">' + ''.join(
-        f'<a href="#{slug(l[3:])}">{html.escape(l[3:])}</a>' for l in lines if l.startswith('## ')) + '</nav>'
+    heads, fenced = [], False
+    for l in lines:
+        fenced ^= l.startswith('```')
+        if not fenced and l.startswith('## '):
+            heads.append(l[3:])
+    jump = '<nav class="jump">' + ''.join(f'<a href="#{slug(h)}">{html.escape(h)}</a>' for h in heads) + '</nav>'
     main = (f'<header class="book"><h1>{html.escape(lines[0][2:])}</h1>\n{prose(lines[1:cut], "chaos")}\n{jump}</header>\n'
             f'<div class="about notes">\n{prose(lines[cut:], "chaos")}\n</div>')
     for mark, tool in (('{{sigil}}', SIGIL), ('{{oracle}}', ORACLE)):

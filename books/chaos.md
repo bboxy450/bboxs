@@ -1,8 +1,8 @@
 # Chaos
 
-*Chaos magic as a working practice, for people who arrive with a toolkit already: Thelema, tantra, LaVey, ontological coaching, Jung, Campbell, Lanoff, The Artist's Way.*
+*Chaos magic as a working practice.*
 
-Chaos magic says one thing the older systems only hint at: belief is a tool. You pick one up, use it at full strength, and put it down. What counts is whether the working did anything. If you have worked in any of those traditions, you have done most of this already under other names. This page shows where the joins are, gives the procedures as steps and tables, and ends with templates to copy into your own files.
+Chaos magic has one idea: belief is a tool. You pick one up, use it at full strength, and put it down. What counts is whether the working did anything. This page gives the idea, where it came from, and then the practice as steps, tables and charts. It ends with templates to copy into your own files.
 
 ## The map
 
@@ -51,20 +51,19 @@ mindmap
       Graph
       Tree
       Fractal
-    Sources
-      Thelema
-      Tantra
-      LaVey
-      Flores
-      Jung
-      Campbell
-      Lanoff
-      Cameron
+    Month
+      Daily stack
+      First week
+      Templates
 ```
+
+## Belief is a tool
+
+That sentence is the whole of it. A sigil applies it to a single wish. A paradigm week applies it to a story. An invocation applies it to a god. Two older sayings carry the same idea: the first says why it holds, the second says what follows.
 
 ### The map is not the territory
 
-Korzybski's sentence, from 1931, is the rule under every other rule on this page. Belief as a tool, myth as a tool, nothing is true: each is this one line applied.
+Korzybski's sentence, from 1931, is the reason belief can be a tool. A belief is a map. A map is something you use, and you can own more than one.
 
 ![On the left the territory, an irregular landscape. On the right the map, the same shape reduced to a few straight edges on a grid. An arrow from territory to map says leave things out. An arrow back says act, then look again](img/map.svg)
 
@@ -94,16 +93,17 @@ The territory is where the work is done: the breath, the body, the card in your 
 
 ### Nothing is true, everything is permitted
 
-The second rule follows from the first. If no map is the territory, no map is the last word. And if no map is the last word, none of them can forbid you anything.
+The chaos motto is the same idea said in two halves. Nothing is true: no map is the last word. Everything is permitted: so none of them can forbid you anything, and the choice of map is yours.
 
 ```mermaid
 flowchart TD
-  A[The map is not the territory] --> B[Nothing is true]
+  Z[Belief is a tool] --> A[The map is not the territory]
+  A --> B[Nothing is true]
   B --> C[Everything is permitted]
   C --> D[So you choose]
   D --> E[And you answer for it]
   E --> F[Results are the test]
-  F --> A
+  F --> Z
 ```
 
 The line is pinned on Hassan-i Sabbah, the eleventh-century master of Alamut, as his last words. There is no evidence he said it. It reached print through Nietzsche, then through a 1938 novel about Alamut, then through William Burroughs, and Carroll took it as the motto of chaos magic. Its pedigree is a story, which suits it.
@@ -120,6 +120,33 @@ The second half is the heavier one. Dostoevsky put it in a character's mouth as 
 It is the same ground Thelema stands on. "There is no law beyond Do what thou wilt" (III:60) removes the outside lawgiver and leaves you with the harder question of what your will is. Permitted is not the same as willed. Most of what is permitted is not yours to do.
 
 The slogan is a map too. Treat it as you would any other: use it when a belief has you cornered, and put it down when it starts sounding like an excuse.
+
+### What follows in practice
+
+- **Technique carries the effect.** Strip any ritual from any tradition and you find the same parts: a statement of intent, an altered state, a symbol, a release. The costume is optional. It is also useful, because the body believes costume.
+- **Gnosis is the engine.** Carroll's word for a moment of single-pointed mind in which the usual commentary stops. Whatever you put in front of yourself at that moment goes in deep.
+- **Results are the test.** Write down what you did and what happened. Keep the misses.
+
+## Where it comes from
+
+```mermaid
+timeline
+  1904 : The Book of the Law
+  1909 : Crowley, Liber O
+  1913 : Spare, The Book of Pleasure : Crowley, The Book of Lies
+  1949 : Campbell, The Hero with a Thousand Faces
+```
+
+```mermaid
+timeline
+  1969 : LaVey, The Satanic Bible
+  1978 : Carroll, Liber Null : Sherwin, The Book of Results
+  1986 : Flores and Winograd : Johnson, Inner Work
+  1992 : Cameron, The Artist's Way : Carroll, Liber Kaos
+  1995 : Hine, Condensed Chaos
+```
+
+Two Englishmen, Peter Carroll and Ray Sherwin, put it together in 1978. They kept Crowley's techniques, threw out his religion, and took their method from the artist Austin Osman Spare, who had been drawing wishes into sigils since before 1913. Phil Hine wrote the clearest manuals in the 1990s.
 
 ### Four models, one practice
 
@@ -231,35 +258,7 @@ That is the I Ching as a binary tree: one, two, four, eight. Three more doubling
 
 The Thoth courts are four elements squared. The small cards are the ten spheres of the Tree repeated in four worlds, 4 × 10 = 40. Cards two to ten are also the zodiac cut finer, 12 signs × 3 = 36. And the tradition says every sphere holds a whole Tree, which is the definition of a fractal given four centuries before the word.
 
-## What it is
-
-```mermaid
-timeline
-  1904 : The Book of the Law
-  1909 : Crowley, Liber O
-  1913 : Spare, The Book of Pleasure : Crowley, The Book of Lies
-  1949 : Campbell, The Hero with a Thousand Faces
-```
-
-```mermaid
-timeline
-  1969 : LaVey, The Satanic Bible
-  1978 : Carroll, Liber Null : Sherwin, The Book of Results
-  1986 : Flores and Winograd : Johnson, Inner Work
-  1992 : Cameron, The Artist's Way : Carroll, Liber Kaos
-  1995 : Hine, Condensed Chaos
-```
-
-Two Englishmen, Peter Carroll and Ray Sherwin, put it together in 1978. They kept Crowley's techniques, threw out his religion, and took their method from the artist Austin Osman Spare, who had been drawing wishes into sigils since before 1913. Phil Hine wrote the clearest manuals in the 1990s.
-
-The whole position fits in four lines.
-
-- **Belief is a tool.** A god, a model of the mind, a politics: each is an instrument that produces certain states and certain results while you hold it. Choose by what you need done.
-- **Technique carries the effect.** Strip any ritual from any tradition and you find the same parts: a statement of intent, an altered state, a symbol, a release. The costume is optional. It is also useful, because the body believes costume.
-- **Gnosis is the engine.** Carroll's word for a moment of single-pointed mind in which the usual commentary stops. Whatever you put in front of yourself at that moment goes in deep.
-- **Results are the test.** Write down what you did and what happened. Keep the misses.
-
-The slogan is "Nothing is true, everything is permitted." It has its own passage above.
+## The kit
 
 Every working, in any tradition, runs the same loop:
 
@@ -274,8 +273,6 @@ flowchart LR
   G --> H[Review]
   H --> A
 ```
-
-## The kit
 
 | Tool | What you do | What it is for |
 |---|---|---|
@@ -294,9 +291,9 @@ Carroll also sorts magic into eight colours by purpose. It is a filing system. U
 
 ### C.H.A.O.S.
 
-The technique is easy to learn. What decides if it works is the person using it. The tradition spells the word out as five qualities.
+The technique is easy to learn. What decides if it works is the person using it. Phil Hine spells the word out as five qualities.
 
-![A five-pointed star with one letter of the word chaos at each point: confidence, honour, attentiveness, organisation and sympathy](img/chaos.svg)
+![A five-pointed star with one letter of the word chaos at each point: confidence, honour, attentiveness, organisation and sensitivity](img/chaos.svg)
 
 | | Quality | What it asks | Where you train it here |
 |---|---|---|---|
@@ -304,7 +301,7 @@ The technique is easy to learn. What decides if it works is the person using it.
 | H | Honour | Your word binds you. If you say you will be there, be there | The statement of intent, and every promise in the week |
 | A | Attentiveness | Notice what is happening, in you and round you, and write it down | The sit, the morning three, the log |
 | O | Organisation | Dates, files, follow-through. A check date that gets checked | The templates and the weekly review |
-| S | Sympathy | Feel what is in the room and in the other person. Phil Hine's own word here is sensitivity | Tantra's safety rule; reading a spread for someone else |
+| S | Sensitivity | Feel what is in the room, in your body and in the other person | Tantra's safety rule; reading a spread for someone else |
 
 Honour is the one that carries the weight. A sigil is a declaration, and a declaration is worth what the speaker's word is worth. Someone who breaks small promises all day has taught every part of themselves that their statements are noise. Flores would say the same of anyone trying to coordinate action. Keep your word in small things and your will has something to stand on.
 
@@ -780,103 +777,9 @@ The buttons use the browser's secure random source. Real cards and coins put you
 6. End with one action and a date.
 7. Log it, and come back on the date.
 
-## The first week
+## A first month
 
-Four fixed pieces every day. Mornings: morning pages, banish, sit for ten minutes, lay the three cards. Evenings: banish, mark the morning's sentence, then five lines in the log. On top of that, one new thing a day.
-
-| Day | New today | Log |
-|---|---|---|
-| 1 | Set up the files from the templates below. Learn the banishing by heart | What the banishing felt like, in three words |
-| 2 | The quiet road. Sit and count breaths from one to ten and round again. Each time you lose count, make a tally mark and restart | Number of breaks. Crowley's word, from chapter 47 |
-| 3 | Write five statements of intent. Check each against the rules. Keep the three smallest | Which rule each one first failed |
-| 4 | Make three sigils by hand. Run the same sentences through the builder and compare. Seal the intents | Sigil ids and hashes only |
-| 5 | The loud road with no sigil. Ten minutes of shaking, dancing or hard exercise, then stand still. Find the second when nobody is narrating | How long the gap lasted, by your guess |
-| 6 | Fire one sigil by the quiet road and one by a loud road. Leave the third for next week | Road, peak 0 to 5, anything odd |
-| 7 | No new practice. Read the week's log straight through and fill in the weekly review | The review |
-
-What to expect: the banishing feels like acting for three or four days and then stops feeling like acting. The breath count gets worse before it gets better, because you start noticing breaks you used to miss.
-
-## If you come from elsewhere
-
-Each paragraph is for readers who know that tradition. Skip the ones you don't.
-
-```mermaid
-flowchart LR
-  subgraph have[Where you come from]
-    T[Thelema]
-    X[Tantra]
-    V[LaVey]
-    F[Flores]
-    M[Landmark]
-    N[Lanoff]
-    C[Campbell]
-    J[Jung]
-    A[Cameron]
-  end
-  subgraph kit[The kit]
-    I[Statement of intent]
-    G[Gnosis]
-    R[The ritual room]
-    P[Paradigm shifting]
-    Y[Myth as a map]
-    E[Evocation]
-    B[Daily banishing]
-  end
-  T --> I
-  F --> I
-  T --> G
-  X --> G
-  V --> R
-  M --> P
-  N --> P
-  C --> Y
-  J --> E
-  A --> B
-```
-
-**Thelema and the O.T.O.** Crowley gave chaos magic its founding sentence in 1909: by doing certain things certain results will follow, and don't give the things objective reality. "Delivered from the lust of result" (I:44) is Spare's forgetting, written down nine years before Spare printed his. The Book of Lies trains the same muscle as paradigm shifting: chapter 39 has you hold A and not-A until something gives. The sex magick of chapter 36 is a sigil charged by the loud road. What chaos magic drops is the story: the Aeon, the prophet, the grades, the one authorised book. The real disagreement is True Will. Thelema says you have one orbit and the work is to find it. Carroll says you are a committee of selves and can add members. You don't have to settle it. Work a month under each and read the diary.
-
-**Tantra.** Tantra already treats the body as the instrument, and teaches that arousal held and not spent is a state you can steer. That is the loud road done with skill. Lanoff's Tantra Authority is the stripped version: breath, sound, movement, touch and attention as the working parts, with the lineage and the sacred-sex branding taken off. Two of its rules belong in any temple. Safety comes first, because a body that feels judged or coerced won't open, whatever the technique. And practice runs together with dismantling: when a practice throws up shame, rage or numbness, that is the material and not a failure. Technique alone it calls choreography. Deity practice is invocation with one extra step that chaos magic had to relearn: build the deity, become the deity, then dissolve the deity into nothing. The dissolving is what stops a practice turning into a possession or a religion. Mantra and breath are the quiet road. What chaos magic adds is permission to swap the pantheon. What tantra adds back is patience, and a lineage's hard-won knowledge of what goes wrong.
-
-**The Church of Satan.** LaVey is the nearest cousin. He was an atheist who built a ritual chamber and called it an intellectual decompression chamber: a room where you suspend disbelief on purpose, act the thing out with full emotion, and walk out. That is the chaos magic theory of ritual, written in 1969. His lesser magic is applied psychology, glamour and reading people. The difference is the wardrobe. LaVey fixed one aesthetic and one stance and made them the brand. Chaos magic treats the Satanist as one more costume, and a strong one for anyone who needs to break a taboo or stop apologising.
-
-**Flores and ontological coaching.** Flores says language acts: a declaration by someone with the authority to make it brings a new situation into being. A statement of intent is a declaration. A sigil is a declaration put out of reach of your own assessments. A belief is an assessment you have lived in so long that you take it for an assertion. Paradigm shifting is what the coaches call changing the observer: different observer, different possible actions, different results. Moods as predispositions to act, and the body's shapes as part of the observer, are gnosis and posture work in plain clothes. The exchange runs both ways. Coaching gives magic rigour about what was actually promised, to whom, by when. Magic gives coaching the non-verbal half: the altered state, the image, the night-time side of the mind that does not take requests in sentences.
-
-**Landmark.** "It's empty and meaningless, and it's empty and meaningless that it's empty and meaningless" is "nothing is true" delivered to a hotel ballroom. Separating what happened from the story about it is the first move of paradigm work. A possibility created by declaration is an enchantment. A racket is what a chaos magician calls a personal demon: name it, draw it, find out what it gets paid, and bargain or bind. Keep the distinctions and judge the machine. Landmark runs on enrolment, the technique delivered inside a recruitment engine with one approved vocabulary. Chaos magic's rule is the reverse: take the tool and leave the building.
-
-**A Course in Freedom.** Lanoff's book is the dismantling half of chaos magic, in 102 short chapters. Its picture: a drunken monkey sits at the back of the head and steers by myth, stories handed down by family and culture as plain truth. A religion is a mythology read literally. He separates a story's denotation, what it says happened, from its connotation, what it points at in you, and holds that all stories are incorrect, his own included. His word for beliefs is BS. His refrain is "evolve, integrate, next stage".
-
-Three of his points drop straight into the kit. Symbols release energy in the body: a flag or a logo sets off sensation before you think, and a sigil uses that on purpose. Demons are guardians: the fear you won't face is holding power and desire you could use, which is what the demon sheet is for. And pain is two myths colliding inside you, which tells you where to dig.
-
-He sorts every mythology into four buckets. They make a good menu for paradigm week.
-
-| Bucket | It says | Wear it for | It needs |
-|---|---|---|---|
-| 1 | Life is sacred as it is, horror included | Awe, acceptance | Nothing; the oldest one |
-| 2 | Good must defeat evil | Discipline, a fight you have to win | An enemy |
-| 3 | The world is fine if everyone does it our way | Belonging, working in a group | Outsiders |
-| 4 | Science has explained it, or will | Testing, the log | Certainty; it does correct itself |
-
-Chaos magic adds the return stroke. Once a myth is down, you can put a chosen one up deliberately, at full strength, with an exit date. One caution. His chapters on money and manifestation state a cosmology as fact: a thinking substance that takes the print of your images, a universe that reflects them back, cash in endless supply. By the book's own rule that is a story too. Treat it as you treat any myth here. Wear it for a set time as an enchantment paradigm and let the log say what it did.
-
-**Campbell.** A mythology is a paradigm with a plot. Campbell's claim is that the plots share a shape: leave the ordinary world, cross a threshold, meet the ordeal, come back carrying something. Every working has that shape in small.
-
-![Campbell's journey as a circle: the call at the top, down across the threshold into the unknown, the ordeal at the bottom, the boon, and the return to the ordinary world, each matched to a step of a working](img/journey.svg)
-
-| Journey | In one working | In the month |
-|---|---|---|
-| Call and departure | Statement of intent; opening banishing | Week one: files, banishing, first sigils |
-| Threshold and ordeal | Gnosis; the second with nobody narrating | Paradigm week; the demon sheet |
-| The boon | What you saw or set in motion | What the log shows worked |
-| Return | Closing banishing; the record | Day thirty: the review, and what you keep |
-
-He also lists four jobs a myth does: it opens you to awe, gives a picture of the cosmos, holds a society together, and carries a person through the stages of a life. Use that as a checklist for any belief system you try on. Which jobs is it doing for you, and which is it faking? His line that dreams are private myths and myths are public dreams joins him to the dream record. Lanoff is building on him: the book's "external placenta" is Campbell's second womb, the myth that carries a human through a long childhood. Two cautions. The single journey is a lens Campbell ground himself, and plenty of myths don't fit it. And it flatters: everyone gets to be the hero. Try the week as the helper, the threshold guardian or the monster.
-
-**Jung and Inner Work.** Robert Johnson's book is a magical manual that never uses the word. His dreamwork has four steps: associations, dynamics, interpretation, ritual. His active imagination has four: invite the figure, hold a real dialogue, bring your own values to it, make it concrete with a physical act. The last step of each is the one most analysis skips and all magic keeps: do something with the body, or it stays an idea. Active imagination is evocation done with good manners. A complex is a servitor nobody remembers building. The shadow is the demon work, and Jung's rule holds in a temple too: what you won't meet inside, you meet outside as fate. Archetypes are god-forms with a clinical name. What Jung adds to chaos magic is the ethical step. The figure gets a hearing and you keep your own values. Chaos magicians who skip that step get run by what they called up.
-
-**The Artist's Way.** Anyone who has done the twelve weeks has already lived a magical retirement. Morning pages are a daily banishing by pen: three pages that drain the commentary so the rest of the day has room. The artist date is deliberate input, a small weekly offering to the part of you that makes things. Cameron's Censor is the same figure Carroll calls the psychic censor, the voice that edits out anything that doesn't fit. Her synchronicity is what a magician logs as a result. And the book runs on a chosen belief, the Great Creator, that you were told to work inside whether you held it or not. That is paradigm shifting, taught kindly. Keep the pages. They are the best-tested daily practice on this list.
-
-**Everything else you have tried.** Moving through several spiritualities is paradigm shifting done by accident. The difference now is that you choose the paradigm, set the dates and take notes.
+Four fixed pieces every day. Mornings: morning pages, banish, sit for ten minutes, lay the three cards. Evenings: banish, mark the morning's sentence, then five lines in the log.
 
 ### How the pieces sit in a day
 
@@ -900,7 +803,23 @@ pie title A day, in minutes
 
 The pages and the log are different instruments. The pages are a drain: write them, don't reread them. The log is a lab notebook: short, dated and reread every week.
 
-## The rest of the month
+### The first week
+
+One new thing a day, on top of the daily pieces.
+
+| Day | New today | Log |
+|---|---|---|
+| 1 | Set up the files from the templates below. Learn the banishing by heart | What the banishing felt like, in three words |
+| 2 | The quiet road. Sit and count breaths from one to ten and round again. Each time you lose count, make a tally mark and restart | Number of breaks. Crowley's word, from chapter 47 |
+| 3 | Write five statements of intent. Check each against the rules. Keep the three smallest | Which rule each one first failed |
+| 4 | Make three sigils by hand. Run the same sentences through the builder and compare. Seal the intents | Sigil ids and hashes only |
+| 5 | The loud road with no sigil. Ten minutes of shaking, dancing or hard exercise, then stand still. Find the second when nobody is narrating | How long the gap lasted, by your guess |
+| 6 | Fire one sigil by the quiet road and one by a loud road. Leave the third for next week | Road, peak 0 to 5, anything odd |
+| 7 | No new practice. Read the week's log straight through and fill in the weekly review | The review |
+
+What to expect: the banishing feels like acting for three or four days and then stops feeling like acting. The breath count gets worse before it gets better, because you start noticing breaks you used to miss.
+
+### Weeks two to four
 
 ```mermaid
 timeline
@@ -1136,6 +1055,88 @@ one thing to stop:
 one thing to start: 
 intents come due this week, hit or miss: 
 ```
+
+## If you come from elsewhere
+
+Chaos magic borrows from everywhere, so most people arrive already holding part of it. Each paragraph is for readers who know that tradition. Skip the ones you don't.
+
+```mermaid
+flowchart LR
+  subgraph have[Where you come from]
+    T[Thelema]
+    X[Tantra]
+    V[LaVey]
+    F[Flores]
+    M[Landmark]
+    N[Lanoff]
+    C[Campbell]
+    J[Jung]
+    A[Cameron]
+  end
+  subgraph kit[The kit]
+    I[Statement of intent]
+    G[Gnosis]
+    R[The ritual room]
+    P[Paradigm shifting]
+    Y[Myth as a map]
+    E[Evocation]
+    B[Daily banishing]
+  end
+  T --> I
+  F --> I
+  T --> G
+  X --> G
+  V --> R
+  M --> P
+  N --> P
+  C --> Y
+  J --> E
+  A --> B
+```
+
+**Thelema and the O.T.O.** Crowley gave chaos magic its founding sentence in 1909: by doing certain things certain results will follow, and don't give the things objective reality. "Delivered from the lust of result" (I:44) is Spare's forgetting, written down nine years before Spare printed his. The Book of Lies trains the same muscle as paradigm shifting: chapter 39 has you hold A and not-A until something gives. The sex magick of chapter 36 is a sigil charged by the loud road. What chaos magic drops is the story: the Aeon, the prophet, the grades, the one authorised book. The real disagreement is True Will. Thelema says you have one orbit and the work is to find it. Carroll says you are a committee of selves and can add members. You don't have to settle it. Work a month under each and read the diary.
+
+**Tantra.** Tantra already treats the body as the instrument, and teaches that arousal held and not spent is a state you can steer. That is the loud road done with skill. Lanoff's Tantra Authority is the stripped version: breath, sound, movement, touch and attention as the working parts, with the lineage and the sacred-sex branding taken off. Two of its rules belong in any temple. Safety comes first, because a body that feels judged or coerced won't open, whatever the technique. And practice runs together with dismantling: when a practice throws up shame, rage or numbness, that is the material and not a failure. Technique alone it calls choreography. Deity practice is invocation with one extra step that chaos magic had to relearn: build the deity, become the deity, then dissolve the deity into nothing. The dissolving is what stops a practice turning into a possession or a religion. Mantra and breath are the quiet road. What chaos magic adds is permission to swap the pantheon. What tantra adds back is patience, and a lineage's hard-won knowledge of what goes wrong.
+
+**The Church of Satan.** LaVey is the nearest cousin. He was an atheist who built a ritual chamber and called it an intellectual decompression chamber: a room where you suspend disbelief on purpose, act the thing out with full emotion, and walk out. That is the chaos magic theory of ritual, written in 1969. His lesser magic is applied psychology, glamour and reading people. The difference is the wardrobe. LaVey fixed one aesthetic and one stance and made them the brand. Chaos magic treats the Satanist as one more costume, and a strong one for anyone who needs to break a taboo or stop apologising.
+
+**Flores and ontological coaching.** Flores says language acts: a declaration by someone with the authority to make it brings a new situation into being. A statement of intent is a declaration. A sigil is a declaration put out of reach of your own assessments. A belief is an assessment you have lived in so long that you take it for an assertion. Paradigm shifting is what the coaches call changing the observer: different observer, different possible actions, different results. Moods as predispositions to act, and the body's shapes as part of the observer, are gnosis and posture work in plain clothes. The exchange runs both ways. Coaching gives magic rigour about what was actually promised, to whom, by when. Magic gives coaching the non-verbal half: the altered state, the image, the night-time side of the mind that does not take requests in sentences.
+
+**Landmark.** "It's empty and meaningless, and it's empty and meaningless that it's empty and meaningless" is "nothing is true" delivered to a hotel ballroom. Separating what happened from the story about it is the first move of paradigm work. A possibility created by declaration is an enchantment. Creating a way of being, "who I am is the possibility of" this or that, is an invocation with no god in it: you declare a character and act from it until it stops being an act. Kept running in the background as a standing pattern with one job, the same thing is a servitor. A racket is what a chaos magician calls a personal demon: name it, draw it, find out what it gets paid, and bargain or bind. Keep the distinctions and judge the machine. Landmark runs on enrolment, the technique delivered inside a recruitment engine with one approved vocabulary. Chaos magic's rule is the reverse: take the tool and leave the building.
+
+**A Course in Freedom.** Lanoff's book is the dismantling half of chaos magic, in 102 short chapters. Its picture: a drunken monkey sits at the back of the head and steers by myth, stories handed down by family and culture as plain truth. A religion is a mythology read literally. He separates a story's denotation, what it says happened, from its connotation, what it points at in you, and holds that all stories are incorrect, his own included. His word for beliefs is BS. His refrain is "evolve, integrate, next stage".
+
+Three of his points drop straight into the kit. Symbols release energy in the body: a flag or a logo sets off sensation before you think, and a sigil uses that on purpose. Demons are guardians: the fear you won't face is holding power and desire you could use, which is what the demon sheet is for. And pain is two myths colliding inside you, which tells you where to dig.
+
+He sorts every mythology into four buckets. They make a good menu for paradigm week.
+
+| Bucket | It says | Wear it for | It needs |
+|---|---|---|---|
+| 1 | Life is sacred as it is, horror included | Awe, acceptance | Nothing; the oldest one |
+| 2 | Good must defeat evil | Discipline, a fight you have to win | An enemy |
+| 3 | The world is fine if everyone does it our way | Belonging, working in a group | Outsiders |
+| 4 | Science has explained it, or will | Testing, the log | Certainty; it does correct itself |
+
+Chaos magic adds the return stroke. Once a myth is down, you can put a chosen one up deliberately, at full strength, with an exit date. One caution. His chapters on money and manifestation state a cosmology as fact: a thinking substance that takes the print of your images, a universe that reflects them back, cash in endless supply. By the book's own rule that is a story too. Treat it as you treat any myth here. Wear it for a set time as an enchantment paradigm and let the log say what it did.
+
+**Campbell.** A mythology is a paradigm with a plot. Campbell's claim is that the plots share a shape: leave the ordinary world, cross a threshold, meet the ordeal, come back carrying something. Every working has that shape in small.
+
+![Campbell's journey as a circle: the call at the top, down across the threshold into the unknown, the ordeal at the bottom, the boon, and the return to the ordinary world, each matched to a step of a working](img/journey.svg)
+
+| Journey | In one working | In the month |
+|---|---|---|
+| Call and departure | Statement of intent; opening banishing | Week one: files, banishing, first sigils |
+| Threshold and ordeal | Gnosis; the second with nobody narrating | Paradigm week; the demon sheet |
+| The boon | What you saw or set in motion | What the log shows worked |
+| Return | Closing banishing; the record | Day thirty: the review, and what you keep |
+
+He also lists four jobs a myth does: it opens you to awe, gives a picture of the cosmos, holds a society together, and carries a person through the stages of a life. Use that as a checklist for any belief system you try on. Which jobs is it doing for you, and which is it faking? His line that dreams are private myths and myths are public dreams joins him to the dream record. Lanoff is building on him: the book's "external placenta" is Campbell's second womb, the myth that carries a human through a long childhood. Two cautions. The single journey is a lens Campbell ground himself, and plenty of myths don't fit it. And it flatters: everyone gets to be the hero. Try the week as the helper, the threshold guardian or the monster.
+
+**Jung and Inner Work.** Robert Johnson's book is a magical manual that never uses the word. His dreamwork has four steps: associations, dynamics, interpretation, ritual. His active imagination has four: invite the figure, hold a real dialogue, bring your own values to it, make it concrete with a physical act. The last step of each is the one most analysis skips and all magic keeps: do something with the body, or it stays an idea. Active imagination is evocation done with good manners. A complex is a servitor nobody remembers building. The shadow is the demon work, and Jung's rule holds in a temple too: what you won't meet inside, you meet outside as fate. Archetypes are god-forms with a clinical name. What Jung adds to chaos magic is the ethical step. The figure gets a hearing and you keep your own values. Chaos magicians who skip that step get run by what they called up.
+
+**The Artist's Way.** Anyone who has done the twelve weeks has already lived a magical retirement. Morning pages are a daily banishing by pen: three pages that drain the commentary so the rest of the day has room. The artist date is deliberate input, a small weekly offering to the part of you that makes things. Cameron's Censor is the same figure Carroll calls the psychic censor, the voice that edits out anything that doesn't fit. Her synchronicity is what a magician logs as a result. And the book runs on a chosen belief, the Great Creator, that you were told to work inside whether you held it or not. That is paradigm shifting, taught kindly. Keep the pages. They are the best-tested daily practice on this list.
+
+**Everything else you have tried.** Moving through several spiritualities is paradigm shifting done by accident. The difference now is that you choose the paradigm, set the dates and take notes.
 
 ## Where it goes wrong
 
