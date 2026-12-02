@@ -14,7 +14,7 @@ Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete,
 | `books/lies.md` | Liber 333: chapters 0 to 91, each with its reading |
 | `books/tarot.md` | The 78 Thoth cards in plain words |
 | `books/about.md` | The front page |
-| `books/chaos.md` | The practice page: banishing, sigils, divination, the four models, a first month, templates. Built to `docs/chaos.html` with charts and two small tools |
+| `books/chaos.md` | The practice page: banishing, sigils, divination, the five models, a first month, templates. Built to `docs/chaos.html` with charts and two small tools |
 | `docs/charts.js` | Draws each ` ```mermaid ` block on a notes page as an SVG chart (flowchart, mindmap, timeline, quadrant or pie), using Pele vendored in `docs/vendor/pele/` |
 | `docs/img/` | Hand-drawn SVG figures for the notes page. Each carries its own light and dark colours. Placed with `![alt](img/name.svg)` |
 | `docs/oracle.js` | The two oracles on that page: a Thoth draw that links to the tarot notes, and a three-coin I Ching cast with the King Wen table |
@@ -22,7 +22,7 @@ Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete,
 | `AGENTS.md` | The rules the readings were written under. Read it before adding or changing one |
 | `build.py` | Turns the four files above into `docs/*.html`. Python 3, no dependencies |
 | `docs/void.js` | The front-page animation (three.js, vendored in `docs/vendor/`), written by hand |
-| `docs/` | The built site, served by GitHub Pages. `docs/style.css` is written by hand; light and dark themes follow the device |
+| `docs/` | The built site, served by GitHub Pages. `docs/style.css` is written by hand and holds the Octarine design system, its five rules at the top; light and dark themes follow the device |
 
 The Markdown is the source. Each entry is a heading, the original as a blockquote, the reading as ordinary paragraphs, and an optional `Tarot:` line:
 

@@ -2,60 +2,47 @@
 
 *Chaos magic as a working practice.*
 
-Chaos magic has one idea: belief is a tool. You pick one up, use it at full strength, and put it down. What counts is whether the working did anything. This page gives the idea, where it came from, and then the practice as steps, tables and charts. It ends with templates to copy into your own files.
+Chaos magic has one idea: belief is a tool. You pick one up, use it at full strength, and put it down. What counts is whether the working did anything. This page gives the idea, where it came from, and then the practice: a kit, a first month, and templates to copy into your own files.
 
 ## The map
 
 ```mermaid
 mindmap
   root((Chaos))
+    Belief
+      Map and territory
+      The motto
+      Six principles
+    Origins
+      Five models
+      Stories in stories
+    Kit
+      The loop
+      Five qualities
     Banishing
       Arrive
       Axis
       Quarters
       Declare
       Cut
-    Gnosis
-      Quiet road
-      Loud road
-    Divination
-      Thoth
-      Other decks
-      I Ching
     Sigils
-      Hypersigil
       State
       Encode
       Charge
       Forget
       Review
-    Models
-      Spirit
-      Energy
-      Mind
-      Chance
-      Information
-    Stories
-      Belief
-      Myth
-      Mythology
-      Model
-    Record
-      Daily log
-      Sealed intents
-      Weekly review
-    Coming
-      Map of maps
-      The loop
-    Lenses
-      Pattern
-      Graph
-      Tree
-      Fractal
+      Hypersigil
+    Divination
+      Thoth
+      I Ching
     Month
       Daily stack
       First week
       Templates
+    Bridges
+    Traps
+    Coming
+      Map of maps
 ```
 
 ## Belief is a tool
@@ -205,6 +192,23 @@ No model is the true one. That is the map and the territory again. Each sees som
 | Goes wrong as | Obsession. "The spirit told me to" | Fake physics. Chasing sensations | "Only in your head." Endless self-analysis | "Quantum" as a magic word | Tech talk taken as truth |
 | You know it from | Grimoires. Aiwass as a separate being | Tantra, kundalini | Jung, Johnson, Cameron, LaVey | Carroll's later books. Any talk of odds | Flores. This page's hashes and graphs |
 
+Hine adds three working notes on the models. The spirit model is the oldest and explains the most. The mind model is the one to use with a sceptic. And when you find yourself defending a model more than changing it, it is time to take it off.
+
+Two more things to notice. Crowley held two of these at once: in 1904 he wrote that spirits are portions of the brain, and he insisted to the end that Aiwass was a separate being. And this page is written mostly in the mind and information columns. That is a choice of hat, the one an engineer reaches for first. Wear the others on purpose now and then. A week of the spirit model, with a named god you actually talk to, will show you what the tidy columns leave out.
+
+### What quantum theory added
+
+It added three ideas and a vocabulary. Chance is real and not only ignorance: some outcomes are undecided until they happen. The observer is part of the experiment, since measuring a thing changes what can be said about it. And things that have interacted stay linked in ways that distance doesn't break. Chaos theory, forty years later, added a fourth: in a tangled system a small cause can end in a large effect. The movement took its name in those years.
+
+| It gave magic | The word | What a magician does with it |
+|---|---|---|
+| Real chance | Probability | Aims where the outcome is still open, and thinks in odds |
+| The observer | Measurement, collapse | Treats attention as an act |
+| Linkage | Entanglement, non-local | An old idea, sympathy between things once joined, in new clothes |
+| Small cause, large effect | The butterfly effect | Looks for the small push at the right moment |
+
+The honest part. The physics is about very small things, and none of it says that wanting something shifts the odds of it. As physics, "quantum" explains nothing about a sigil. As a model it is the soberest of the five, because it tells you where not to waste a working. A sigil for a job you have applied for is aimed at an open outcome. A sigil for a lottery win is aimed at odds no nudge will move. Phil Hine folds this model into the last one and calls the pair cybernetic: the universe runs on chance, and a storm in the brain makes a small change that grows.
+
 ### The words outlive the models
 
 Each model left its vocabulary in ordinary speech, and people go on using the words long after they have stopped holding the model.
@@ -220,23 +224,6 @@ Each model left its vocabulary in ordinary speech, and people go on using the wo
 The last row is the one that changed how people talk about changing themselves. Before computers the word was conditioning, from the behaviourists and their laboratory animals. Once there were programs, a habit became a program and changing it became reprogramming. John Lilly wrote of programming and metaprogramming the human biocomputer in 1968. Neuro-linguistic programming took its name in the 1970s. Robert Anton Wilson carried metaprogramming into magic, and Phil Hine uses both generations of the word, deconditioning and metaprogramming, on the same page.
 
 It is a useful map and it bends the territory in one place. A program is installed once and then runs. A brain changes by repetition, more as a path is worn than as a file is copied. Say reprogram if it helps you start. Expect it to take as long as wearing a path.
-
-### What quantum theory added
-
-It added three ideas and a vocabulary. Chance is real and not only ignorance: some outcomes are undecided until they happen. The observer is part of the experiment, since measuring a thing changes what can be said about it. And things that have interacted stay linked in ways that distance doesn't break. Chaos theory, forty years later, added a fourth: in a tangled system a small cause can end in a large effect. The movement took its name in those years.
-
-| It gave magic | The word | What a magician does with it |
-|---|---|---|
-| Real chance | Probability | Aims where the outcome is still open, and thinks in odds |
-| The observer | Measurement, collapse | Treats attention as an act |
-| Linkage | Entanglement, non-local | An old idea, sympathy between things once joined, in new clothes |
-| Small cause, large effect | The butterfly effect | Looks for the small push at the right moment |
-
-The honest part. The physics is about very small things, and none of it says that wanting something shifts the odds of it. As physics, "quantum" explains nothing about a sigil. As a model it is the soberest of the five, because it tells you where not to waste a working. A sigil for a job you have applied for is aimed at an open outcome. A sigil for a lottery win is aimed at odds no nudge will move. Phil Hine folds this model into the last one and calls the pair cybernetic: the universe runs on chance, and a storm in the brain makes a small change that grows.
-
-Hine adds three working notes on the models. The spirit model is the oldest and explains the most. The mind model is the one to use with a sceptic. And when you find yourself defending a model more than changing it, it is time to take it off.
-
-Two more things to notice. Crowley held two of these at once: in 1904 he wrote that spirits are portions of the brain, and he insisted to the end that Aiwass was a separate being. And this page is written mostly in the mind and information columns. That is a choice of hat, the one an engineer reaches for first. Wear the others on purpose now and then. A week of the spirit model, with a named god you actually talk to, will show you what the tidy columns leave out.
 
 ### Stories inside stories
 
@@ -254,58 +241,6 @@ Belief, myth, mythology and model are one thing at four sizes, each inside the n
 The story you tell about your own life is a myth at the second ring, and Campbell's journey is the commonest plot for it.
 
 Three rules cover the lot. The outer rings are harder to see, because you look through them and not at them. Changing an outer ring changes everything inside it at once, which is why switching model is the strongest move on this page. And each ring is still a map.
-
-## Pattern, graph, tree, fractal
-
-This page is built from four lenses, each asking one question.
-
-| Lens | Asks | Where it is on this page |
-|---|---|---|
-| Pattern | What repeats? | The loop. Banish, work, banish |
-| Graph | What connects to what? | A sigil as a walk between nodes. The Tree of Life: 10 nodes, 22 edges. The traditions, joined to the kit |
-| Tree | What contains what? | The map above. The I Ching as a binary tree six levels deep. The deck: 78 = 22 + 4 × (10 + 4) |
-| Fractal | Does the part look like the whole? | The same loop at every size. Fire of water. A whole Tree inside every sphere |
-
-The fractal one is the most useful. The loop of a working is the loop of a breath and the loop of a life.
-
-![The same four-step loop drawn at four sizes: each station of a large ring carries a smaller ring with its own four stations, from a life down to a breath](img/loops.svg)
-
-| Size | Leave | Cross | Meet | Return |
-|---|---|---|---|---|
-| A breath | Breathe in | The turn | The pause | Breathe out |
-| A sit | Banish | Count | The gap with nobody narrating | Log the breaks |
-| A working | Intent | Gnosis | The peak | Record |
-| A day | Pages | The morning three | The day itself | Evening log |
-| A month | Week one | Paradigm week | The demon sheet | Day thirty |
-| A life | Call | Threshold | Ordeal | Return |
-
-It means practice at one size is practice at all of them. Getting clean at closing a ten-minute sit is training for closing a year.
-
-The old systems are self-similar too, and that is much of why they hold so much in so little.
-
-```mermaid
-flowchart TD
-  O((One)) --> Y0[Yin]
-  O --> Y1[Yang]
-  Y0 --> A[Old yin]
-  Y0 --> B[Young yang]
-  Y1 --> C[Young yin]
-  Y1 --> D[Old yang]
-  A --> T1[Earth]
-  A --> T2[Mountain]
-  B --> T3[Water]
-  B --> T4[Wind]
-  C --> T5[Thunder]
-  C --> T6[Fire]
-  D --> T7[Lake]
-  D --> T8[Heaven]
-```
-
-That is the I Ching as a binary tree: one, two, four, eight. Three more doublings give the 64 hexagrams, and every hexagram is a path of six left-or-right choices from the root.
-
-![The sixteen Thoth court cards as a four by four grid: each cell is the element of its rank set inside the element of its suit, so the Queen of Wands is water of fire](img/courts.svg)
-
-The Thoth courts are four elements squared. The small cards are the ten spheres of the Tree repeated in four worlds, 4 × 10 = 40. Cards two to ten are also the zodiac cut finer, 12 signs × 3 = 36. And the tradition says every sphere holds a whole Tree, which is the definition of a fractal given four centuries before the word.
 
 ## The kit
 
@@ -337,6 +272,23 @@ flowchart LR
 Carroll also sorts magic into eight colours by purpose. It is a filing system. Use it to see which part of your life you never work on.
 
 ![Carroll's eight colours of magic as an eight-rayed star: octarine for magic itself, black for death, blue for wealth, red for war, yellow for the self, green for love, orange for thinking, purple for sex](img/colours.svg)
+
+### The same loop at every size
+
+The loop is self-similar. A working has the shape of a breath, and of a life.
+
+![The same four-step loop drawn at four sizes: each station of a large ring carries a smaller ring with its own four stations, from a life down to a breath](img/loops.svg)
+
+| Size | Leave | Cross | Meet | Return |
+|---|---|---|---|---|
+| A breath | Breathe in | The turn | The pause | Breathe out |
+| A sit | Banish | Count | The gap with nobody narrating | Log the breaks |
+| A working | Intent | Gnosis | The peak | Record |
+| A day | Pages | The morning three | The day itself | Evening log |
+| A month | Week one | Paradigm week | The demon sheet | Day thirty |
+| A life | Call | Threshold | Ordeal | Return |
+
+So practice at one size is practice at all of them. Getting clean at closing a ten-minute sit is training for closing a year.
 
 ### C.H.A.O.S.
 
@@ -485,7 +437,7 @@ The builder below does steps 1 to 3 the same way and replaces the drawing with g
 
 {{sigil}}
 
-The geometry is the deterministic half. Drawing is the other half, and it is where the sigil becomes yours. Under the drawing the builder writes a prompt you can hand to an image model or an LLM: the route of the line, a style, and the rules of a good sigil. The sentence is never in the prompt, so the wish stays sealed and the artist works blind, as it should. For an image model the letters are left out as well. In testing, a model told the letters drew them: a sigil for P and C came back with a large C in it. So the image prompt gives the route in words, as places on a clock face or cells of the square. One-word intents make thin sigils. "Peace" reduces to two letters and a single stroke. Use a phrase. Generate several, pick the one that pulls at you, and redraw it once by hand before you charge it. Your hand has to have been in it.
+The geometry is the deterministic half. Drawing is the other half, and it is where the sigil becomes yours. Under the drawing the builder writes a prompt you can hand to an image model or an LLM: the route of the line, a style, and the rules of a good sigil. The sentence is never in the prompt, so the wish stays sealed and the artist works blind. For an image model the letters are left out as well, because a model told the letters draws them. It gets the route in words, as places on a clock face or cells of the square. One-word intents make thin sigils: "Peace" reduces to two letters and a single stroke. Use a phrase. Generate several, pick the one that pulls at you, and redraw it once by hand before you charge it. Your hand has to have been in it.
 
 ### What came back
 
@@ -525,7 +477,7 @@ flowchart LR
   S[Sentence] --> R[Reduced letters]
   R --> P[Path on the wheel or square]
   P --> D[Deterministic sigil]
-  P --> Q[Prompt: letters, skeleton, style]
+  P --> Q[Prompt: route, style, rules]
   Q --> A[Image model or LLM]
   A --> V[Several versions]
   V --> H[Pick one, redraw by hand]
@@ -793,11 +745,33 @@ flowchart LR
 
 The Thoth Knight is the father, on horseback. The Rider knight is the son, and matches the Thoth Prince in his chariot.
 
+![The sixteen Thoth court cards as a four by four grid: each cell is the element of its rank set inside the element of its suit, so the Queen of Wands is water of fire](img/courts.svg)
+
+The Thoth courts are four elements squared. The small cards are the ten spheres of the Tree repeated in four worlds, 4 × 10 = 40. Cards two to ten are also the zodiac cut finer, 12 signs × 3 = 36. The tradition says every sphere holds a whole Tree: the definition of a fractal, given four centuries before the word.
+
 Switching decks is a small paradigm shift. The Rider deck tells you a story with people in it. Marseille gives you almost nothing and makes you do the work. Thoth gives you a system: every small card is a planet in a sign, and every trump a path on the Tree. Use the one whose kind of answer you need.
 
 ### The I Ching as a machine
 
-Six lines, each broken or whole: `2^6 = 64` hexagrams. Each line also comes old or young, and old lines flip. That gives `4^6 = 4,096` castings, each a hexagram and the one it is turning into.
+```mermaid
+flowchart TD
+  O((One)) --> Y0[Yin]
+  O --> Y1[Yang]
+  Y0 --> A[Old yin]
+  Y0 --> B[Young yang]
+  Y1 --> C[Young yin]
+  Y1 --> D[Old yang]
+  A --> T1[Earth]
+  A --> T2[Mountain]
+  B --> T3[Water]
+  B --> T4[Wind]
+  C --> T5[Thunder]
+  C --> T6[Fire]
+  D --> T7[Lake]
+  D --> T8[Heaven]
+```
+
+One, two, four, eight. Three more doublings give six lines, each broken or whole: `2^6 = 64` hexagrams, and every hexagram is a path of six left-or-right choices from the root. Each line also comes old or young, and old lines flip. That gives `4^6 = 4,096` castings, each a hexagram and the one it is turning into.
 
 | Line | Three coins | Yarrow stalks | Means |
 |---|---|---|---|
@@ -899,7 +873,7 @@ timeline
 
 ## Templates
 
-Plain Markdown. Copy each into its own file. There are thirteen.
+Plain Markdown. Four files to copy, then nine sheets given as the questions they ask.
 
 ### Daily log
 
@@ -951,151 +925,6 @@ S-001: I sleep seven hours a night
        satisfied if: the sleep column in the log averages 7h or more for the two weeks before the check date
 ```
 
-### Reading record
-
-```
-# R-021  2026-12-05  07:10
-question (written before the draw): 
-oracle:        Thoth / other deck / I Ching (coins / stalks)
-drawn:         (cards in order, or hexagram, lines and the second hexagram)
-first sight:   (what I saw and felt before any book)
-the book:      (titles, neighbours and dignity; or judgment and moving lines)
-the story, in two sentences: 
-what it accounts for: 
-what it leaves out: 
-one action, by when: 
-looked back on (date): right / wrong / can't tell
-```
-
-### Statement of intent check
-
-```
-intent:                 
-one outcome?            y/n
-positive and present?   y/n
-how I will know:        
-by when:                
-a path exists?          y/n
-whose will it touches:  
-```
-
-### Paradigm week
-
-```
-# P-01  entered 2026-12-08  leaves 2026-12-14
-the belief, in one sentence: 
-its rules for the week (three, concrete): 
-its daily practice: 
-what it explains well: 
-what it can't see: 
-what I could see from inside it that I couldn't before: 
-what I wanted to keep on day seven: 
-exit: banish, and say aloud "I put this down."
-```
-
-### Grounding an assessment
-
-Flores's test for any belief you catch yourself living in.
-
-```
-the assessment:              "I am not a disciplined person"
-for the sake of what do I hold it?  
-by what standard?            
-assertions for it (facts a witness would agree to): 
-assertions against it:       
-who else holds it of me, and have I asked them? 
-the declaration I make instead: 
-first action, by when:       
-```
-
-### Myth sheet
-
-A five-way split that works well with Lanoff's method, then the choice. The five usually arrive fused. The sheet pulls them apart.
-
-```mermaid
-flowchart LR
-  E[Event] --> S[Symbol]
-  S --> T[Story]
-  T --> N[Sensation]
-  N --> I[Identity]
-  I -. colours the next .-> E
-```
-
-```
-# M-003  2026-12-09
-the myth, as I'd say it:      "real work has to hurt"
-event      (what happened, as a camera would record it): 
-symbol     (the image or word it got compressed into): 
-story      (the plot built on the symbol): 
-sensation  (where in the body, and what it does there): 
-identity   (who I am if the story is true): 
-who installed it:             family / school / church / a teacher / me
-what it protects:             
-what it has been preventing:  
-what the freed energy wants:  
-the myth I choose instead:    
-wear it until:                (date)
-which jobs it does:           awe / cosmos / belonging / life-stage
-where I am in the journey:    call / threshold / ordeal / return
-```
-
-### Dream record
-
-Johnson's four steps.
-
-```
-# D-012  2026-12-03
-the dream, present tense, no commentary: 
-
-1. associations   (each image: every association it sparks; keep the ones that click)
-2. dynamics       (what part of me, and what is going on in my life, is each image)
-3. interpretation (one sentence: what is the dream saying I should know or do)
-4. ritual         (one small physical act today that honours it)
-done: y/n
-```
-
-### Active imagination
-
-```
-# A-004  2026-12-10
-who or what I invited:    
-where we met:             
-the dialogue, verbatim:   
-what it wants:            
-what I answered from my own values: 
-what we agreed:           
-the physical act that makes it real, by when: 
-```
-
-### Servitor spec
-
-```
-name:        
-purpose:     (one job, one sentence)
-trigger:     (what wakes it)
-action:      (what it does when woken)
-form:        (shape, colour, sound)
-sigil:       (id)
-fed by:      (the small act that keeps it alive)
-may not:     (limits)
-ends:        (a date, or a condition; then thank it and take it apart)
-```
-
-### Demon sheet
-
-For a racket, a complex or a habit that runs you.
-
-```
-its name:             
-when it shows up:     
-what it says:         
-what it gets paid:    (being right, being safe, being looked after)
-what it costs:        
-what it protects:     
-what it would take instead: 
-the bargain, with a date: 
-```
-
 ### Weekly review
 
 ```
@@ -1120,6 +949,35 @@ what I avoided:
 one thing to stop: 
 one thing to start: 
 intents come due this week, hit or miss: 
+```
+
+### The nine sheets
+
+One page each. Write the answers by hand or in a file.
+
+| Sheet | Use it | It asks |
+|---|---|---|
+| Intent check | Before any sigil | One outcome? Positive and present? How will I know, and by when? Does a path exist? Whose will does it touch? |
+| Reading record | Every reading | The question, written before the draw. What was drawn. What I saw before any book. The story in two sentences. One action and a date. Later: right, wrong, or can't tell |
+| Paradigm week | Day one and day seven | The belief in one sentence. Three concrete rules. Its daily practice. What it explains well. What it can't see. What I want to keep. Exit: banish and say "I put this down" |
+| Grounding an assessment | When you catch a belief about yourself | For the sake of what do I hold it? By what standard? Facts a witness would agree to, for and against. Who else holds it of me, and have I asked? The declaration I make instead. First action, by when |
+| Myth sheet | Week two | Event, symbol, story, sensation, identity. Who installed it. What it protects, what it prevents. The myth I choose instead, and until what date |
+| Dream record | On waking | The dream in the present tense. Associations. Dynamics. One sentence of interpretation. One small physical act today |
+| Active imagination | Week four | Who I invited. The dialogue, verbatim. What it wants. What I answered from my own values. What we agreed. The physical act that makes it real |
+| Servitor spec | Week three | Name. One job. What wakes it. What it does. Its form. What feeds it. What it may not do. When it ends |
+| Demon sheet | For a racket or a habit that runs you | Its name. When it shows up and what it says. What it gets paid. What it costs. What it protects. The bargain, with a date |
+
+The grounding sheet is Flores's test. The dream record is Johnson's four steps. The myth sheet pulls apart five things that usually arrive fused:
+
+```mermaid
+flowchart LR
+  E[Event] --> S[Symbol]
+  S --> T[Story]
+  T --> N[Sensation]
+  N --> I[Identity]
+  I -. colours the next .-> E
+```
+
 ```
 
 ## If you come from elsewhere
@@ -1213,13 +1071,12 @@ He also lists four jobs a myth does: it opens you to awe, gives a picture of the
 - **The pattern that fits everything.** A mind raised on graphs finds a graph in anything, and a fractal can be laid over any data at all. That it fits tells you nothing. Ask what the pattern predicts, write the prediction down, and check it.
 - **The diary that only records hits.** Coincidence is plentiful and memory edits in your favour. Write the prediction before the outcome. Hine's fix for the other half: give every result, failures included, three explanations. One in the terms of the system you used, one strictly material, one plainly silly.
 - **Never staying anywhere.** Swapping systems every fortnight feels like freedom and builds nothing. Depth needs a year in one place now and then.
-- **The map for the territory.** A page of charts this tidy is easy to mistake for the thing. It is a description of a practice, and the practice is elsewhere.
-- **Templates in place of practice.** A full set of files is satisfying to an engineer and proves nothing. One banishing done beats ten specs written.
+- **The map for the territory.** A page of charts this tidy, or a full set of files, is easy to mistake for the thing. It is a description of a practice. One banishing done beats ten specs written.
 - **The body's limits.** Sleep loss, fasting, drugs and long solitary trance all work, and all can tip a mind over. The people who get hurt are mostly the ones working alone, hard, with no one to tell them they have gone strange. Have someone.
 
 ## What is coming: a map of maps
 
-One new thing has arrived since the manuals were written, and it sits exactly on the ground this page covers. A language model is trained on the written record of all four models of magic at once, and on everything else people have written down. It can speak from inside any of them and is committed to none. The meta-model was a discipline a magician had to learn. Now there is a machine that has it by construction.
+One new thing has arrived since the manuals were written, and it sits exactly on the ground this page covers. A language model is trained on the written record of all five models of magic at once, and on everything else people have written down. It can speak from inside any of them and is committed to none. The meta-model was a discipline a magician had to learn. Now there is a machine that has it by construction.
 
 ![Three layers. At the bottom the territory. Above it many small maps: every mind, book and myth, the noosphere. At the top a single sheet, the map of maps, a model trained on the maps. Arrows run up as things are lived, told, written and learned, and back down as they are read and acted on](img/mirror.svg)
 

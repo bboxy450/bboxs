@@ -2,17 +2,17 @@
 <!-- Chaos, modernized. https://github.com/bboxy450/bboxs  CC0; a credit and link back are asked for:
      https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md -->
 <style>
-  text { font: 13px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #0d0630; }
-  .s { font-size: 11px; fill: #40377a; }
+  text { font: 13px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #120a2e; }
+  .s { font-size: 11px; fill: #372e6c; }
   .b { font-weight: 700; }
-  .l { stroke: #40377a; fill: none; stroke-width: 1.5; }
-  .f { fill: #f1edff; stroke: #b9aee6; stroke-width: 1.5; }
-  .g { stroke: #744900; fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-  .gd { fill: #744900; }
-  .bg { fill: #fdfcff; }
+  .l { stroke: #372e6c; fill: none; stroke-width: 1.5; }
+  .f { fill: #e9e2d2; stroke: #9d8fcf; stroke-width: 1.5; }
+  .g { stroke: #344400; fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .gd { fill: #344400; }
+  .bg { fill: #f3eee3; }
   @media (prefers-color-scheme: dark) {
-    text { fill: #f7f4ff; } .s { fill: #c3bbea; } .l { stroke: #c3bbea; }
-    .f { fill: #100a2a; stroke: #3a2d80; } .g { stroke: #f7c95c; } .gd { fill: #f7c95c; } .bg { fill: #05030f; }
+    text { fill: #f5f1ff; } .s { fill: #c5bce8; } .l { stroke: #c5bce8; }
+    .f { fill: #120a24; stroke: #43348a; } .g { stroke: #d6f552; } .gd { fill: #d6f552; } .bg { fill: #06030d; }
   }
 </style>
 <circle cx="210.0" cy="200.0" r="110.0" class="l" stroke-width="2.4"/>

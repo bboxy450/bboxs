@@ -46,7 +46,7 @@ Tarot: The Star, Lust        optional; names exactly as in books/tarot.md
 - `python3 build.py` renders `docs/` and is the check. It must exit 0. It fails on a missing column, wrong counts or an unknown card.
 - Tarot cards carry two notes: what the card is ("In plain words") and how it reads in a spread ("In a reading"). The second comes from Book T (1912, public domain), restated. The booklet sold with the deck is in copyright: don't copy it.
 - `build.py` stamps `style.css` and `void.js` with a content hash so browsers refetch them when they change.
-- Design rules: on wide screens the text sits left of a centre line and the reading right of it; on phones it is one column, text first. Crowley's text and headings are EB Garamond; readings and interface are Atkinson Hyperlegible Next. Every text colour must keep 7:1 contrast against the background in both themes. No decoration on reading pages.
+- Design rules: the design system is Octarine, and its five rules are written at the top of `docs/style.css`: one octarine gradient for what is alive, eight-sided boxes and no rounded corners, a sigil drawn from the words of every `h2`, one sheet of grain, two typefaces. On wide screens the text sits left of a centre line and the reading right of it; on phones it is one column, text first. Crowley's text and headings are EB Garamond; readings and interface are Atkinson Hyperlegible Next. Every text colour must keep 7:1 contrast against the background in both themes. The verse columns stay plain: the system dresses the frame, never the text.
 - `docs/style.css` is written by hand. Themes follow the device (`prefers-color-scheme`); there is no toggle.
 
 ## Adding a work

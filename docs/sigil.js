@@ -223,6 +223,20 @@ function stats(letters, mode, a, repeats, depth) {
     + (mode === 'wheel' ? ` (one of ${n.toLocaleString('en')} possible strings)` : ' at most; letters share cells') + `</td></tr>` + self;
 }
 
+// Rule 3 of the design system (style.css): every h2 wears the sigil of its own
+// words, reduced and drawn by the same functions the builder uses.
+if (typeof document !== 'undefined') {
+  for (const h of document.querySelectorAll('main h2')) {
+    const letters = reduce(normalise(h.textContent));
+    if (letters.length < 3) continue;
+    const g = document.createElement('span');
+    g.className = 'glyph';
+    g.setAttribute('aria-hidden', 'true');
+    g.innerHTML = sigil(letters, { smooth: true, guides: false });
+    h.prepend(g);
+  }
+}
+
 const root = typeof document !== 'undefined' && document.getElementById('sigil');
 if (root) {
   const $ = n => root.querySelector(`[name=${n}]`);

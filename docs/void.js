@@ -37,8 +37,8 @@ function start() {
   const mats = [];
   let pal;
   const palette = () => (pal = light.matches
-    ? { uv: 0x4a1fd0, gold: 0x744900, red: 0xa80e3c, green: 0x06603f, blue: 0x134fa8, blend: THREE.NormalBlending, k: 0.9 }
-    : { uv: 0xbca4ff, gold: 0xf7c95c, red: 0xff6f8b, green: 0x5fe6ae, blue: 0x86c3ff, blend: THREE.AdditiveBlending, k: 1 });
+    ? { uv: 0x3f14bd, gold: 0x344400, red: 0x8f0048, green: 0x04553a, blue: 0x0f4288, blend: THREE.NormalBlending, k: 0.9 }
+    : { uv: 0xc3a8ff, gold: 0xd6f552, red: 0xff8cc0, green: 0x5fe6ae, blue: 0x86c3ff, blend: THREE.AdditiveBlending, k: 1 });
   palette();
   const tint = (m, name, opacity) => { mats.push([m, name, opacity]); m.color.setHex(pal[name]); m.opacity = opacity * pal.k; m.blending = pal.blend; return m; };
   const lineMat = (name, opacity) => tint(new THREE.LineBasicMaterial({ transparent: true, depthWrite: false }), name, opacity);

@@ -207,11 +207,11 @@ def entry_html(e, page, cards):
             f'<blockquote class="o">\n{quote_html(e["quote"])}\n</blockquote>\n<div class="d">\n{body}\n</div>\n</article>')
 
 
-MARK = ('<svg class="mark" viewBox="-110 -110 220 220" aria-hidden="true"><circle r="104"/>'
-        '<path d="M0-100 87 50-87-50 0 100 87-50-87 50Z"/></svg>')
-ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-110 -110 220 220'%3E"
-        "%3Crect x='-110' y='-110' width='220' height='220' rx='40' fill='%2305030f'/%3E"
-        "%3Cpath d='M0-100 87 50-87-50 0 100 87-50-87 50Z' fill='none' stroke='%23f5c451' stroke-width='10'/%3E%3C/svg%3E")
+STAR = 'M0 -22L0 -100M0 -100l12 23M0 -100l-12 23M16 -16L71 -71M71 -71l-8 25M71 -71l-25 8M22 0L100 0M100 0l-23 12M100 0l-23 -12M16 16L71 71M71 71l-25 -8M71 71l-8 -25M0 22L0 100M0 100l-12 -23M0 100l12 -23M-16 16L-71 71M-71 71l8 -25M-71 71l25 -8M-22 0L-100 0M-100 0l23 -12M-100 0l23 12M-16 -16L-71 -71M-71 -71l25 8M-71 -71l8 25'  # the chaos star: eight arrows from one centre
+MARK = f'<svg class="mark" viewBox="-110 -110 220 220" aria-hidden="true"><circle r="12"/><path d="{STAR}"/></svg>'
+ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-130 -130 260 260'%3E"
+        "%3Cpath d='M-80-130H80L130-80V80L80 130H-80L-130 80V-80Z' fill='%2306030d'/%3E"
+        f"%3Cpath d='{STAR}' fill='none' stroke='%23d6f552' stroke-width='13'/%3E%3C/svg%3E")
 
 
 def sigil():
@@ -242,7 +242,7 @@ def page(name, title, desc, main, module=''):
     nav = ''.join(f'<a href="{f}.html"{" aria-current=page" if f == name else ""}>{t}</a>'
                   for f, t in (('chaos', 'Chaos'), ('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
     script = f'\n<script type="module" src="{stamp("void.js")}"></script>' if name == 'index' else ''
-    for m in module.split():
+    for m in dict.fromkeys(['sigil.js'] + module.split()):  # sigil.js draws the heading sigils on every page
         script += f'\n<script type="module" src="{stamp(m)}"></script>'
     doc = f'''<!doctype html>
 <html lang="en">
@@ -254,8 +254,8 @@ def page(name, title, desc, main, module=''):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#05030f" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fdfcff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#06030d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3eee3" media="(prefers-color-scheme: light)">
 <link rel="icon" href="{ICON}">
 <link rel="preload" href="fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
@@ -325,7 +325,7 @@ def build_index():
     title = lines[0][2:]
     cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
     rows = ''.join(f'<a class="row" href="{f}.html"><span class="rt">{t}</span><span class="rd">{d}</span><span class="rc">{n}</span></a>' for f, n, t, d in (
-        ('chaos', 'the practice', 'Chaos', 'Banishing, sigils, divination, the four models, a first month, and templates to copy.'),
+        ('chaos', 'the practice', 'Chaos', 'Banishing, sigils, divination, the five models, a first month, and templates to copy.'),
         ('law', '220 verses', 'The Book of the Law', 'Liber AL vel Legis, 1904. Three chapters on love, joy and force.'),
         ('lies', '92 chapters', 'The Book of Lies', 'Liber 333, 1913. Paradoxes, working rituals, sex jokes and love letters.'),
         ('tarot', '78 cards', 'The Thoth Tarot', 'What each card means, how it reads in a spread, and every verse that points at it.')))
@@ -385,7 +385,7 @@ def build_chaos():
             errors.append(f'chaos: the {mark} line that places a tool is missing')
         main = main.replace(f'<p>{mark}</p>', tool)
     page('chaos', 'Chaos magic as a working practice',
-         'Banishing, sigils with a builder, divination with Thoth and the I Ching, the four models of magic, a first month and templates.',
+         'Banishing, sigils with a builder, divination with Thoth and the I Ching, the five models of magic, a first month and templates.',
          main, module='sigil.js oracle.js charts.js')
 
 
