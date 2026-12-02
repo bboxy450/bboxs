@@ -283,10 +283,14 @@ tbody tr:hover { background: var(--bg2); }
 .chart svg { display: block; max-width: 100%; height: auto; margin: 0 auto; }
 .chart svg.pele-timeline { min-width: 40rem; }
 pre.mermaid { font-size: .85rem; }
+.pele-period text { font-weight: 700; }
 .chart, .pele {
-  --pele-bg: transparent; --pele-fg: var(--ink); --pele-muted: var(--dim); --pele-line: var(--uv);
+  --pele-bg: var(--bg); --pele-fg: var(--ink); --pele-muted: var(--dim); --pele-line: var(--uv);
   --pele-surface: var(--bg2); --pele-surface-alt: var(--bg3); --pele-border: var(--line); --pele-accent: var(--acid);
   --pele-font: var(--plain);
+  /* chart series take the text colours, so a label set in --bg on any of them keeps 7:1 */
+  --pele-series-1: var(--uv); --pele-series-2: var(--acid); --pele-series-3: var(--hot); --pele-series-4: var(--green);
+  --pele-series-5: var(--blue); --pele-series-6: var(--red); --pele-series-7: var(--old); --pele-series-8: var(--dim);
 }
 .fig { --cut: 1.1rem; margin: 0 0 1.6rem; padding: 1rem; }
 .fig img { display: block; width: 100%; max-width: 36rem; height: auto; margin: 0 auto; }

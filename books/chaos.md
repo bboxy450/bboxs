@@ -978,8 +978,6 @@ flowchart LR
   I -. colours the next .-> E
 ```
 
-```
-
 ## If you come from elsewhere
 
 Chaos magic borrows from everywhere, so most people arrive already holding part of it. Each paragraph is for readers who know that tradition. Skip the ones you don't.
