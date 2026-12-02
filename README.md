@@ -21,7 +21,7 @@ Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete,
 | `docs/sigil.js` | The sigil builder on that page: sentence to letters to a path on a letter wheel or a 3 × 3 square, drawn as SVG. Written by hand, no dependencies |
 | `AGENTS.md` | The rules the readings were written under. Read it before adding or changing one |
 | `build.py` | Turns the four files above into `docs/*.html`. Python 3, no dependencies |
-| `docs/void.js` | The front-page animation (three.js, vendored in `docs/vendor/`), written by hand |
+| `docs/void.js` | The front-page figure, three paths on the Lorenz attractor over the chaos star (three.js, vendored in `docs/vendor/`), written by hand |
 | `docs/` | The built site, served by GitHub Pages. `docs/style.css` is written by hand and holds the Octarine design system, its five rules at the top; light and dark themes follow the device |
 
 The Markdown is the source. Each entry is a heading, the original as a blockquote, the reading as ordinary paragraphs, and an optional `Tarot:` line:

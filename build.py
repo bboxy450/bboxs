@@ -215,21 +215,9 @@ ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-
 
 
 def sigil():
-    """The front-page instrument: 78 ticks for the cards, 22 for the trumps,
-    the unicursal hexagram drawn in one stroke, and a point at the centre."""
-    import math
-
-    def ticks(n, r1, r2):
-        return ''.join(
-            f'<line x1="{r1 * math.sin(a):.1f}" y1="{-r1 * math.cos(a):.1f}" x2="{r2 * math.sin(a):.1f}" y2="{-r2 * math.cos(a):.1f}"/>'
-            for a in (2 * math.pi * i / n for i in range(n)))
+    """The front-page figure when WebGL is off: the chaos star, still."""
     return ('<div class="stage"><svg class="sigil" viewBox="-212 -212 424 424" fill="none" aria-hidden="true">'
-            '<defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="s1"/><stop offset="1" class="s2"/></linearGradient></defs>'
-            f'<g class="r78">{ticks(78, 196, 208)}<circle r="190"/></g>'
-            f'<g class="r22">{ticks(22, 150, 168)}<circle r="146"/></g>'
-            '<circle class="ring" r="124"/>'
-            '<path class="hex" pathLength="1" d="M0-120 104 60-104-60 0 120 104-60-104 60Z"/>'
-            '<circle class="had" r="4"/></svg></div>')
+            f'<circle r="196"/><circle r="22"/><path class="hex" transform="scale(1.9)" d="{STAR}"/></svg></div>')
 
 
 def stamp(f):

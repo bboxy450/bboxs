@@ -2,22 +2,32 @@
 // CC0. If you reuse this, a credit and a link back are asked for:
 // https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md
 //
-// The front-page void. What is drawn, and why:
-//   - the seal: the geometry of John Dee's Sigillum Dei Aemeth (ring of 40
-//     cells, heptagon, heptagram, inner heptagon, pentagram), with Crowley's
-//     unicursal hexagram and a red point (Hadit) at the centre;
-//   - the tunnel: thirty rings for the thirty Aethyrs of the Enochian system,
-//     named as in The Vision and the Voice, falling past you from TEX to LIL.
-//     ZAX, the tenth, is the Abyss, and is red;
-//   - the spirits: seven wisps that orbit the seal and leave trails.
-// Colours follow the page theme. With reduced motion it draws one still frame.
-// Without WebGL the static SVG sigil underneath stays visible.
+// The front-page figure: chaos, drawn twice.
+//   - the butterfly: three points set off on Lorenz's equations (1963) from
+//     starts a ten-thousandth apart. For a few seconds they fly as one line.
+//     Then they part, and never agree again. That is what the word chaos means
+//     in the science the movement took its name beside: a small cause, a large
+//     effect, on a shape that never repeats. Every forty seconds they are set
+//     back together and it happens again, differently.
+//   - the star: the eight arrows of the chaos star behind it, turning slowly.
+// Colours are the three stops of the octarine gradient and follow the theme.
+// With reduced motion it draws one still frame. Without WebGL the static
+// star underneath stays visible.
 import * as THREE from './vendor/three.module.min.js';
 
-const AETHYRS = ['LIL', 'ARN', 'ZOM', 'PAZ', 'LIT', 'MAZ', 'DEO', 'ZID', 'ZIP', 'ZAX', 'ICH', 'LOE', 'ZIM', 'UTA', 'OXO',
-  'LEA', 'TAN', 'ZEN', 'POP', 'KHR', 'ASP', 'LIN', 'TOR', 'NIA', 'UTI', 'DES', 'ZAA', 'BAG', 'RII', 'TEX'];
 const TAU = Math.PI * 2;
+const TRAIL = 2200;          // points kept behind each head
+const STEPS = 4, DT = 0.006; // integration steps per frame, and their size
+const CYCLE = 40, FADE = 2;  // seconds before the three are set back together
 const stage = document.querySelector('.stage');
+
+// one midpoint step of the Lorenz system, sigma 10, rho 28, beta 8/3
+function lorenz(p) {
+  const f = (x, y, z) => [10 * (y - x), x * (28 - z) - y, x * y - 8 / 3 * z];
+  const [a, b, c] = f(p[0], p[1], p[2]);
+  const [d, e, g] = f(p[0] + a * DT / 2, p[1] + b * DT / 2, p[2] + c * DT / 2);
+  p[0] += d * DT; p[1] += e * DT; p[2] += g * DT;
+}
 
 function start() {
   const light = matchMedia('(prefers-color-scheme: light)');
@@ -32,109 +42,83 @@ function start() {
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(48, 1, 0.05, 60);
   camera.position.z = 4.2;
+  const world = new THREE.Group();
+  scene.add(world);
 
   // ---- palette, switched with the theme
-  const mats = [];
-  let pal;
-  const palette = () => (pal = light.matches
-    ? { uv: 0x3f14bd, gold: 0x344400, red: 0x8f0048, green: 0x04553a, blue: 0x0f4288, blend: THREE.NormalBlending, k: 0.9 }
-    : { uv: 0xc3a8ff, gold: 0xd6f552, red: 0xff8cc0, green: 0x5fe6ae, blue: 0x86c3ff, blend: THREE.AdditiveBlending, k: 1 });
-  palette();
-  const tint = (m, name, opacity) => { mats.push([m, name, opacity]); m.color.setHex(pal[name]); m.opacity = opacity * pal.k; m.blending = pal.blend; return m; };
-  const lineMat = (name, opacity) => tint(new THREE.LineBasicMaterial({ transparent: true, depthWrite: false }), name, opacity);
+  const names = ['uv', 'hot', 'acid'];
+  const palette = () => light.matches
+    ? { uv: 0x3f14bd, hot: 0x8f0048, acid: 0x344400, blend: THREE.NormalBlending, k: 0.85 }
+    : { uv: 0xc3a8ff, hot: 0xff8cc0, acid: 0xd6f552, blend: THREE.AdditiveBlending, k: 1 };
+  let pal = palette();
 
-  // ---- geometry helpers
-  const ring = (r, n = 128) => new THREE.BufferGeometry().setFromPoints(
-    Array.from({ length: n }, (_, i) => new THREE.Vector3(r * Math.sin(TAU * i / n), r * Math.cos(TAU * i / n), 0)));
-  const star = (n, k, r) => new THREE.BufferGeometry().setFromPoints(
-    Array.from({ length: n }, (_, i) => new THREE.Vector3(r * Math.sin(TAU * i * k / n), r * Math.cos(TAU * i * k / n), 0)));
-  const ticks = (n, r1, r2) => new THREE.BufferGeometry().setFromPoints(
-    Array.from({ length: n }, (_, i) => [r1, r2].map(r => new THREE.Vector3(r * Math.sin(TAU * i / n), r * Math.cos(TAU * i / n), 0))).flat());
-  const glowTex = (() => {
-    const c = document.createElement('canvas'); c.width = c.height = 64;
-    const g = c.getContext('2d'), grad = g.createRadialGradient(32, 32, 0, 32, 32, 32);
-    grad.addColorStop(0, '#fff'); grad.addColorStop(0.25, 'rgba(255,255,255,.55)'); grad.addColorStop(1, 'rgba(255,255,255,0)');
-    g.fillStyle = grad; g.fillRect(0, 0, 64, 64);
-    return new THREE.CanvasTexture(c);
-  })();
-  const glow = (name, size, opacity = 1) => {
-    const s = new THREE.Sprite(tint(new THREE.SpriteMaterial({ map: glowTex, transparent: true, depthWrite: false }), name, opacity));
-    s.scale.setScalar(size); return s;
-  };
+  // ---- the star: eight arrows from one centre
+  const arrows = [];
+  for (let k = 0; k < 8; k++) {
+    const a = k * TAU / 8, tip = [1.62 * Math.cos(a), 1.62 * Math.sin(a)];
+    arrows.push(0.2 * Math.cos(a), 0.2 * Math.sin(a), 0, tip[0], tip[1], 0);
+    for (const s of [1, -1]) {
+      const b = a + Math.PI - s * 0.45;
+      arrows.push(tip[0], tip[1], 0, tip[0] + 0.2 * Math.cos(b), tip[1] + 0.2 * Math.sin(b), 0);
+    }
+  }
+  const starGeo = new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(arrows, 3));
+  const starMat = new THREE.LineBasicMaterial({ transparent: true, depthWrite: false });
+  const star = new THREE.LineSegments(starGeo, starMat);
+  const hubGeo = new THREE.BufferGeometry().setFromPoints(
+    Array.from({ length: 49 }, (_, i) => new THREE.Vector3(0.2 * Math.cos(i * TAU / 48), 0.2 * Math.sin(i * TAU / 48), 0)));
+  star.add(new THREE.Line(hubGeo, starMat));
+  star.position.z = -0.6;
+  scene.add(star);
 
-  // ---- the seal
-  const seal = new THREE.Group();
-  scene.add(seal);
-  const layer = (speed, ...objs) => { const g = new THREE.Group(); g.userData.speed = speed; g.add(...objs); seal.add(g); return g; };
-  layer(0.02, new THREE.LineLoop(ring(1), lineMat('uv', 0.9)), new THREE.LineLoop(ring(0.9), lineMat('uv', 0.6)),
-    new THREE.LineSegments(ticks(40, 0.9, 1), lineMat('uv', 0.55)));
-  layer(-0.035, new THREE.LineLoop(star(7, 1, 0.9), lineMat('gold', 0.75)), new THREE.LineLoop(star(7, 3, 0.9), lineMat('gold', 0.55)));
-  layer(0.05, new THREE.LineLoop(star(7, 1, 0.5), lineMat('uv', 0.8)));
-  layer(-0.08, new THREE.LineLoop(star(5, 2, 0.46), lineMat('uv', 0.6)));
-  const hex = [[0, 1], [0.866, -0.5], [-0.866, 0.5], [0, -1], [0.866, 0.5], [-0.866, -0.5]].map(([x, y]) => new THREE.Vector3(x * 0.26, y * 0.26, 0));
-  layer(0.12, new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(hex), lineMat('gold', 1)));
-  const had = glow('red', 0.22);
-  seal.add(had, glow('uv', 2.6, 0.16));
+  // ---- the butterfly: three trails, bright at the head, gone at the tail
+  const glow = document.createElement('canvas');
+  glow.width = glow.height = 64;
+  const g2 = glow.getContext('2d'), grad = g2.createRadialGradient(32, 32, 0, 32, 32, 32);
+  grad.addColorStop(0, 'rgba(255,255,255,1)'); grad.addColorStop(0.25, 'rgba(255,255,255,.55)'); grad.addColorStop(1, 'rgba(255,255,255,0)');
+  g2.fillStyle = grad; g2.fillRect(0, 0, 64, 64);
+  const dot = new THREE.CanvasTexture(glow);
 
-  // ---- the thirty Aethyrs
-  const GAP = 0.62, DEPTH = GAP * AETHYRS.length;
-  const label = (text) => {
-    const c = document.createElement('canvas'); c.width = 256; c.height = 80;
-    const g = c.getContext('2d');
-    g.font = '500 46px Garamond, Georgia, serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff';
-    g.letterSpacing = '10px'; g.fillText(text, 133, 42);
-    return new THREE.CanvasTexture(c);
-  };
-  const aethyrs = AETHYRS.map((name, i) => {
-    const g = new THREE.Group(), colour = name === 'ZAX' ? 'red' : i % 2 ? 'uv' : 'gold';
-    const r = 1.35 + 0.012 * i;
-    const line = new THREE.LineLoop(ring(r, 96), lineMat(colour, 1));
-    const text = new THREE.Sprite(tint(new THREE.SpriteMaterial({ map: label(name), transparent: true, depthWrite: false }), colour, 1));
-    const a = i * 2.39996; // golden angle, so the names spiral
-    text.position.set(r * Math.cos(a), r * Math.sin(a), 0); text.scale.set(0.5, 0.156, 1);
-    g.add(line, text); g.userData = { line, text, i }; scene.add(g);
-    return g;
-  });
-
-  // ---- the spirits
-  const TRAIL = 80;
-  const spirits = ['uv', 'gold', 'uv', 'red', 'gold', 'uv', 'gold'].map((name, i) => {
-    const pos = new Float32Array(TRAIL * 3), col = new Float32Array(TRAIL * 4);
+  const flies = names.map((name, i) => {
+    const pos = new Float32Array(TRAIL * 3), rgba = new Float32Array(TRAIL * 4);
     const geo = new THREE.BufferGeometry();
     geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-    geo.setAttribute('color', new THREE.BufferAttribute(col, 4));
+    geo.setAttribute('color', new THREE.BufferAttribute(rgba, 4));
     const mat = new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false });
-    const trail = new THREE.Line(geo, mat); trail.frustumCulled = false;
-    const head = glow(name, 0.16);
-    scene.add(trail, head);
-    const r = (k) => Math.sin(i * 12.9898 + k * 78.233) * 43758.5453 % 1; // fixed per-spirit numbers
-    return { name, pos, col, geo, mat, head, a: 0.21 + 0.13 * Math.abs(r(1)), b: 0.17 + 0.2 * Math.abs(r(2)), w: (i % 2 ? -1 : 1) * (0.25 + 0.3 * Math.abs(r(3))), p: TAU * r(4), q: TAU * r(5) };
+    const head = new THREE.Sprite(new THREE.SpriteMaterial({ map: dot, transparent: true, depthWrite: false }));
+    head.scale.setScalar(0.16);
+    world.add(new THREE.Line(geo, mat), head);
+    return { name, i, p: [0, 0, 0], pos, rgba, geo, mat, head };
   });
-  const where = (s, t, out) => {
-    const rad = 1.15 + 0.55 * Math.sin(s.a * t + s.p) + 0.12 * Math.sin(1.7 * t + s.q);
-    const th = s.w * t + s.q;
-    return out.set(rad * Math.cos(th), rad * Math.sin(th) * 0.92, 0.9 * Math.sin(s.b * t + s.p * 2));
-  };
+
   const paint = () => {
-    mats.forEach(([m, name, opacity]) => { m.color.setHex(pal[name]); m.blending = pal.blend; m.userData.o = opacity * pal.k; m.opacity = m.userData.o; m.needsUpdate = true; });
+    pal = palette();
+    starMat.color.setHex(pal.uv); starMat.blending = pal.blend;
     const c = new THREE.Color();
-    spirits.forEach(s => {
-      c.setHex(pal[s.name]); s.mat.blending = pal.blend;
-      for (let j = 0; j < TRAIL; j++) s.col.set([c.r, c.g, c.b, Math.pow(1 - j / TRAIL, 1.6) * pal.k], j * 4);
-      s.geo.attributes.color.needsUpdate = true;
+    flies.forEach(f => {
+      c.setHex(pal[f.name]);
+      for (let j = 0; j < TRAIL; j++) f.rgba.set([c.r, c.g, c.b, Math.pow(1 - j / TRAIL, 1.6)], j * 4);
+      f.geo.attributes.color.needsUpdate = true;
+      f.mat.blending = pal.blend; f.head.material.blending = pal.blend; f.head.material.color.setHex(pal[f.name]);
     });
-    stars.material.color.setHex(light.matches ? pal.uv : 0xffffff); stars.material.opacity = light.matches ? 0.35 : 0.85; stars.material.blending = pal.blend;
   };
 
-  // ---- stars
-  const sp = new Float32Array(1600 * 3);
-  for (let i = 0; i < 1600; i++) {
-    const v = new THREE.Vector3().randomDirection().multiplyScalar(5 + 9 * Math.random());
-    sp.set([v.x, v.y, v.z - 4], i * 3);
-  }
-  const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3));
-  const stars = new THREE.Points(sg, new THREE.PointsMaterial({ size: 0.035, map: glowTex, transparent: true, depthWrite: false }));
-  scene.add(stars);
+  // the attractor sits upright: its two wings left and right, turned to scene units
+  const put = (f, j) => f.pos.set([f.p[0] / 24, (f.p[2] - 25) / 24, f.p[1] / 24], j * 3);
+  const reset = () => {
+    const seed = [1 + Math.random() * 6, 1 + Math.random() * 6, 18 + Math.random() * 10];
+    flies.forEach(f => {
+      f.p = [seed[0] + f.i * 1e-4, seed[1], seed[2]];
+      for (let j = 0; j < TRAIL; j++) put(f, j);
+    });
+  };
+  const advance = steps => flies.forEach(f => {
+    f.pos.copyWithin(steps * 3, 0, (TRAIL - steps) * 3);
+    for (let s = steps - 1; s >= 0; s--) { lorenz(f.p); put(f, s); }
+    f.head.position.set(f.pos[0], f.pos[1], f.pos[2]);
+    f.geo.attributes.position.needsUpdate = true;
+  });
+  reset();
   paint();
 
   // ---- pointer, size, theme
@@ -144,42 +128,33 @@ function start() {
     const w = canvas.clientWidth || 600, h = canvas.clientHeight || 600;
     renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
   };
-  new ResizeObserver(() => { size(); if (still.matches) frame(20); }).observe(stage);
-  light.addEventListener('change', () => { palette(); paint(); if (still.matches) frame(20); });
-
-  // ---- one frame at time t (seconds)
-  const v = new THREE.Vector3();
-  function frame(t) {
-    seal.children.forEach(g => { if (g.userData.speed) g.rotation.z = t * g.userData.speed * TAU / 4; });
-    seal.rotation.x += ((-0.32 + aim.y * 0.5) - seal.rotation.x) * 0.04;
-    seal.rotation.y += ((aim.x * 0.7 + 0.18 * Math.sin(t * 0.2)) - seal.rotation.y) * 0.04;
-    had.scale.setScalar(0.2 + 0.05 * Math.sin(t * 1.6));
-    aethyrs.forEach(g => {
-      // LIL is nearest the centre of things, TEX nearest the earth: you fall inward
-      const z = ((g.userData.i * GAP + t * 0.22) % DEPTH + DEPTH) % DEPTH;
-      g.position.z = 2.2 - z; g.rotation.z = g.userData.i * 0.4 + t * 0.03 * (g.userData.i % 2 ? 1 : -1);
-      const fade = Math.min(1, z / 1.6) * Math.pow(1 - z / DEPTH, 1.4);
-      g.userData.line.material.opacity = 0.32 * fade * pal.k;
-      g.userData.text.material.opacity = 0.9 * fade * pal.k;
-    });
-    spirits.forEach(s => {
-      for (let j = 0; j < TRAIL; j++) { where(s, t - j * 0.03, v); s.pos.set([v.x, v.y, v.z], j * 3); }
-      s.head.position.set(s.pos[0], s.pos[1], s.pos[2]);
-      s.geo.attributes.position.needsUpdate = true;
-    });
-    stars.rotation.z = t * 0.004; stars.rotation.y = aim.x * 0.05;
+  const draw = (t, age) => {
+    const k = pal.k * Math.min(1, age / FADE, (CYCLE - age) / FADE);
+    flies.forEach(f => { f.mat.opacity = Math.max(0, k); f.head.material.opacity = Math.max(0, k); });
+    starMat.opacity = 0.38 * pal.k;
+    star.rotation.z = t * 0.03;
+    world.rotation.y += ((aim.x * 0.9 + t * 0.12) - world.rotation.y) * 0.05;
+    world.rotation.x += ((0.12 + aim.y * 0.5) - world.rotation.x) * 0.05;
     renderer.render(scene, camera);
-  }
+  };
+  new ResizeObserver(() => { size(); if (still.matches) draw(0, CYCLE / 2); }).observe(stage);
+  light.addEventListener('change', () => { paint(); if (still.matches) draw(0, CYCLE / 2); });
 
-  let visible = true, t0 = performance.now();
-  new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(stage);
   size();
-  if (still.matches) { frame(20); return; }
-  renderer.setAnimationLoop(now => { if (visible && !document.hidden) frame(20 + (now - t0) / 1000); });
+  if (still.matches) { for (let n = 0; n < TRAIL; n += STEPS) advance(STEPS); draw(0, CYCLE / 2); return; }
+
+  let visible = true, born = performance.now();
+  const t0 = born;
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(stage);
+  renderer.setAnimationLoop(now => {
+    if (!visible || document.hidden) return;
+    let age = (now - born) / 1000;
+    if (age > CYCLE) { reset(); born = now; age = 0; }
+    advance(STEPS);
+    draw((now - t0) / 1000, age);
+  });
 }
 
 if (stage) {
-  (document.fonts ? document.fonts.load('500 46px Garamond').catch(() => {}) : Promise.resolve()).then(() => {
-    try { start(); } catch (e) { stage.classList.remove('live'); console.warn('void: WebGL unavailable, keeping the still sigil', e); }
-  });
+  try { start(); } catch (e) { stage.classList.remove('live'); console.warn('void: WebGL unavailable, keeping the still star', e); }
 }
