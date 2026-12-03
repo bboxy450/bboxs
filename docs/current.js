@@ -182,7 +182,8 @@ if (ink) {
   const labels = phrases(phaseLabel, phases);
   const beats = [...steps.querySelectorAll('.breath-beats i')];
   const toggle = steps.querySelector('button');
-  const phaseTime = 4000;
+  const beatTime = 1000; // Each illuminated mark lasts one second.
+  const phaseTime = beats.length * beatTime;
   let elapsed = Number(steps.querySelector(':checked').value) * phaseTime;
   let playing = !reducedMotion.matches;
   let previous = null;
@@ -229,7 +230,7 @@ if (ink) {
       }
       canvas.setAttribute('aria-label', step.dataset.art);
     }
-    const nextBeat = Math.floor(within / 1000);
+    const nextBeat = Math.floor(within / beatTime);
     if (nextBeat !== beat) {
       beat = nextBeat;
       beats.forEach((mark, i) => mark.classList.toggle('lit', i === beat));
