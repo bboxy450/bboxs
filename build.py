@@ -4,7 +4,7 @@
 # Released under CC0. If you reuse this, please keep a credit and a link:
 # https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md
 """
-The whole site is four Markdown files and this script.
+The books and practice come from Markdown. The Current is a visual companion.
 
 books/law.md, books/lies.md   one entry per verse or chapter:
     ### I:57                  heading: the reference (Lies: "36 · Title")
@@ -228,10 +228,11 @@ def stamp(f):
 
 def page(name, title, desc, main, module=''):
     nav = ''.join(f'<a href="{f}.html"{" aria-current=page" if f == name else ""}>{t}</a>'
-                  for f, t in (('chaos', 'Chaos'), ('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
+                  for f, t in (('chaos', 'Chaos'), ('current', 'The Current'), ('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
     script = f'\n<script type="module" src="{stamp("void.js")}"></script>' if name == 'index' else ''
     for m in dict.fromkeys(['sigil.js'] + module.split()):  # sigil.js draws the heading sigils on every page
         script += f'\n<script type="module" src="{stamp(m)}"></script>'
+    motto = '' if name == 'current' else '<p class="motto">Nothing is true, everything is permitted. The map is not the territory.</p>\n'
     doc = f'''<!doctype html>
 <html lang="en">
 {CREDIT}
@@ -248,13 +249,12 @@ def page(name, title, desc, main, module=''):
 <link rel="preload" href="fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{stamp("style.css")}">{script}
-<a class="skip" href="#main">Skip to the text</a>
+<a class="skip" href="#main">Skip to content</a>
 <nav class="top" aria-label="Site"><a class="home" href="index.html" aria-label="Chaos, modernized: home">{MARK}<span>Chaos, modernized</span></a><div>{nav}</div></nav>
 <main id="main" class="{name}">
 {main}
 </main>
-<footer><p>Nothing is true, everything is permitted. The map is not the territory.</p>
-<p>Original texts are in the public domain. Readings, code and design are CC0. <a href="{REPO}">Source on GitHub</a></p></footer>
+<footer>{motto}<p>Original texts are in the public domain. Readings, code and design are CC0. <a href="{REPO}">Source on GitHub</a></p></footer>
 </html>
 '''
     (OUT / f'{name}.html').write_text(doc, encoding='utf-8')
@@ -314,6 +314,7 @@ def build_index():
     cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
     rows = ''.join(f'<a class="row" href="{f}.html"><span class="rt">{t}</span><span class="rd">{d}</span><span class="rc">{n}</span></a>' for f, n, t, d in (
         ('chaos', 'the practice', 'Chaos', 'Banishing, sigils, divination, the five models, a first month, and templates to copy.'),
+        ('current', 'the visual practice', 'The Current', 'Four movements from the Chaos practice, drawn for a daily return.'),
         ('law', '220 verses', 'The Book of the Law', 'Liber AL vel Legis, 1904. Three chapters on love, joy and force.'),
         ('lies', '92 chapters', 'The Book of Lies', 'Liber 333, 1913. Paradoxes, working rituals, sex jokes and love letters.'),
         ('tarot', '78 cards', 'The Thoth Tarot', 'What each card means, how it reads in a spread, and every verse that points at it.')))
@@ -366,7 +367,7 @@ def build_chaos():
         if not fenced and l.startswith('## '):
             heads.append(l[3:])
     jump = '<nav class="jump">' + ''.join(f'<a href="#{slug(h)}">{html.escape(h)}</a>' for h in heads) + '</nav>'
-    main = (f'<header class="book"><h1>{html.escape(lines[0][2:])}</h1>\n{prose(lines[1:cut], "chaos")}\n{jump}</header>\n'
+    main = (f'<header class="book"><h1>{html.escape(lines[0][2:])}</h1>\n{prose(lines[1:cut], "chaos")}\n<p><a href="current.html">The Current</a> is the visual companion.</p>\n{jump}</header>\n'
             f'<div class="about notes">\n{prose(lines[cut:], "chaos")}\n</div>')
     for mark, tool in (('{{sigil}}', SIGIL), ('{{oracle}}', ORACLE)):
         if f'<p>{mark}</p>' not in main:
@@ -375,6 +376,36 @@ def build_chaos():
     page('chaos', 'Chaos magic as a working practice',
          'Banishing, sigils with a builder, divination with Thoth and the I Ching, the five models of magic, a first month and templates.',
          main, module='sigil.js oracle.js charts.js')
+
+
+def build_current():
+    """Four movements of the Chaos practice, translated into a visual loop."""
+    movements = (
+        ('Arrive', 'Feel where your weight meets the ground.', 'Violet and pink filaments settle around a low basin, centred on a single point.'),
+        ('Aim', 'Give your attention to one thing.', 'Two bright loops cross at the centre and pull in opposite directions.'),
+        ('Release', 'Let your hands go slack.', 'An open spiral carries loose threads out from the centre.'),
+        ('Return', 'Notice what changed.', 'Uneven rings gather around the centre again.'),
+    )
+    controls = []
+    for i, (label, cue, art) in enumerate(movements):
+        checked = ' checked' if i == 0 else ''
+        controls.append(f'<label><input type="radio" name="movement" value="{i}"{checked} '
+                        f'data-cue="{html.escape(cue)}" data-art="{html.escape(art)}">'
+                        f'<span class="current-stop" aria-hidden="true"></span>{label}</label>')
+    _, cue, art = movements[0]
+    main = f'''<header class="current-copy">
+<h1>The Current</h1>
+<p class="current-cue" aria-live="polite">{html.escape(cue)}</p>
+</header>
+<div class="current-plate">
+{MARK}
+<canvas width="960" height="690" role="img" aria-label="{html.escape(art)}"></canvas>
+</div>
+<fieldset class="current-steps" aria-label="Movements of the practice" hidden>
+{''.join(controls)}
+</fieldset>'''
+    page('current', 'The Current · Chaos, modernized',
+         'A visual companion to Chaos practice. Arrive, aim, release and return.', main, module='current.js')
 
 
 def main():
@@ -393,6 +424,7 @@ def main():
     build_tarot(intro, suits)
     build_index()
     build_chaos()
+    build_current()
     for e in errors:
         print('ERROR', e, file=sys.stderr)
     used = sum(1 for c in cards.values() if c['refs'])

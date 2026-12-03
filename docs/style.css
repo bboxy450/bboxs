@@ -86,13 +86,13 @@ li::marker { color: var(--acid); }
 .skip:focus { left: 0; }
 
 /* rule 1: octarine as ink, for the largest words only */
-.hero h1, .book h1, .chapter h2, .suit h2, footer p:first-child {
+.hero h1, .book h1, .chapter h2, .suit h2, footer .motto {
   color: var(--uv); background: var(--oct) 0 50% / 220% 100%; -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; padding-bottom: .12em; animation: drift 16s ease-in-out infinite alternate;
 }
 @keyframes drift { to { background-position: 100% 50%; } }
 @media (forced-colors: active) {
-  .hero h1, .book h1, .chapter h2, .suit h2, footer p:first-child { background: none; -webkit-text-fill-color: currentColor; }
+  .hero h1, .book h1, .chapter h2, .suit h2, footer .motto { background: none; -webkit-text-fill-color: currentColor; }
   body::after { display: none; }
 }
 
@@ -131,7 +131,7 @@ li::marker { color: var(--acid); }
 
 main { max-width: 78rem; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 3rem) 6rem; }
 footer { border-top: 1px solid var(--line); padding: 3.5rem 1rem 4rem; text-align: center; color: var(--dim); font-size: 1rem; }
-footer p:first-child { font: italic clamp(1.6rem, 3.4vw, 2.6rem)/1.2 var(--text); max-width: 34rem; margin: 0 auto 1.5rem; }
+footer .motto { font: italic clamp(1.6rem, 3.4vw, 2.6rem)/1.2 var(--text); max-width: 34rem; margin: 0 auto 1.5rem; }
 
 /* ---------- front page ---------- */
 .hero {
@@ -151,7 +151,7 @@ svg.sigil { width: 100%; overflow: visible; fill: none; stroke: var(--uv); strok
 svg.sigil circle { stroke-width: .8; }
 svg.sigil .hex { stroke: var(--acid); stroke-width: 1.6; stroke-linecap: square; }
 
-/* the four doors: a counter, a title, a line, and octarine on the way in */
+/* the doors: a counter, a title, a line, and octarine on the way in */
 .rows { counter-reset: door; margin: 2rem 0 5rem; border-top: 1px solid var(--line); }
 .row {
   counter-increment: door; position: relative; display: grid; grid-template-columns: 3.2rem minmax(0, 1.1fr) minmax(0, 1fr) auto; align-items: baseline; gap: .6rem 2rem;
@@ -334,3 +334,126 @@ button:hover { --edge: var(--ink); --fill: var(--ink); }
 .oracle-hex p { margin: 0; align-self: center; color: var(--dim); }
 .oracle-note { color: var(--ink); margin: 0 0 1.2rem; }
 .oracle-note:empty { display: none; }
+
+
+/* The Current: an engraved plate with the four movements of a working.
+   Original design. Keep its credit if reused: https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md */
+.current {
+  display: grid;
+  grid-template: "words plate" 1fr "steps plate" auto / minmax(0, .37fr) minmax(0, 1fr);
+  gap: 1.5rem 2rem;
+  align-items: center;
+  max-width: 92rem;
+  min-height: calc(100svh - 5rem);
+  padding-block: clamp(2rem, 5vh, 4rem);
+}
+.current-copy { grid-area: words; }
+.current h1 {
+  max-width: 5ch;
+  margin: 0 0 1.4rem;
+  color: var(--ink);
+  font: 400 clamp(4.5rem, 8.4vw, 8rem)/.79 var(--text);
+  letter-spacing: -.055em;
+}
+.current-cue {
+  color: var(--dim);
+  font: 400 clamp(1.3rem, 2vw, 1.65rem)/1.3 var(--text);
+  max-width: 21ch;
+  min-height: 2.6em;
+  margin: 0;
+  text-wrap: pretty;
+}
+.current-plate {
+  --cut: 1.4rem;
+  grid-area: plate;
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  aspect-ratio: 960 / 690;
+  overflow: clip;
+  background: var(--line);
+  clip-path: var(--oct8);
+}
+.current-plate::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 1px;
+  clip-path: var(--oct8);
+  background: radial-gradient(ellipse at center, var(--glow-a), transparent 72%), var(--bg);
+}
+.current-plate .mark { width: 12%; height: auto; }
+.current-plate.is-drawn .mark { display: none; }
+.current-plate canvas { display: none; width: 100%; height: 100%; object-fit: contain; }
+.current-plate.is-drawn canvas { display: block; }
+
+.current-steps {
+  grid-area: steps;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .35rem 1rem;
+  margin: 0;
+  padding: .65rem 0 0;
+  min-width: 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.current-steps[hidden] { display: none; }
+.current-steps label {
+  position: relative;
+  display: flex;
+  gap: .55rem;
+  align-items: center;
+  padding: .55rem .25rem;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--dim);
+  font: 1rem/1.2 var(--plain);
+}
+.current-steps input { position: absolute; opacity: 0; }
+.current-stop {
+  --cut: .23rem;
+  position: relative;
+  flex: none;
+  inline-size: .9rem;
+  block-size: .9rem;
+  background: var(--uv);
+  clip-path: var(--oct8);
+}
+.current-stop::after {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  background: var(--bg);
+  clip-path: var(--oct8);
+}
+.current-steps input:checked + .current-stop { background: var(--acid); }
+.current-steps input:checked + .current-stop::after { inset: 3px; background: var(--acid); border: 1px solid var(--bg); }
+.current-steps label:has(:checked), .current-steps label:hover { color: var(--ink); }
+.current-steps label:has(:checked) { font-weight: 700; }
+.current-steps label:has(:focus-visible) { outline: 2px solid var(--uv); outline-offset: 1px; }
+.current + footer { padding-block: 1.4rem; }
+.current + footer p { margin: 0; }
+@media (forced-colors: active) {
+  .current-stop { display: none; }
+  .current-steps input { position: static; opacity: 1; margin: 0; }
+}
+
+@media (max-width: 54rem) {
+  .current {
+    grid-template: "words" auto "plate" auto "steps" auto / minmax(0, 1fr);
+    gap: 1.15rem;
+    align-content: center;
+    padding-block: 1.8rem;
+  }
+  .current h1 { max-width: none; font-size: clamp(3.75rem, 12vw, 6.2rem); margin-bottom: .7rem; }
+  .current-cue { max-width: none; min-height: 0; }
+  .current-plate { aspect-ratio: 1; }
+  .current-plate canvas { position: absolute; width: 112%; height: 112%; max-width: none; }
+  .current-steps { grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 0; }
+}
+@media (max-width: 23rem) {
+  .current-cue { min-height: 2.6em; }
+  .current-steps { grid-template-columns: repeat(2, 1fr); }
+}
