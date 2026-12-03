@@ -402,6 +402,10 @@ def build_current():
 <canvas width="960" height="690" role="img" aria-label="{html.escape(art)}"></canvas>
 </div>
 <fieldset class="current-steps" aria-label="Movements of the practice" hidden>
+<div class="current-pace">
+<span><span class="breath-phase" aria-live="polite">Inhale</span> <span aria-hidden="true">· <span class="breath-count">1</span> / 4</span></span>
+<button type="button">Play loop</button>
+</div>
 {''.join(controls)}
 </fieldset>'''
     page('current', 'The Current · Chaos, modernized',

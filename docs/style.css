@@ -399,6 +399,17 @@ button:hover { --edge: var(--ink); --fill: var(--ink); }
   border: 0;
   border-top: 1px solid var(--line);
 }
+.current-pace {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  color: var(--ink);
+  font: 1rem/1.2 var(--plain);
+  font-variant-numeric: tabular-nums;
+}
+.current-pace button { min-height: 44px; }
 .current-steps[hidden] { display: none; }
 .current-steps label {
   position: relative;

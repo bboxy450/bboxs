@@ -41,13 +41,28 @@ const paths = [
   },
 ];
 
-function trace(pointAt, samples) {
-  ink.beginPath();
-  for (let point = 0; point <= samples; point++) {
-    const [x, y] = pointAt(turn * point / samples);
-    if (point === 0) ink.moveTo(x, y);
-    else ink.lineTo(x, y);
+const filamentCount = 76;
+const samples = 144;
+const fleckCount = 1400;
+
+// Sample each engraving once. Matching offsets identify the same strand or
+// speck in all four shapes, including the join from Return back to Arrive.
+function sampleShape(path) {
+  const points = [];
+  for (let line = 1; line <= filamentCount; line++) {
+    for (let point = 0; point <= samples; point++) {
+      points.push(...path(turn * point / samples, line / filamentCount));
+    }
   }
+  let seed = 21;
+  const random = () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 2 ** 32);
+  for (let fleck = 0; fleck < fleckCount; fleck++) {
+    const [x, y] = path(random() * turn, random());
+    const spread = 50 * random() ** 2;
+    const angle = random() * turn;
+    points.push(x + spread * cos(angle), y + spread * sin(angle));
+  }
+  return Float32Array.from(points);
 }
 
 function dot(x, y, size) {
@@ -56,7 +71,7 @@ function dot(x, y, size) {
   ink.fill();
 }
 
-function draw(index) {
+function draw(shapes, index, progress) {
   const colors = getComputedStyle(plate);
   const color = name => colors.getPropertyValue('--' + name).trim();
   const orbit = ink.createLinearGradient(-320, 160, 300, -150);
@@ -92,26 +107,36 @@ function draw(index) {
   ink.lineTo(0, 312);
   ink.stroke();
 
-  // A fixed seed keeps the engraved grain stable between redraws.
-  let seed = 21 + index;
-  const random = () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 2 ** 32);
-  const path = paths[index];
+  const from = shapes[index];
+  const to = shapes[(index + 1) % shapes.length];
+  const mix = progress * progress * (3 - 2 * progress);
+  let offset = 0;
+  function coordinate() {
+    const at = offset++;
+    return from[at] + mix * (to[at] - from[at]);
+  }
+
+  ink.save();
+  // The bundle expands on the inhale, rests full, contracts, then rests empty.
+  const fullness = [0, 1, 1, 0];
+  const scale = .84 + .16 * (fullness[index] + mix * (fullness[(index + 1) % 4] - fullness[index]));
+  ink.scale(scale, scale);
   ink.strokeStyle = orbit;
   ink.fillStyle = orbit;
-  for (let filament = 1; filament <= 76; filament++) {
-    const i = filament / 76;
-    trace(t => path(t, i), 220);
-    ink.globalAlpha = filament % 9 === 0 ? .72 : .24 + .29 * random();
-    ink.lineWidth = filament % 9 === 0 ? 1.5 : .8;
+  for (let line = 1; line <= filamentCount; line++) {
+    ink.beginPath();
+    ink.moveTo(coordinate(), coordinate());
+    for (let point = 1; point <= samples; point++) ink.lineTo(coordinate(), coordinate());
+    ink.globalAlpha = line % 9 === 0 ? .72 : .34;
+    ink.lineWidth = line % 9 === 0 ? 1.5 : .8;
     ink.stroke();
   }
-  for (let fleck = 0; fleck < 2500; fleck++) {
-    const [x, y] = path(random() * turn, random());
-    const spread = 50 * random() ** 2;
-    const angle = random() * turn;
-    ink.globalAlpha = .14 + .53 * random();
-    dot(x + spread * cos(angle), y + spread * sin(angle), .35 + 1.55 * random() ** 3);
+  ink.globalAlpha = .5;
+  for (let fleck = 0; fleck < fleckCount; fleck++) {
+    const size = fleck % 7 === 0 ? 2.3 : 1.2;
+    ink.fillRect(coordinate(), coordinate(), size, size);
   }
+  ink.restore();
 
   ink.globalAlpha = .58;
   ink.strokeStyle = color('acid');
@@ -137,25 +162,71 @@ function draw(index) {
 }
 
 if (ink) {
-  let fade;
-  function show(step, animate = false) {
-    cue.textContent = step.dataset.cue;
-    canvas.setAttribute('aria-label', step.dataset.art);
-    draw(Number(step.value));
-    fade?.cancel();
-    if (animate && !reducedMotion.matches) {
-      fade = canvas.animate([{ opacity: .32 }, { opacity: 1 }],
-        { duration: 650, easing: 'cubic-bezier(.22, 1, .36, 1)' });
+  const shapes = paths.map(sampleShape);
+  const radios = [...steps.querySelectorAll('input')];
+  const phases = ['Inhale', 'Hold full', 'Exhale', 'Hold empty'];
+  const phaseLabel = steps.querySelector('.breath-phase');
+  const count = steps.querySelector('.breath-count');
+  const toggle = steps.querySelector('button');
+  const phaseTime = 4000;
+  let elapsed = Number(steps.querySelector(':checked').value) * phaseTime;
+  let playing = !reducedMotion.matches;
+  let previous = null;
+  let frame;
+  let lastPaint = -Infinity;
+  let phase = -1;
+
+  function paint(force = false) {
+    const index = Math.floor(elapsed / phaseTime);
+    const within = elapsed % phaseTime;
+    const changed = index !== phase;
+    if (changed) {
+      phase = index;
+      const step = radios[index];
+      step.checked = true;
+      cue.textContent = step.dataset.cue;
+      canvas.setAttribute('aria-label', step.dataset.art);
+      phaseLabel.textContent = phases[index];
+    }
+    const beat = String(1 + Math.floor(within / 1000));
+    if (count.textContent !== beat) count.textContent = beat;
+    if (force || changed || !reducedMotion.matches) {
+      draw(shapes, index, reducedMotion.matches ? 0 : within / phaseTime);
     }
   }
 
-  const selected = () => steps.querySelector(':checked');
-  show(selected());
+  function tick(now) {
+    if (previous !== null) elapsed = (elapsed + now - previous) % (phaseTime * phases.length);
+    previous = now;
+    if (now - lastPaint >= 32) {
+      paint();
+      lastPaint = now;
+    }
+    frame = requestAnimationFrame(tick);
+  }
+
+  function sync() {
+    cancelAnimationFrame(frame);
+    previous = null;
+    lastPaint = -Infinity;
+    toggle.textContent = playing ? 'Pause loop' : 'Play loop';
+    paint(true);
+    if (playing && !document.hidden) frame = requestAnimationFrame(tick);
+  }
+
+  toggle.addEventListener('click', () => { playing = !playing; sync(); });
+  steps.addEventListener('change', event => {
+    playing = false;
+    elapsed = Number(event.target.value) * phaseTime;
+    sync();
+  });
+  scheme.addEventListener('change', () => paint(true));
+  document.addEventListener('visibilitychange', sync);
+  reducedMotion.addEventListener('change', () => {
+    if (reducedMotion.matches) playing = false;
+    sync();
+  });
+  sync();
   plate.classList.add('is-drawn');
   steps.hidden = false;
-  steps.addEventListener('change', event => show(event.target, true));
-  scheme.addEventListener('change', () => show(selected()));
-  reducedMotion.addEventListener('change', event => {
-    if (event.matches) fade?.cancel();
-  });
 }
