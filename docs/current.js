@@ -109,7 +109,8 @@ function draw(shapes, index, progress) {
 
   const from = shapes[index];
   const to = shapes[(index + 1) % shapes.length];
-  const mix = progress * progress * (3 - 2 * progress);
+  // Zero velocity and acceleration where one breath meets the next.
+  const mix = progress ** 3 * (progress * (6 * progress - 15) + 10);
   let offset = 0;
   function coordinate() {
     const at = offset++;
@@ -164,17 +165,56 @@ function draw(shapes, index, progress) {
 if (ink) {
   const shapes = paths.map(sampleShape);
   const radios = [...steps.querySelectorAll('input')];
-  const phases = ['Inhale', 'Hold full', 'Exhale', 'Hold empty'];
+  const phases = ['Breathe in', 'Rest full', 'Breathe out', 'Rest empty'];
   const phaseLabel = steps.querySelector('.breath-phase');
-  const count = steps.querySelector('.breath-count');
+  // Stack the phrases in one grid cell so their longest line reserves its space.
+  function phrases(container, words) {
+    const layers = words.map((word, index) => {
+      const span = document.createElement('span');
+      span.textContent = word;
+      span.setAttribute('aria-hidden', String(index !== 0));
+      return span;
+    });
+    container.replaceChildren(...layers);
+    return layers;
+  }
+  const cues = phrases(cue, radios.map(step => step.dataset.cue));
+  const labels = phrases(phaseLabel, phases);
+  const beats = [...steps.querySelectorAll('.breath-beats i')];
   const toggle = steps.querySelector('button');
   const phaseTime = 4000;
   let elapsed = Number(steps.querySelector(':checked').value) * phaseTime;
   let playing = !reducedMotion.matches;
   let previous = null;
   let frame;
-  let lastPaint = -Infinity;
+  let beat = -1;
   let phase = -1;
+  let afterimage;
+
+  function dissolveDrawing() {
+    if (reducedMotion.matches) return;
+    const still = canvas.cloneNode(false);
+    still.setAttribute('aria-hidden', 'true');
+    const snapshot = still.getContext('2d');
+    if (!snapshot) return;
+    snapshot.globalAlpha = Number(getComputedStyle(canvas).opacity);
+    snapshot.drawImage(canvas, 0, 0);
+    if (afterimage) {
+      snapshot.globalAlpha = Number(getComputedStyle(afterimage).opacity);
+      snapshot.drawImage(afterimage, 0, 0);
+      afterimage.remove();
+    }
+    plate.append(still);
+    afterimage = still;
+    const timing = { duration: 900, easing: 'ease-in-out' };
+    canvas.getAnimations().forEach(animation => animation.cancel());
+    canvas.animate([{ opacity: 0 }, { opacity: 1 }], timing);
+    const fade = still.animate([{ opacity: 1 }, { opacity: 0 }], { ...timing, fill: 'forwards' });
+    fade.onfinish = () => {
+      still.remove();
+      if (afterimage === still) afterimage = undefined;
+    };
+  }
 
   function paint(force = false) {
     const index = Math.floor(elapsed / phaseTime);
@@ -184,12 +224,16 @@ if (ink) {
       phase = index;
       const step = radios[index];
       step.checked = true;
-      cue.textContent = step.dataset.cue;
+      for (const layers of [cues, labels]) {
+        layers.forEach((layer, i) => layer.setAttribute('aria-hidden', String(i !== index)));
+      }
       canvas.setAttribute('aria-label', step.dataset.art);
-      phaseLabel.textContent = phases[index];
     }
-    const beat = String(1 + Math.floor(within / 1000));
-    if (count.textContent !== beat) count.textContent = beat;
+    const nextBeat = Math.floor(within / 1000);
+    if (nextBeat !== beat) {
+      beat = nextBeat;
+      beats.forEach((mark, i) => mark.classList.toggle('lit', i === beat));
+    }
     if (force || changed || !reducedMotion.matches) {
       draw(shapes, index, reducedMotion.matches ? 0 : within / phaseTime);
     }
@@ -198,17 +242,13 @@ if (ink) {
   function tick(now) {
     if (previous !== null) elapsed = (elapsed + now - previous) % (phaseTime * phases.length);
     previous = now;
-    if (now - lastPaint >= 32) {
-      paint();
-      lastPaint = now;
-    }
+    paint();
     frame = requestAnimationFrame(tick);
   }
 
   function sync() {
     cancelAnimationFrame(frame);
     previous = null;
-    lastPaint = -Infinity;
     toggle.textContent = playing ? 'Pause loop' : 'Play loop';
     paint(true);
     if (playing && !document.hidden) frame = requestAnimationFrame(tick);
@@ -216,6 +256,7 @@ if (ink) {
 
   toggle.addEventListener('click', () => { playing = !playing; sync(); });
   steps.addEventListener('change', event => {
+    dissolveDrawing();
     playing = false;
     elapsed = Number(event.target.value) * phaseTime;
     sync();
@@ -223,7 +264,12 @@ if (ink) {
   scheme.addEventListener('change', () => paint(true));
   document.addEventListener('visibilitychange', sync);
   reducedMotion.addEventListener('change', () => {
-    if (reducedMotion.matches) playing = false;
+    if (reducedMotion.matches) {
+      playing = false;
+      canvas.getAnimations().forEach(animation => animation.cancel());
+      afterimage?.remove();
+      afterimage = undefined;
+    }
     sync();
   });
   sync();

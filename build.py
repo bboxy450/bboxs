@@ -403,7 +403,8 @@ def build_current():
 </div>
 <fieldset class="current-steps" aria-label="Movements of the practice" hidden>
 <div class="current-pace">
-<span><span class="breath-phase" aria-live="polite">Inhale</span> <span aria-hidden="true">· <span class="breath-count">1</span> / 4</span></span>
+<div><span class="breath-phase" aria-live="polite">Breathe in</span>
+<span class="breath-beats" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
 <button type="button">Play loop</button>
 </div>
 {''.join(controls)}
