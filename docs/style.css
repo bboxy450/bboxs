@@ -336,18 +336,19 @@ button:hover { --edge: var(--ink); --fill: var(--ink); }
 .oracle-note:empty { display: none; }
 
 
-/* The Current: an engraved plate with the four movements of a working.
+/* The Current’s ruled plate and equation readout.
    Original design. Keep its credit if reused: https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md */
 .current {
   display: grid;
-  grid-template: "words plate" 1fr "steps plate" auto / minmax(0, .37fr) minmax(0, 1fr);
-  gap: 1.5rem 2rem;
-  align-items: center;
+  grid-template: "words visual" auto "controls visual" auto / minmax(16rem, .38fr) minmax(0, 1fr);
+  gap: 1.5rem clamp(1.5rem, 4vw, 4rem);
+  align-content: center;
   max-width: 92rem;
   min-height: calc(100svh - 5rem);
   padding-block: clamp(2rem, 5vh, 4rem);
 }
-.current-copy { grid-area: words; }
+.current-copy { grid-area: words; align-self: end; }
+.current-visual { grid-area: visual; min-width: 0; margin: 0; }
 .current h1 {
   max-width: 5ch;
   margin: 0 0 1.4rem;
@@ -365,7 +366,6 @@ button:hover { --edge: var(--ink); --fill: var(--ink); }
 }
 .current-plate {
   --cut: 1.4rem;
-  grid-area: plate;
   position: relative;
   display: grid;
   place-items: center;
@@ -386,95 +386,116 @@ button:hover { --edge: var(--ink); --fill: var(--ink); }
 .current-plate .mark { width: 12%; height: auto; }
 .current-plate.is-drawn .mark { display: none; }
 .current-plate canvas { display: none; width: 100%; height: 100%; object-fit: contain; }
-.current-plate.is-drawn canvas { display: block; grid-area: 1 / 1; }
+.current-plate.is-drawn canvas { display: block; }
 
-.current-steps {
-  grid-area: steps;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: .35rem 1rem;
-  margin: 0;
-  padding: .65rem 0 0;
-  min-width: 0;
-  border: 0;
-  border-top: 1px solid var(--line);
-}
-.current-pace {
-  grid-column: 1 / -1;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: .5rem;
-  color: var(--ink);
-  font: 1rem/1.2 var(--plain);
-  font-variant-numeric: tabular-nums;
-}
-.current-cue, .breath-phase { display: grid; }
-:is(.current-cue, .breath-phase) > span { grid-area: 1 / 1; }
-:is(.current-cue, .breath-phase) > [aria-hidden=true] { opacity: 0; }
-.breath-beats { display: flex; gap: .32rem; margin-block: .35rem; }
-.breath-beats i { width: .65rem; height: 2px; background: var(--uv); opacity: .3; }
-.breath-beats .lit { opacity: 1; }
-@media (prefers-reduced-motion: no-preference) {
-  :is(.current-cue, .breath-phase) > span { transition: opacity .48s ease-in-out; }
-  :is(.current-cue, .breath-phase) > [aria-hidden=false] { transition: opacity .85s ease-in-out .28s; }
-  .breath-beats i, .current-stop, .current-stop::after { transition: opacity .55s ease-in-out, background-color .55s ease-in-out; }
-}
-.current-pace button { min-height: 44px; }
-.current-steps[hidden] { display: none; }
-.current-steps label {
-  position: relative;
-  display: flex;
-  gap: .55rem;
-  align-items: center;
-  padding: .55rem .25rem;
-  min-height: 44px;
-  cursor: pointer;
+
+.current-controls {
+  grid-area: controls;
+  align-self: start;
   color: var(--dim);
   font: 1rem/1.2 var(--plain);
 }
-.current-steps input { position: absolute; opacity: 0; }
-.current-stop {
-  --cut: .23rem;
+.current-pace { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.breath-phase { color: var(--ink); }
+.current-pace button {
+  --edge: var(--line);
+  --fill: var(--bg);
+  min-height: 44px;
+  color: var(--ink);
+  font-weight: 500;
+  padding-inline: .8rem;
+}
+.current-pace button:hover, .current-pace button:focus-visible { --edge: var(--uv); }
+.current-count { height: 2px; margin-top: .45rem; background: var(--line); }
+.current-count span { display: block; height: 100%; background: var(--oct); transform-origin: left; }
+.current-steps {
+  display: grid;
+  grid-template-columns: repeat(4, max-content);
+  justify-content: space-between;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  border: 0;
+}
+.current-steps label {
   position: relative;
-  flex: none;
-  inline-size: .9rem;
-  block-size: .9rem;
-  background: var(--uv);
-  clip-path: var(--oct8);
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: .12rem;
+  cursor: pointer;
 }
-.current-stop::after {
-  content: "";
-  position: absolute;
-  inset: 1px;
-  background: var(--bg);
-  clip-path: var(--oct8);
+.current-steps input { position: absolute; opacity: 0; }
+.current-steps input:checked + span {
+  color: var(--ink);
+  text-decoration: underline .13rem var(--acid);
+  text-underline-offset: .43rem;
 }
-.current-steps input:checked + .current-stop { background: var(--acid); }
-.current-steps input:checked + .current-stop::after { inset: 3px; background: var(--acid); border: 1px solid var(--bg); }
-.current-steps label:has(:checked), .current-steps label:hover { color: var(--ink); }
+.current-steps label:hover { color: var(--ink); }
 .current-steps label:has(:focus-visible) { outline: 2px solid var(--uv); outline-offset: 1px; }
+.current-caption {
+  display: grid;
+  gap: .55rem;
+  padding: .85rem .2rem 0;
+  color: var(--dim);
+  font: .875rem/1.4 var(--plain);
+}
+.current-equations { display: grid; }
+.current-equation {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  justify-content: space-between;
+  align-content: start;
+  gap: .3rem 1rem;
+  color: var(--ink);
+  font-size: 1rem;
+}
+.current-equation strong { color: var(--uv); font-weight: 600; }
+.current-equation div { display: flex; flex-wrap: wrap; justify-content: end; gap: .15rem 1rem; }
+.current-equation span { white-space: nowrap; }
+.current-equation[aria-hidden=true] { opacity: 0; visibility: hidden; }
+.current-blend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .2rem .85rem;
+  padding-top: .45rem;
+  border-top: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+.current-weight { margin-inline-start: auto; color: var(--acid); }
+.current-variables { margin: 0; text-wrap: pretty; }
+.current-controls[hidden], .current-blend[hidden] { display: none; }
 .current + footer { padding-block: 1.4rem; }
 .current + footer p { margin: 0; }
-@media (forced-colors: active) {
-  .current-stop { display: none; }
-  .current-steps input { position: static; opacity: 1; margin: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .current-equation { transition: opacity .27s cubic-bezier(.22, 1, .36, 1) .16s, visibility 0s .16s; }
+  .current-equation[aria-hidden=true] {
+    transition: opacity .16s cubic-bezier(.22, 1, .36, 1), visibility 0s .16s;
+  }
 }
-
+@media (prefers-reduced-motion: reduce) {
+  .current-count span { visibility: hidden; }
+}
+@media (forced-colors: active) {
+  .current-steps input:checked + span { text-decoration-color: Highlight; }
+}
+@media (max-width: 62rem) {
+  .current-equation { grid-template-columns: 1fr; }
+  .current-equation div { justify-content: start; }
+}
 @media (max-width: 54rem) {
   .current {
-    grid-template: "words" auto "plate" auto "steps" auto / minmax(0, 1fr);
-    gap: 1.15rem;
-    align-content: center;
+    grid-template: "words" "controls" "visual" / minmax(0, 1fr);
+    gap: 1rem;
     padding-block: 1.8rem;
   }
   .current h1 { max-width: none; font-size: clamp(3.75rem, 12vw, 6.2rem); margin-bottom: .7rem; }
   .current-cue { max-width: none; min-height: 0; }
   .current-plate { aspect-ratio: 1; }
   .current-plate canvas { position: absolute; width: 112%; height: 112%; max-width: none; }
-  .current-steps { grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 0; }
 }
-@media (max-width: 23rem) {
+@media (max-width: 24rem) {
   .current-cue { min-height: 2.6em; }
-  .current-steps { grid-template-columns: repeat(2, 1fr); }
 }

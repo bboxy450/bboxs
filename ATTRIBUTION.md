@@ -17,6 +17,7 @@
 | `docs/vendor/three.module.min.js` | three.js r170, the three.js authors. Copied from the npm package. | MIT |
 | `docs/vendor/pele/` | [Pele](https://pele.run) 1.13.0 by kepano for Obsidian, a Mermaid renderer. Copied from the npm package (`pele-1.13.0.tgz`, sha256 `00f879d8…7414bd`): `core.js`, the flowchart, mindmap, timeline, quadrant chart and pie modules, and the chunks they import. | MIT; the licence file is alongside |
 | Fonts in `docs/fonts/` | Atkinson Hyperlegible Next (Braille Institute of America) and EB Garamond (Georg Duffner, Octavio Pardo). Copied from Google Fonts. | SIL Open Font License 1.1 |
+| The Current’s equation-driven graphics and controls | Original implementation for Chaos, modernized with Codex. The design uses standard parametric curve families and polynomial interpolation. | CC0 1.0 |
 | Readings, tarot notes, `AGENTS.md`, `build.py`, `docs/style.css` | Written for this project with an AI model (Claude), 2026, and independently reviewed by GPT-6.2-Astra, which also revised the readings against the sources listed below. The Law readings were condensed in a subsequent Codex pass. On 2026-11-29 Claude refined the Law and Lies readings and rewrote the tarot notes against the commentaries listed below. | CC0 1.0 |
 
 Two departures from the 1913 pages of *The Book of Lies*: the endnotes are left out, and four things that are pictures or typesetting in the original (the seal in chapter 49, the photograph in chapter 77, the sigil in chapter 87, the braces in chapter 47) are described in square brackets.

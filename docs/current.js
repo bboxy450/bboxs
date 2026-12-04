@@ -5,65 +5,63 @@
 const plate = document.querySelector('.current-plate');
 const canvas = plate.querySelector('canvas');
 const ink = canvas.getContext('2d');
-const steps = document.querySelector('.current-steps');
-const cue = document.querySelector('.current-cue');
-const scheme = matchMedia('(prefers-color-scheme: light)');
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const { sin, cos, PI } = Math;
 const turn = 2 * PI;
+const filamentCount = 52;
+const samples = 145;
+const fleckCount = 760;
+const unit = 265;
 
-// Each view bends the same bundle of filaments. The middle stays in place.
-const paths = [
-  // Arrive: a low basin around the body's vertical axis.
-  (t, i) => {
-    const r = .24 + .76 * i;
-    return [r * (370 * cos(t) + 27 * sin(3 * t)),
-      r * (108 * sin(t) + 58 * cos(2 * t + .8 * i)) + 55 * (i - .5)];
+// These are the equations printed on the plate. t follows a strand, s picks
+// the strand, and phi is the angle of the 24-second clock.
+const curves = [
+  (t, s, phi) => {
+    const r = s * (1 + .16 * cos(3 * t - phi - 2 * s));
+    return [1.16 * r * cos(t), .61 * r * sin(t)];
   },
-  // Aim: two lobes pull against the same point.
-  (t, i) => {
-    const r = .24 + .76 * i;
-    const x = r * (236 * sin(t) + 82 * sin(3 * t + 1.9 * i));
-    const y = r * (136 * sin(2 * t) + 28 * cos(t + 4 * i));
-    return [x + .62 * y, y - .43 * x];
+  (t, s, phi) => [s * sin(2 * t + phi + 2 * s), .85 * s * sin(3 * t)],
+  (t, s, phi) => {
+    const r = s * t / turn;
+    const a = (1.75 + s / 2) * t + phi + 3 * s;
+    return [1.13 * r * cos(a), .86 * r * sin(a)];
   },
-  // Release: an open coil sends its loose ends outward.
-  (t, i) => {
-    const a = t * (1.22 + .24 * i) + 1.8 * i;
-    const r = (t / turn) ** 1.14 * (146 + 222 * i);
-    return [r * cos(a), .68 * r * sin(a) - .18 * r * cos(a)];
-  },
-  // Return: paths cross and settle into repeating, imperfect rings.
-  (t, i) => {
-    const r = .20 + .80 * i;
-    return [r * (269 * cos(t) + 66 * sin(2 * t + 1.8 * i)),
-      r * (175 * sin(t) + 41 * cos(3 * t + 1.2 * i) - 58 * cos(t))];
+  (t, s, phi) => {
+    const r = s * cos(4 * t + 2 * s);
+    const a = t + .22 * sin(phi + 3 * s);
+    return [r * cos(a), r * sin(a)];
   },
 ];
 
-const filamentCount = 76;
-const samples = 144;
-const fleckCount = 1400;
-
-// Sample each engraving once. Matching offsets identify the same strand or
-// speck in all four shapes, including the join from Return back to Arrive.
-function sampleShape(path) {
-  const points = [];
-  for (let line = 1; line <= filamentCount; line++) {
-    for (let point = 0; point <= samples; point++) {
-      points.push(...path(turn * point / samples, line / filamentCount));
-    }
+// Shared parameter samples keep every strand and fleck matched during a morph.
+const parameters = [];
+for (let line = 0; line < filamentCount; line++) {
+  const s = .24 + .76 * line / (filamentCount - 1);
+  for (let point = 0; point < samples; point++) {
+    parameters.push([turn * point / (samples - 1), s, 0, 0]);
   }
-  let seed = 21;
-  const random = () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 2 ** 32);
-  for (let fleck = 0; fleck < fleckCount; fleck++) {
-    const [x, y] = path(random() * turn, random());
-    const spread = 50 * random() ** 2;
-    const angle = random() * turn;
-    points.push(x + spread * cos(angle), y + spread * sin(angle));
-  }
-  return Float32Array.from(points);
 }
+let seed = 21;
+const random = () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 2 ** 32);
+for (let fleck = 0; fleck < fleckCount; fleck++) {
+  const t = random() * turn;
+  const s = .24 + .76 * random();
+  const spread = 37 * random() ** 2;
+  const a = random() * turn;
+  parameters.push([t, s, spread * cos(a), spread * sin(a)]);
+}
+
+function sampleShape(curve, phi, scale, points) {
+  let offset = 0;
+  for (const [t, s, dx, dy] of parameters) {
+    const [x, y] = curve(t, s, phi);
+    points[offset++] = scale * (unit * x + dx);
+    points[offset++] = scale * (unit * y + dy);
+  }
+}
+
+// Smootherstep meets both endpoints with zero first and second derivatives.
+const smooth = p => p ** 3 * (p * (6 * p - 15) + 10);
+const lerp = (from, to, weight) => from + weight * (to - from);
 
 function dot(x, y, size) {
   ink.beginPath();
@@ -71,10 +69,10 @@ function dot(x, y, size) {
   ink.fill();
 }
 
-function draw(shapes, index, progress) {
+function draw(points) {
   const colors = getComputedStyle(plate);
   const color = name => colors.getPropertyValue('--' + name).trim();
-  const orbit = ink.createLinearGradient(-320, 160, 300, -150);
+  const orbit = ink.createLinearGradient(-320, -160, 300, 150);
   orbit.addColorStop(0, color('uv'));
   orbit.addColorStop(.50, color('hot'));
   orbit.addColorStop(1, color('acid'));
@@ -82,6 +80,7 @@ function draw(shapes, index, progress) {
   ink.clearRect(0, 0, canvas.width, canvas.height);
   ink.save();
   ink.translate(canvas.width / 2, canvas.height / 2);
+  ink.scale(1, -1);
 
   // The ruled plate stays fixed while the view changes.
   ink.strokeStyle = color('uv');
@@ -107,37 +106,25 @@ function draw(shapes, index, progress) {
   ink.lineTo(0, 312);
   ink.stroke();
 
-  const from = shapes[index];
-  const to = shapes[(index + 1) % shapes.length];
-  // Zero velocity and acceleration where one breath meets the next.
-  const mix = progress ** 3 * (progress * (6 * progress - 15) + 10);
   let offset = 0;
-  function coordinate() {
-    const at = offset++;
-    return from[at] + mix * (to[at] - from[at]);
-  }
-
-  ink.save();
-  // The bundle expands on the inhale, rests full, contracts, then rests empty.
-  const fullness = [0, 1, 1, 0];
-  const scale = .84 + .16 * (fullness[index] + mix * (fullness[(index + 1) % 4] - fullness[index]));
-  ink.scale(scale, scale);
   ink.strokeStyle = orbit;
   ink.fillStyle = orbit;
-  for (let line = 1; line <= filamentCount; line++) {
+  for (let line = 0; line < filamentCount; line++) {
+    const accent = line % 8 === 3 || line === filamentCount - 1;
     ink.beginPath();
-    ink.moveTo(coordinate(), coordinate());
-    for (let point = 1; point <= samples; point++) ink.lineTo(coordinate(), coordinate());
-    ink.globalAlpha = line % 9 === 0 ? .72 : .34;
-    ink.lineWidth = line % 9 === 0 ? 1.5 : .8;
+    ink.moveTo(points[offset++], points[offset++]);
+    for (let point = 1; point < samples; point++) {
+      ink.lineTo(points[offset++], points[offset++]);
+    }
+    ink.globalAlpha = accent ? .84 : .35;
+    ink.lineWidth = accent ? 1.55 : .8;
     ink.stroke();
   }
-  ink.globalAlpha = .5;
+  ink.globalAlpha = .58;
   for (let fleck = 0; fleck < fleckCount; fleck++) {
-    const size = fleck % 7 === 0 ? 2.3 : 1.2;
-    ink.fillRect(coordinate(), coordinate(), size, size);
+    const size = fleck % 7 === 0 ? 2.2 : 1.1;
+    ink.fillRect(points[offset++], points[offset++], size, size);
   }
-  ink.restore();
 
   ink.globalAlpha = .58;
   ink.strokeStyle = color('acid');
@@ -163,101 +150,104 @@ function draw(shapes, index, progress) {
 }
 
 if (ink) {
-  const shapes = paths.map(sampleShape);
+  const controls = document.querySelector('.current-controls');
+  const steps = controls.querySelector('.current-steps');
   const radios = [...steps.querySelectorAll('input')];
-  const phases = ['Breathe in', 'Rest full', 'Breathe out', 'Rest empty'];
-  const phaseLabel = steps.querySelector('.breath-phase');
-  // Stack the phrases in one grid cell so their longest line reserves its space.
-  function phrases(container, words) {
-    const layers = words.map((word, index) => {
-      const span = document.createElement('span');
-      span.textContent = word;
-      span.setAttribute('aria-hidden', String(index !== 0));
-      return span;
-    });
-    container.replaceChildren(...layers);
-    return layers;
-  }
-  const cues = phrases(cue, radios.map(step => step.dataset.cue));
-  const labels = phrases(phaseLabel, phases);
-  const beats = [...steps.querySelectorAll('.breath-beats i')];
-  const toggle = steps.querySelector('button');
-  const beatTime = 1000; // Each illuminated mark lasts one second.
-  const phaseTime = beats.length * beatTime;
+  const toggle = controls.querySelector('button');
+  const meter = controls.querySelector('.current-count span');
+  const phaseLabel = controls.querySelector('.breath-phase');
+  const cue = document.querySelector('.current-cue');
+  const equations = [...document.querySelectorAll('.current-equation')];
+  const blend = document.querySelector('.current-blend');
+  const pair = blend.querySelector('.current-pair');
+  const weightLabel = blend.querySelector('.current-weight');
+  const scheme = matchMedia('(prefers-color-scheme: light)');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const phaseTime = 6000;
+  const loopTime = phaseTime * curves.length;
+  const manualTime = 1250;
+  const fullness = [0, 1, 1, 0];
+  const first = new Float32Array(parameters.length * 2);
+  const second = new Float32Array(first.length);
+  const drawing = new Float32Array(first.length);
   let elapsed = Number(steps.querySelector(':checked').value) * phaseTime;
   let playing = !reducedMotion.matches;
   let previous = null;
   let frame;
-  let beat = -1;
   let phase = -1;
-  let afterimage;
-
-  function dissolveDrawing() {
-    if (reducedMotion.matches) return;
-    const still = canvas.cloneNode(false);
-    still.setAttribute('aria-hidden', 'true');
-    const snapshot = still.getContext('2d');
-    if (!snapshot) return;
-    snapshot.globalAlpha = Number(getComputedStyle(canvas).opacity);
-    snapshot.drawImage(canvas, 0, 0);
-    if (afterimage) {
-      snapshot.globalAlpha = Number(getComputedStyle(afterimage).opacity);
-      snapshot.drawImage(afterimage, 0, 0);
-      afterimage.remove();
-    }
-    plate.append(still);
-    afterimage = still;
-    const timing = { duration: 900, easing: 'ease-in-out' };
-    canvas.getAnimations().forEach(animation => animation.cancel());
-    canvas.animate([{ opacity: 0 }, { opacity: 1 }], timing);
-    const fade = still.animate([{ opacity: 1 }, { opacity: 0 }], { ...timing, fill: 'forwards' });
-    fade.onfinish = () => {
-      still.remove();
-      if (afterimage === still) afterimage = undefined;
-    };
-  }
+  let transition;
 
   function paint(force = false) {
     const index = Math.floor(elapsed / phaseTime);
-    const within = elapsed % phaseTime;
-    const changed = index !== phase;
-    if (changed) {
+    const next = (index + 1) % curves.length;
+    const breath = elapsed % phaseTime / phaseTime;
+    const phaseChanged = index !== phase;
+    if (phaseChanged) {
       phase = index;
       const step = radios[index];
       step.checked = true;
-      for (const layers of [cues, labels]) {
-        layers.forEach((layer, i) => layer.setAttribute('aria-hidden', String(i !== index)));
-      }
+      cue.textContent = step.dataset.cue;
+      phaseLabel.textContent = step.dataset.phase;
       canvas.setAttribute('aria-label', step.dataset.art);
+      equations.forEach((equation, i) => equation.setAttribute('aria-hidden', String(i !== index)));
     }
-    const nextBeat = Math.floor(within / beatTime);
-    if (nextBeat !== beat) {
-      beat = nextBeat;
-      beats.forEach((mark, i) => mark.classList.toggle('lit', i === beat));
+    meter.style.transform = 'scaleX(' + breath + ')';
+
+    const still = reducedMotion.matches;
+    const phaseBlend = still ? 0 : smooth(Math.max(0, (breath - 1 / 3) * 1.5));
+    const weight = transition ? smooth(transition.age / manualTime) : phaseBlend;
+    const fromName = transition ? 'Current shape' : radios[index].dataset.name;
+    const toName = radios[transition ? index : next].dataset.name;
+    const name = weight > 0 || transition ? fromName + ' → ' + toName : fromName;
+    const reading = 'λ = ' + weight.toFixed(2);
+    if (pair.textContent !== name) pair.textContent = name;
+    if (weightLabel.textContent !== reading) weightLabel.textContent = reading;
+
+    if (!force && !phaseChanged && still) return;
+    const clock = elapsed / loopTime;
+    const phi = turn * clock;
+    const scale = .84 + .16 * lerp(fullness[index], fullness[next], still ? 0 : smooth(breath));
+    const from = transition ? transition.from : first;
+    if (transition) {
+      sampleShape(curves[index], phi, scale, second);
+    } else {
+      sampleShape(curves[index], phi, scale, first);
+      if (weight > 0) sampleShape(curves[next], phi, scale, second);
     }
-    if (force || changed || !reducedMotion.matches) {
-      draw(shapes, index, reducedMotion.matches ? 0 : within / phaseTime);
+    if (weight === 0) {
+      drawing.set(from);
+    } else {
+      for (let offset = 0; offset < drawing.length; offset++) {
+        drawing[offset] = lerp(from[offset], second[offset], weight);
+      }
     }
+    draw(drawing);
   }
 
   function tick(now) {
-    if (previous !== null) elapsed = (elapsed + now - previous) % (phaseTime * phases.length);
+    const delta = previous === null ? 0 : now - previous;
     previous = now;
+    if (transition) {
+      transition.age += delta;
+      if (transition.age >= manualTime) transition = undefined;
+    } else if (playing) {
+      elapsed = (elapsed + delta) % loopTime;
+    }
     paint();
-    frame = requestAnimationFrame(tick);
+    if (playing || transition) frame = requestAnimationFrame(tick);
   }
 
   function sync() {
     cancelAnimationFrame(frame);
     previous = null;
-    toggle.textContent = playing ? 'Pause loop' : 'Play loop';
+    toggle.textContent = playing ? 'Pause' : 'Play';
     paint(true);
-    if (playing && !document.hidden) frame = requestAnimationFrame(tick);
+    if ((playing || transition) && !document.hidden) frame = requestAnimationFrame(tick);
   }
 
   toggle.addEventListener('click', () => { playing = !playing; sync(); });
   steps.addEventListener('change', event => {
-    dissolveDrawing();
+    transition = reducedMotion.matches ? undefined : { from: drawing.slice(), age: 0 };
     playing = false;
     elapsed = Number(event.target.value) * phaseTime;
     sync();
@@ -267,13 +257,12 @@ if (ink) {
   reducedMotion.addEventListener('change', () => {
     if (reducedMotion.matches) {
       playing = false;
-      canvas.getAnimations().forEach(animation => animation.cancel());
-      afterimage?.remove();
-      afterimage = undefined;
+      transition = undefined;
     }
     sync();
   });
   sync();
   plate.classList.add('is-drawn');
-  steps.hidden = false;
+  blend.hidden = false;
+  controls.hidden = false;
 }

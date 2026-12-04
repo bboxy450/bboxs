@@ -381,34 +381,59 @@ def build_chaos():
 def build_current():
     """Four movements of the Chaos practice, translated into a visual loop."""
     movements = (
-        ('Arrive', 'Feel where your weight meets the ground.', 'Violet and pink filaments settle around a low basin, centred on a single point.'),
-        ('Aim', 'Give your attention to one thing.', 'Two bright loops cross at the centre and pull in opposite directions.'),
-        ('Release', 'Let your hands go slack.', 'An open spiral carries loose threads out from the centre.'),
-        ('Return', 'Notice what changed.', 'Uneven rings gather around the centre again.'),
+        ('Arrive', 'Breathe in', 'Feel where your weight meets the ground.',
+         'A ripple travels around nested ellipses.', 'Rippled ellipse',
+         ('r = s(1 + 0.16 cos(3t − φ − 2s))', 'x = 1.16r cos t', 'y = 0.61r sin t')),
+        ('Aim', 'Rest full', 'Give your attention to one thing.',
+         'Two waves weave through each other as their phase shifts.', 'Lissajous curve',
+         ('x = s sin(2t + φ + 2s)', 'y = 0.85s sin(3t)')),
+        ('Release', 'Breathe out', 'Let your hands go slack.',
+         'An open spiral turns, carrying its loose ends outward.', 'Archimedean spiral',
+         ('r = st / 2π', 'a = (1.75 + s/2)t + φ + 3s', 'x = 1.13r cos a', 'y = 0.86r sin a')),
+        ('Return', 'Rest empty', 'Notice what changed.',
+         'An eight-petalled rose twists back and forth.', 'Polar rose',
+         ('r = s cos(4t + 2s)', 'a = t + 0.22 sin(φ + 3s)', 'x = r cos a', 'y = r sin a')),
     )
-    controls = []
-    for i, (label, cue, art) in enumerate(movements):
+    controls, equations = [], []
+    for i, (label, phase, cue, art, name, formulas) in enumerate(movements):
         checked = ' checked' if i == 0 else ''
+        inactive = ' aria-hidden="true"' if i else ''
         controls.append(f'<label><input type="radio" name="movement" value="{i}"{checked} '
-                        f'data-cue="{html.escape(cue)}" data-art="{html.escape(art)}">'
-                        f'<span class="current-stop" aria-hidden="true"></span>{label}</label>')
-    _, cue, art = movements[0]
+                        f'data-name="{label}" data-phase="{phase}" data-cue="{html.escape(cue)}" '
+                        f'data-art="{html.escape(art)}"><span>{label}</span></label>')
+        lines = ''.join(f'<span>{html.escape(formula)}</span>' for formula in formulas)
+        equations.append(f'<div class="current-equation"{inactive}>'
+                         f'<strong>{name}</strong><div>{lines}</div></div>')
+    _, phase, cue, art, _, _ = movements[0]
     main = f'''<header class="current-copy">
 <h1>The Current</h1>
 <p class="current-cue" aria-live="polite">{html.escape(cue)}</p>
 </header>
+<div class="current-controls" hidden>
+<div class="current-pace">
+<span class="breath-phase" aria-live="polite">{phase}</span>
+<button type="button">Play</button>
+</div>
+<div class="current-count" aria-hidden="true"><span></span></div>
+<fieldset class="current-steps" aria-label="Movements of the practice">
+{''.join(controls)}
+</fieldset>
+</div>
+<figure class="current-visual">
 <div class="current-plate">
 {MARK}
 <canvas width="960" height="690" role="img" aria-label="{html.escape(art)}"></canvas>
 </div>
-<fieldset class="current-steps" aria-label="Movements of the practice" hidden>
-<div class="current-pace">
-<div><span class="breath-phase" aria-live="polite">Breathe in</span>
-<span class="breath-beats" aria-hidden="true">{'<i></i>' * 6}</span></div>
-<button type="button">Play loop</button>
+<figcaption class="current-caption">
+<div class="current-equations" aria-live="polite">{''.join(equations)}</div>
+<div class="current-blend" hidden>
+<span>P = (1 − λ)P₀ + λP₁</span>
+<span class="current-pair"></span>
+<span class="current-weight"></span>
 </div>
-{''.join(controls)}
-</fieldset>'''
+<p class="current-variables">t traces each strand from 0 to 2π, s sets its scale (0.24 to 1), and φ turns once in 24 seconds. λ eases from one curve to the next.</p>
+</figcaption>
+</figure>'''
     page('current', 'The Current · Chaos, modernized',
          'A visual companion to Chaos practice. Arrive, aim, release and return.', main, module='current.js')
 
