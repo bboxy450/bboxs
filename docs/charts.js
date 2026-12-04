@@ -16,6 +16,9 @@ import timeline from './vendor/pele/diagrams/timeline.js';
 import quadrant from './vendor/pele/diagrams/quadrantChart.js';
 import pie from './vendor/pele/diagrams/pie.js';
 
+// Smooth jumps pass lazy images that resize the page before the jump finishes.
+document.documentElement.style.scrollBehavior = 'auto';
+
 register(flowchart, mindmap, timeline, quadrant, pie);
 
 for (const pre of document.querySelectorAll('pre.mermaid')) {
