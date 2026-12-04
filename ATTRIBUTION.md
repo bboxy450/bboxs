@@ -27,6 +27,8 @@ Two departures from the 1913 pages of *The Book of Lies*: the endnotes are left 
 
 - The Current (`docs/current.js` and its page and styling) is original work made with Codex. Its four scenes are inspired by the practice loop and banishing in `books/chaos.md`. The browser draws the art from original equations and morphs the four forms through a slower box breath, with six seconds on each of its four sides. The cues dissolve between phases and each illuminated mark lasts one second. The equal-phase pattern follows [Northwestern Medicine’s box breathing guide](https://www.nm.org/healthbeat/healthy-tips/4-breathing-techniques-for-better-health), which describes the usual four-second count. CC0 1.0.
 
+- The pathworking section draws its historical examples from the Golden Dawn's [Flying Roll IV](https://hermeticgoldendawn.org/the-flying-rolls/flying-roll-blank-part-blank/) (Tarot as a starting point) and [Flying Roll XI](https://hermeticgoldendawn.org/the-flying-rolls/flying-roll-xi/) (Tau between Malkuth and Yesod), and from Crowley's [*Liber O*, I and V](https://keepsilence.org/the-equinox/1.2/liber-o_low.pdf) (how to treat and record a vision). The five-minute doorway exercise was written for Chaos, modernized with Codex. CC0 1.0.
+
 ## Sources used for the corrections
 
 - The Old and New Comments on the Book of the Law give Crowley’s arithmetic at II:16, his English letter assignments at II:55, and his defence of eugenic killing at III:18. The compilation identifies subsequent commentators separately. [Collected comments](https://downloads.seaverns.com/Library/Occult/Crowley/Liber_AL_Commented.pdf)

@@ -35,6 +35,8 @@ mindmap
     Divination
       Thoth
       I Ching
+    Pathworking
+      Enter, explore, return
     Month
       Daily stack
       First week
@@ -267,6 +269,7 @@ flowchart LR
 | Invocation | Call a god or character into yourself and act from it | Borrowing a way of being you don't have yet |
 | Evocation, servitors | Split off part of your mind, name it, give it one job | Habits, attention, things you want handled without thinking |
 | Divination | Put a question beside a card or a hexagram | Hearing what you half know; aiming and reading a working |
+| Pathworking | Enter and explore a scene built around a symbol | Notice how you respond to a situation before you act |
 | Diary | Date, act, state, outcome | The only thing here that stops you fooling yourself |
 
 Carroll also sorts magic into eight colours by purpose. It is a filing system. Use it to see which part of your life you never work on.
@@ -799,6 +802,22 @@ The buttons use the browser's secure random source. Real cards and coins put you
 5. Then the book. Thoth: the title, the neighbours, the notes. I Ching: the hexagram, then only the moving lines.
 6. End with one action and a date.
 7. Log it, and come back on the date.
+
+## Pathworking
+
+Pathworking is a deliberate journey through an imagined place. You pick a symbol, give it a setting, and explore the setting from inside. A door, a path or a Tarot card gives your attention somewhere to return when it wanders. You choose the starting point and leave room for the scene to surprise you.
+
+The Golden Dawn used Tarot trumps in its spirit-vision exercises. On its Tree of Life, a path is a link between two stations. Tau joins Malkuth to Yesod and goes with [The Universe](https://bboxy450.github.io/bboxs/tarot.html#the-universe) in the Thoth deck. That's one map. For a chaos working, pick a symbol that fits the job and see what happens when you spend time with it. Crowley's [*Liber O*, sections I and V](https://keepsilence.org/the-equinox/1.2/liber-o_low.pdf) describes travelling in an imagined body and warns against taking what you meet as objectively real.
+
+### A five-minute pathworking
+
+1. Write one question about something you can act on. Try *How do I feel about asking for help?* Banish, sit down, and set a five-minute timer.
+2. Picture a familiar door. Feel the handle and open it onto a short path. Walk to the first bend. If pictures come poorly, use the feel of the handle, the sound of your steps or a few words about where you are.
+3. Stop at the bend and ask your question once. Notice what happens in the scene and in your body. Log a blank if nothing comes.
+4. When the timer goes, walk back through the door, open your eyes, feel your feet on the floor, and close with the banishing. If the scene gets too intense, open your eyes and come back to the room straight away.
+5. Write down what happened before you decide what it means. Then choose one small action. For this question, draft one sentence asking someone for a specific kind of help.
+
+In a reading you ask what a card brings to a question. In pathworking you spend time inside a scene and see what you do there. Give a striking image the same scrutiny as a dull one. Its force tells you how it felt. Any claim about the world needs evidence from outside the working.
 
 ## A first month
 

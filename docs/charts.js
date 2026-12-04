@@ -29,3 +29,13 @@ for (const pre of document.querySelectorAll('pre.mermaid')) {
   }
   if (!failed) pre.replaceWith(figure);
 }
+
+// The initial fragment can scroll before the charts take their final height.
+const fragmentTarget = document.getElementById(location.hash.slice(1));
+if (fragmentTarget) {
+  document.fonts.ready.then(() => {
+    if (location.hash.slice(1) === fragmentTarget.id) {
+      fragmentTarget.scrollIntoView({ behavior: 'instant' });
+    }
+  });
+}
