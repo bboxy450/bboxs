@@ -431,7 +431,7 @@ def build_current():
 <span class="current-pair"></span>
 <span class="current-weight"></span>
 </div>
-<p class="current-variables">t traces each strand from 0 to 2π, s sets its scale (0.24 to 1), and φ turns once in 24 seconds. λ eases from one curve to the next.</p>
+<p class="current-variables">t traces each strand from 0 to 2π, s sets its scale (0.24 to 1), and φ turns once in 48 seconds. λ eases from one curve to the next.</p>
 </figcaption>
 </figure>'''
     page('current', 'The Current · Chaos, modernized',

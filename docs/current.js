@@ -13,7 +13,7 @@ const fleckCount = 760;
 const unit = 265;
 
 // These are the equations printed on the plate. t follows a strand, s picks
-// the strand, and phi is the angle of the 24-second clock.
+// the strand, and phi is the angle of the loop clock.
 const curves = [
   (t, s, phi) => {
     const r = s * (1 + .16 * cos(3 * t - phi - 2 * s));
@@ -163,9 +163,9 @@ if (ink) {
   const weightLabel = blend.querySelector('.current-weight');
   const scheme = matchMedia('(prefers-color-scheme: light)');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const phaseTime = 6000;
+  const phaseTime = 12000;
   const loopTime = phaseTime * curves.length;
-  const manualTime = 1250;
+  const manualTime = 2500;
   const fullness = [0, 1, 1, 0];
   const first = new Float32Array(parameters.length * 2);
   const second = new Float32Array(first.length);
