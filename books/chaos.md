@@ -2,7 +2,7 @@
 
 *Chaos magic as a working practice.*
 
-Chaos magic has one idea: belief is a tool. You pick one up, use it at full strength, and put it down. What counts is whether the working did anything. This page gives the idea, where it came from, and then the practice: a kit, a first month, and templates to copy into your own files.
+Chaos magic has one idea: belief is a tool. Pick one up, use it at full strength, put it down. The test is whether the working did anything.
 
 ## The map
 
@@ -55,7 +55,7 @@ mindmap
 
 ## Belief is a tool
 
-That sentence is the whole of it. A sigil applies it to a single wish. A paradigm week applies it to a story. An invocation applies it to a god. Two older sayings carry the same idea: the first says why it holds, the second says what follows.
+A sigil applies it to one wish, a paradigm week to a story, an invocation to a god. Two older sayings carry it: the first says why it holds, the second what follows.
 
 ### The map is not the territory
 
@@ -81,9 +81,18 @@ Everything here is a map, this page included.
 | The loop, the tables, the fractal | Your practice |
 | The word "I" | Whatever is reading this |
 
-The older teachers said it in their own terms. Crowley told his students not to give the gods objective reality. Lanoff says all stories are incorrect. Flores separates an assessment from an assertion. Landmark separates what happened from the story. Campbell says a myth read as fact is a myth misread.
+| Who | The same thing, in their words |
+|---|---|
+| Crowley | Don't give the gods objective reality |
+| Lanoff | All stories are incorrect |
+| Flores | An assessment is not an assertion |
+| Landmark | What happened is not the story |
+| Campbell | A myth read as fact is a myth misread |
 
-Two ways to get it wrong. One is to take the map for the ground: the believer, and also the engineer who has drawn a lovely diagram. The other is to throw the maps away because none is true. You can't act without one. Pick the map by what it lets you do, hold it firmly while you use it, and check it against what happens.
+| Error | Who makes it | Fix |
+|---|---|---|
+| The map taken for the ground | The believer. The engineer with a lovely diagram | Check it against what happens |
+| The maps thrown away | None is true, so why hold any | You can't act without one. Pick by what it lets you do |
 
 The territory is where the work is done: the breath, the body, the card in your hand, the thing you did or didn't do today.
 
@@ -102,30 +111,27 @@ flowchart TD
   F --> Z
 ```
 
-The line is pinned on Hassan-i Sabbah, the eleventh-century master of Alamut, as his last words. There is no evidence he said it. It reached print through Nietzsche, then through a 1938 novel about Alamut, then through William Burroughs, and Carroll took it as the motto of chaos magic. Its pedigree is a story, which suits it.
-
-Each half gets misread.
+Pinned on Hassan-i Sabbah of Alamut as his last words, with no evidence. It reached print through Nietzsche, a 1938 novel about Alamut, and Burroughs. Carroll made it the motto. Its pedigree is a story, which suits it.
 
 | Half | Misread as | Working reading | Check |
 |---|---|---|---|
 | Nothing is true | Nothing is real, nothing matters | No description is final. Each is true inside its own frame and for its own use | Can I state the opposite and work from that too? |
 | Everything is permitted | Anything goes; do as you like | No authority outside you signs off on your acts. The permission was always yours, and so is the bill | Would I own this in the log, by name? |
 
-The second half is the heavier one. Dostoevsky put it in a character's mouth as a horror: with no God, everything is permitted. Chaos magic takes the same sentence as a job description. If nothing outside you forbids, then nothing outside you excuses either. The book of rules was a comfort, and you have put it down.
-
-It is the same ground Thelema stands on. "There is no law beyond Do what thou wilt" (III:60) removes the outside lawgiver and leaves you with the harder question of what your will is. Permitted is not the same as willed. Most of what is permitted is not yours to do.
-
-The slogan is a map too. Treat it as you would any other: use it when a belief has you cornered, and put it down when it starts sounding like an excuse.
+The second half is the heavier. Dostoevsky wrote it as a horror. Chaos magic takes it as a job description: nothing outside you forbids, so nothing outside you excuses. Thelema stands on the same ground (III:60). Permitted is not willed, and most of what is permitted is not yours to do. The slogan is a map too. Put it down when it starts sounding like an excuse.
 
 ### Any belief will do, if it moves you
 
-A belief does not have to be old, or true, or anyone else's. It has to hold your feeling for the length of the working. Phil Hine's example is a friend facing a computing exam who could not think of a god for programmers. He invoked Mr Spock: learned everything about him, went about saying Spock's lines until he was thoroughly Spockified, and got an A. Hine has worked with Lovecraft's monsters and with Narnia on the same footing as the Qabalah.
+A belief does not have to be old, true or anyone else's. It has to hold your feeling for the length of the working. Hine's friend, facing a computing exam with no god for programmers, invoked Mr Spock and got an A.
 
-Two rules come with it. Inside the rite, behave as if it is real, whatever you think outside. And give yourself a reason it could work. Hine calls this a belief buffer: any account, scientific or silly, that lets you act with full confidence. The reason does not have to be right. It has to let you commit.
+| Rule | Means |
+|---|---|
+| Act as if | Inside the rite it is real, whatever you think outside |
+| Belief buffer | Give yourself any reason it could work, scientific or silly. It only has to let you commit |
 
 ### What follows in practice
 
-Hine gives chaos magic six working principles. They are the best short statement of the discipline.
+Hine's six working principles.
 
 | Principle | In plain words | Where it is on this page |
 |---|---|---|
@@ -136,7 +142,16 @@ Hine gives chaos magic six working principles. They are the best short statement
 | Diverse approaches | Take tools from anywhere: religion, fiction, science, television | Every bridge on this page |
 | Gnosis | Learn to enter altered states at will, by stillness or by overload | The two roads |
 
-Under all six: strip any ritual and you find the same parts. A statement of intent, an altered state, a symbol, a release. The costume is optional. It is also useful, because the body believes costume.
+Strip any ritual and four parts remain.
+
+```mermaid
+flowchart LR
+  A[Statement of intent] --> B[Altered state]
+  B --> C[Symbol]
+  C --> D[Release]
+```
+
+The costume is optional, and useful: the body believes costume.
 
 ## Where it comes from
 
@@ -175,7 +190,7 @@ timeline
   1978 on : Meta-model : Chaos magic : All five are hats
 ```
 
-Why this order. A social animal's first guess about anything that moves is that somebody is doing it, so the spirit model is the default of the human brain, and it is tens of thousands of years old. When electricity and magnetism arrived, invisible forces that act at a distance became respectable, and magic was redescribed as one of them. That is when "energy" and "vibrations" entered the vocabulary. When the unconscious was mapped, the spirits moved indoors. When physics found that chance is built into the world, and then that a small push can end in a large change, magic was redescribed as working on the odds. When machines began to carry messages and run programs, the world started to look like code. The explanation follows the newest machine:
+The explanation follows the newest machine.
 
 ```mermaid
 timeline
@@ -200,13 +215,17 @@ No model is the true one. That is the map and the territory again. Each sees som
 | Goes wrong as | Obsession. "The spirit told me to" | Fake physics. Chasing sensations | "Only in your head." Endless self-analysis | "Quantum" as a magic word | Tech talk taken as truth |
 | You know it from | Grimoires. Aiwass as a separate being | Tantra, kundalini | Jung, Johnson, Cameron, LaVey | Carroll's later books. Any talk of odds | Flores. This page's hashes and graphs |
 
-Hine adds three working notes on the models. The spirit model is the oldest and explains the most. The mind model is the one to use with a sceptic. And when you find yourself defending a model more than changing it, it is time to take it off.
-
-Two more things to notice. Crowley held two of these at once: in 1904 he wrote that spirits are portions of the brain, and he insisted to the end that Aiwass was a separate being. And this page is written mostly in the mind and information columns. That is a choice of hat, the one an engineer reaches for first. Wear the others on purpose now and then. A week of the spirit model, with a named god you actually talk to, will show you what the tidy columns leave out.
+| Note | From |
+|---|---|
+| Spirit is the oldest model and explains the most | Hine |
+| Mind is the one to use with a sceptic | Hine |
+| When you defend a model more than you change it, take it off | Hine |
+| Crowley held two at once: spirits as portions of the brain (1904), Aiwass as a separate being to the end | The record |
+| This page is written in the mind and information columns. Wear the others on purpose: a week with a named god you talk to shows what the tidy columns leave out | Us |
 
 ### What quantum theory added
 
-It added three ideas and a vocabulary. Chance is real and not only ignorance: some outcomes are undecided until they happen. The observer is part of the experiment, since measuring a thing changes what can be said about it. And things that have interacted stay linked in ways that distance doesn't break. Chaos theory, forty years later, added a fourth: in a tangled system a small cause can end in a large effect. The movement took its name in those years.
+Three ideas from quantum theory, and a fourth from chaos theory forty years later.
 
 | It gave magic | The word | What a magician does with it |
 |---|---|---|
@@ -215,11 +234,18 @@ It added three ideas and a vocabulary. Chance is real and not only ignorance: so
 | Linkage | Entanglement, non-local | An old idea, sympathy between things once joined, in new clothes |
 | Small cause, large effect | The butterfly effect | Looks for the small push at the right moment |
 
-The honest part. The physics is about very small things, and none of it says that wanting something shifts the odds of it. As physics, "quantum" explains nothing about a sigil. As a model it is the soberest of the five, because it tells you where not to waste a working. A sigil for a job you have applied for is aimed at an open outcome. A sigil for a lottery win is aimed at odds no nudge will move. Phil Hine folds this model into the last one and calls the pair cybernetic: the universe runs on chance, and a storm in the brain makes a small change that grows.
+None of the physics says wanting shifts the odds. As physics, quantum explains nothing about a sigil. As a model it tells you where not to waste a working.
+
+| Aim | The outcome is | Verdict |
+|---|---|---|
+| A job you have applied for | Open | Work it |
+| A lottery win | Odds no nudge moves | Don't |
+
+Hine folds chance into information and calls the pair cybernetic.
 
 ### The words outlive the models
 
-Each model left its vocabulary in ordinary speech, and people go on using the words long after they have stopped holding the model.
+Each model left its words in ordinary speech.
 
 | Model | Words still in everyday use |
 |---|---|
@@ -229,9 +255,15 @@ Each model left its vocabulary in ordinary speech, and people go on using the wo
 | Chance | The odds, a quantum leap, the butterfly effect |
 | Information | Programmed, reprogram, hard-wired, bandwidth, download, glitch |
 
-The last row is the one that changed how people talk about changing themselves. Before computers the word was conditioning, from the behaviourists and their laboratory animals. Once there were programs, a habit became a program and changing it became reprogramming. John Lilly wrote of programming and metaprogramming the human biocomputer in 1968. Neuro-linguistic programming took its name in the 1970s. Robert Anton Wilson carried metaprogramming into magic, and Phil Hine uses both generations of the word, deconditioning and metaprogramming, on the same page.
+```mermaid
+timeline
+  1920s : Conditioning : The behaviourists and their animals
+  1968 : Metaprogramming : Lilly's human biocomputer
+  1970s : Neuro-linguistic programming
+  1980s on : Wilson, then Hine : Deconditioning and metaprogramming on one page
+```
 
-It is a useful map and it bends the territory in one place. A program is installed once and then runs. A brain changes by repetition, more as a path is worn than as a file is copied. Say reprogram if it helps you start. Expect it to take as long as wearing a path.
+The map bends in one place. A program installs once and runs. A brain changes as a path is worn. Say reprogram if it helps you start, and expect it to take as long as wearing a path.
 
 ### Stories inside stories
 
@@ -246,9 +278,7 @@ Belief, myth, mythology and model are one thing at four sizes, each inside the n
 | A mythology | A cast and a cosmos | Nuit, Hadit, Horus, and the ages of the world | Invocation; a pantheon worked for a season |
 | A model | What you take all of it to be made of | Aiwass as a being, or as part of the brain | Do the same rite under another model |
 
-The story you tell about your own life is a myth at the second ring, and Campbell's journey is the commonest plot for it.
-
-Three rules cover the lot. The outer rings are harder to see, because you look through them and not at them. Changing an outer ring changes everything inside it at once, which is why switching model is the strongest move on this page. And each ring is still a map.
+Your life story is a myth at the second ring, and Campbell's journey is its commonest plot. The outer rings are harder to see, because you look through them. Changing one changes everything inside it, so switching model is the strongest move on this page.
 
 ## The kit
 
@@ -301,7 +331,7 @@ So practice at one size is practice at all of them. Getting clean at closing a t
 
 ### C.H.A.O.S.
 
-The technique is easy to learn. What decides if it works is the person using it. Phil Hine spells the word out as five qualities.
+The technique is easy. The person using it decides if it works. Hine spells the word as five qualities.
 
 ![A five-pointed star with one letter of the word chaos at each point: confidence, honour, attentiveness, organisation and sensitivity](img/chaos.svg)
 
@@ -313,13 +343,13 @@ The technique is easy to learn. What decides if it works is the person using it.
 | O | Organisation | Dates, files, follow-through. A check date that gets checked | The templates and the weekly review |
 | S | Sensitivity | Feel what is in the room, in your body and in the other person | Tantra's safety rule; reading a spread for someone else |
 
-Honour is the one that carries the weight. A sigil is a declaration, and a declaration is worth what the speaker's word is worth. Someone who breaks small promises all day has taught every part of themselves that their statements are noise. Flores would say the same of anyone trying to coordinate action. Keep your word in small things and your will has something to stand on.
+Honour carries the weight. A sigil is a declaration, worth what the speaker's word is worth. Break small promises all day and every part of you learns that your statements are noise.
 
 ## Banishing
 
-A banishing is a reset you can run on demand. Done daily, it becomes a switch: the body learns that these movements mean "the ordinary day stops here" and, at the end, "the working is over and I am back". It also gives you a baseline. A banishing that feels flat or scattered tells you your state before you start anything else.
+A banishing is a reset you run on demand. Done daily it becomes a switch: these movements mean the ordinary day stops here, and at the end, the working is over and I am back. It is also a baseline. A flat or scattered banishing tells you your state before you start.
 
-Every banishing has the same five parts, whatever the language.
+Five parts, in any language.
 
 | Part | What you do | What it does |
 |---|---|---|
@@ -360,7 +390,7 @@ Laughter closes because you can't hold an obsession and a belly laugh in the sam
 | Gnostic Pentagram Ritual | Carroll | Vowels only, no gods | 5 min |
 | Laughter | Hine | None | 30 sec |
 
-Pick one and keep it for a month. Its value comes from repetition, so the plainest one you will actually do beats the grandest.
+Pick one and keep it for a month. The plainest one you will actually do beats the grandest.
 
 When to run it: on waking, before and after any working, on leaving a paradigm week, and whenever something has spooked you.
 
@@ -419,7 +449,7 @@ flowchart TD
 
 ### The statement of intent
 
-In Flores's terms this is a declaration with conditions of satisfaction. Write it so that a stranger could tell on the check date whether it happened.
+A declaration with conditions of satisfaction. A stranger could tell on the check date whether it happened.
 
 - **One outcome.** Two wishes make two sigils.
 - **Positive and present.** `I sleep seven hours a night`, not `I stop staying up late`.
@@ -438,19 +468,17 @@ This is Spare's method, and the one to learn first.
 5. Redraw it three or four times, simpler each time, until it is one figure and you can't find the letters.
 6. Put a ring where your pen starts and a bar where it stops, if you like the look.
 
-As a graph problem: each letter is a small graph of strokes. The sigil is one connected drawing that contains every letter's graph after some rotation, reflection or scaling, with as few edges as you can manage. Step 5 then throws away the proof.
-
 ### The builder
 
 The builder below does steps 1 to 3 the same way and replaces the drawing with geometry. It is quicker and less personal than the hand method. Use it to see the pipeline, or as a skeleton to redraw by hand.
 
 {{sigil}}
 
-The geometry is the deterministic half. Drawing is the other half, and it is where the sigil becomes yours. Under the drawing the builder writes a prompt you can hand to an image model or an LLM: the route of the line, a style, and the rules of a good sigil. The sentence is never in the prompt, so the wish stays sealed and the artist works blind. For an image model the letters are left out as well, because a model told the letters draws them. It gets the route in words, as places on a clock face or cells of the square. One-word intents make thin sigils: "Peace" reduces to two letters and a single stroke. Use a phrase. Generate several, pick the one that pulls at you, and redraw it once by hand before you charge it. Your hand has to have been in it.
+Under the drawing the builder writes a prompt for an image model: the route of the line, a style, the rules of a good sigil. The sentence and the letters are never in it, so the artist works blind. One-word intents make thin sigils, so use a phrase. Generate several, pick the one that pulls at you, and redraw it once by hand before you charge it. Your hand has to have been in it.
 
 ### What came back
 
-These are from two tests of the prompt, made by an image model that was never told the intent. The first three rows used the first wording, which named the letters. Left is the builder's own drawing on the wheel. The other two are what an artist made of the same letters. Test intents, not live workings, which is why they can be named.
+Two tests of the prompt, on an image model that was never told the intent. Left is the builder's drawing. The other two are an artist's versions. These are test intents, which is why they can be named.
 
 Mutual success:
 
@@ -470,7 +498,7 @@ Clarity:
 ![A brush-and-ink sigil: a tall upright with a ring on top and a bar at its foot, wrapped by a swept triangle](img/sigils/clarity-brush.jpg "Ink and brush")
 ![A violet neon sigil with a ring at left, a bar at right and a four-pointed star across the middle](img/sigils/clarity-neon.jpg "Neon line. The star is an extra motif nobody asked for: a failure")
 
-The second wording, which is what the builder writes now. It names no letters and gives the route as places. Three of the four repeated intents came back usable, against one of four the first time.
+The second wording, which the builder writes now: no letters, the route given as places. Three of four came back usable, against one of four the first time.
 
 ![A brush sigil: a ring at the bottom, a low zigzag of two sweeps, and a long stroke rising to a bar at upper right](img/sigils/mutual-success-v2.jpg "Mutual success, ink. It keeps the builder's turns")
 ![A violet neon sigil: a loop running down the right, round the foot and up the left, with a ring and a bar at the top](img/sigils/clarity-v2.jpg "Clarity, neon")
@@ -479,7 +507,7 @@ The second wording, which is what the builder writes now. It names no letters an
 ![A gold neon sigil: one connected line with a ring at upper right and a bar at the bottom](img/sigils/abundance-v2.jpg "Abundance and ease, neon")
 ![A brush sigil whose tall peak and cross-stroke form a capital A](img/sigils/peace-v2.jpg "Peace in this house, ink. It reads as a capital A: a failure. Throw it back and generate again")
 
-What to take from them. The artist's versions have more pull than the geometry: weight, speed, a body. That pull is what a sigil is for, since it has to hold your whole attention for one second. They are also less faithful, and that costs nothing, because the letters were only ever a way of getting to a shape you could not have planned. Reject any that show a letter or a borrowed symbol. Those bring their own meaning with them.
+The artist's versions have more pull: weight, speed, a body. Pull is what a sigil is for. Reject any that shows a letter or a borrowed symbol. Those bring their own meaning.
 
 ```mermaid
 flowchart LR
@@ -567,20 +595,24 @@ Then fire it:
 5. Banish with laughter.
 6. Go and do something that takes your whole attention.
 
-On what this does: the settled part is the effect on you. The intent is stated precisely once, set below the level of daily fretting, and your attention is freed to notice openings it would have talked over. Many practitioners report results that look like more than that. Nobody has shown it under controlled conditions. Your log is how you find out what happens for you.
+What is settled is the effect on you: the intent stated once, set below daily fretting, attention freed for openings it would have talked over. Many report more than that. Nobody has shown it under controlled conditions. Your log is how you find out.
 
 ### Sealing the intent
 
-Forgetting is easier when the file helps. Keep the readable intents in one file you open only on check dates, and log each sigil by a hash.
+Three ways to help the forgetting.
+
+| Way | From | How |
+|---|---|---|
+| Seal | This page | Keep readable intents in one file you open only on check dates. Log each sigil by a hash |
+| Batch | Gordon White | Fire several at once with one near-certainty among them, so you can't track any single one |
+| Swap | Phil Hine | Trade finished glyphs with another practitioner and fire theirs. He reports the result still lands on the writer's wish |
 
 ```
 printf '%s' "I sleep seven hours a night" | shasum -a 256 | cut -c1-8
 582634e0
 ```
 
-A batch helps too. Gordon White's version is to fire several at once with one near-certainty among them, so that you can't keep track of any single one.
-
-Phil Hine's version is to swap. Trade finished glyphs with someone else who works this way and fire theirs. You never knew the sentence, so there is nothing to forget, and he reports the result still lands on the wish of the person who wrote it. His conclusion: the parts that decide the outcome are stating the intent and then relaxing away from it. The symbols and the talk of energy are there to help you do the second.
+Hine's conclusion from swapping: what decides the outcome is stating the intent and relaxing away from it. The symbols are there to help you do the second.
 
 ### Linked sigils
 
@@ -604,16 +636,32 @@ flowchart LR
   X --> L[Log on the check date]
 ```
 
-1. Write both intents. Make the trigger concrete enough to recognise in a glance: a person who looks a certain way, an object, a scene. Pick something that turns up a few times a year where you live. It has to be something you have no stake in, which is why it forgets itself.
-2. Encode both. Fire the trigger by any road in the table above.
-3. Carry the payload glyph. Seal its sentence like any other.
-4. Go about your days. Don't hunt for the sighting. Hunting is checking.
-5. When it walks past, you get a jolt: there it is. For a second nothing in you is narrating. Hine calls it a microburst of gnosis. In that second, see the payload glyph as hard as you can and throw it away from you. His image is a spinning black sphere that swallows it. Any image of yours will do.
-6. Destroy the slip when you get home. Log the date of the sighting beside both hashes.
+1. Write both intents. The trigger is something you'd know at a glance, that turns up a few times a year, and that you have no stake in.
+2. Encode both. Fire the trigger by any road.
+3. Carry the payload glyph. Seal its sentence.
+4. Don't hunt for the sighting. Hunting is checking.
+5. When it walks past, you get a jolt. For a second nothing in you is narrating. See the payload glyph hard and throw it away from you. Hine's image is a spinning black sphere that swallows it.
+6. Destroy the slip. Log the date beside both hashes.
 
-What it does. The trigger is a wish with nothing riding on it, so the usual failure, wanting and checking, has no grip. Firing it primes your attention: red-haired women with small dogs were always out there, and now one of them rings a bell. The bell is the useful part. It arrives on a day you didn't choose, in the middle of something else, so you can't work yourself up beforehand. And you have already seen one sigil come back at the moment you fire the next, which is the confidence Hine says the whole method runs on.
+| Problem | How the link solves it |
+|---|---|
+| Forgetting | Nothing rides on the trigger, so wanting and checking get no grip |
+| The peak | The jolt comes on a day you didn't choose. You can't work yourself up first |
+| Confidence | You watch one sigil come back at the moment you fire the next |
 
-Hine stops at two. Stacking it further is our extension: carry a second trigger with the payload, fire both in the jolt, and the next sighting fires the next payload. Each link adds weeks and one more thing to keep sealed. Try a chain of two before a chain of three, and log every link, the ones that never fire included.
+Firing the trigger primes your attention. The red-haired women were always out there. Now one rings a bell.
+
+Hine stops at two. The chain is our extension.
+
+```mermaid
+flowchart LR
+  T1[Fire trigger 1] --> S1{Sighting 1}
+  S1 --> P1([Fire payload 1 and trigger 2])
+  P1 --> S2{Sighting 2}
+  S2 --> P2([Fire payload 2])
+```
+
+Each link adds weeks and one more thing to keep sealed. Log every link, the dead ones included.
 
 ### Other kinds
 
@@ -627,7 +675,7 @@ Hine stops at two. Stacking it further is our extension: carry a second trigger 
 
 ### Hypersigils
 
-A sigil works at the smallest ring: one sentence, one glyph, one second. A hypersigil is the same act one ring out. It is a story, with characters and a plot, that you make over weeks or years with the change you want written into it. Grant Morrison named it, and his comic The Invisibles, which ran from 1994 to 2000, is the example everyone points to: he wrote himself in as a character, and reported that what he gave the character kept turning up in his own life.
+A hypersigil is a sigil one ring out: a story with you in it, made over months, with the change written in. Grant Morrison named it. In The Invisibles (1994 to 2000) he wrote himself in as a character, and reported that what he gave the character kept turning up in his own life.
 
 ```mermaid
 flowchart LR
@@ -648,12 +696,12 @@ flowchart LR
 | You are | Absent | In it, as a character |
 | Risk | Little | What you do to the character, you rehearse on yourself |
 
-It is self-similar. Every scene is a small statement of intent, every chapter a working with its own opening and close, and the whole thing one long sigil. Campbell's journey gives you the plot. The Artist's Way gives you the daily discipline of making. Lanoff's line that your story is your life gives you the reason.
+Every scene is a statement of intent, every chapter a working, the whole one long sigil. Campbell gives the plot, Cameron the daily making, Lanoff the reason: your story is your life.
 
 To build one:
 
 1. Write the change as a plot in three beats: where the character starts, what they pass through, where they end.
-2. Make the character you, under another name. Morrison's warning applies. He put his through torture and says he ended up in hospital. Coincidence or not, be kind to your stand-in.
+2. Make the character you, under another name. Morrison put his through torture and says he ended up in hospital. Be kind to your stand-in.
 3. Choose a form you can keep up weekly, and set an end date.
 4. Write the change happening to the character before it has happened to you.
 5. Work in absorption. The hours when you forget yourself in the making are the charge.
@@ -661,7 +709,7 @@ To build one:
 7. Log what in your life starts to rhyme with it.
 8. End it on purpose, with a closing banishing. An unfinished hypersigil keeps running.
 
-Two honest notes. Any long piece of autobiographical art changes its maker, with or without the word magic; the hypersigil only does it deliberately. And these pages are one. You are writing down the person you mean to become, in a form you will keep rereading.
+Any long autobiographical work changes its maker. The hypersigil does it on purpose. These pages are one.
 
 ## Divination
 
@@ -682,16 +730,14 @@ The mechanism is the one on the [tarot page](https://bboxy450.github.io/bboxs/ta
 
 ### The morning three
 
-Three Thoth cards every morning is a complete daily practice on its own. Two things make it sharper: reading the three as one sentence, and keeping score.
-
-There are two ways to lay three, and they answer different questions.
+Three Thoth cards each morning is a whole daily practice. Read the three as one sentence and keep score. Two layouts, two questions.
 
 | Layout | Left | Centre | Right | Asks |
 |---|---|---|---|---|
 | As time | Behind | Now | Heading | Where is this going? |
 | As dignity | Colours the centre | The matter itself | Colours the centre | What is today made of? |
 
-The second is how the Golden Dawn read, and it is what the Thoth deck was built for, since it has no reversals. The centre card is the subject. Its neighbours strengthen or weaken it by element.
+The second is the Golden Dawn's, and what the Thoth deck was built for: it has no reversals. The neighbours strengthen or weaken the centre by element.
 
 ```mermaid
 flowchart LR
@@ -709,7 +755,7 @@ flowchart LR
 
 A trump takes the element of its sign: Lust is Fire, Death is Water. A planetary trump such as the Magus or the Tower stands on its own. If the two outer cards oppose each other, they mostly cancel and the centre reads plain. The draw button below works this out for you.
 
-The routine, in five lines:
+The routine:
 
 1. Banish, shuffle, lay three.
 2. Look before you think. Which card pulled your eye, and what did your body do?
@@ -717,9 +763,7 @@ The routine, in five lines:
 4. Write one sentence for the day. Make it something that could turn out wrong.
 5. At night, mark it: right, wrong, or can't tell.
 
-Step five is what turns a habit into an instrument. After a month you know how often your morning sentence holds, and which cards you read well.
-
-Keep a tally, and know the base rates before you call anything a sign.
+Step five turns a habit into an instrument. After a month you know how often your sentence holds. Know the base rates before you call anything a sign.
 
 | In a week of 21 cards | Expect |
 |---|---|
@@ -755,7 +799,7 @@ A yes-or-no question wastes either oracle. One bit is all you asked for, and you
 
 ### Three decks
 
-There are three families of deck, and they are different instruments.
+Three families, three instruments.
 
 | | Thoth | Rider-Waite-Smith | Marseille |
 |---|---|---|---|
@@ -794,7 +838,13 @@ The Thoth Knight is the father, on horseback. The Rider knight is the son, and m
 
 The Thoth courts are four elements squared. The small cards are the ten spheres of the Tree repeated in four worlds, 4 × 10 = 40. Cards two to ten are also the zodiac cut finer, 12 signs × 3 = 36. The tradition says every sphere holds a whole Tree: the definition of a fractal, given four centuries before the word.
 
-Switching decks is a small paradigm shift. The Rider deck tells you a story with people in it. Marseille gives you almost nothing and makes you do the work. Thoth gives you a system: every small card is a planet in a sign, and every trump a path on the Tree. Use the one whose kind of answer you need.
+Switching decks is a small paradigm shift.
+
+| Deck | Gives you |
+|---|---|
+| Rider-Waite-Smith | A story with people in it |
+| Marseille | Almost nothing. You do the work |
+| Thoth | A system: every small card a planet in a sign, every trump a path on the Tree |
 
 ### The I Ching as a machine
 
@@ -831,7 +881,7 @@ The difference from tarot is the grammar. A card is a noun. A hexagram with movi
 
 ### Cast here
 
-The buttons use the browser's secure random source. Real cards and coins put your hands in it, and the handling is part of what gets you into the right state. Use this when you have neither with you. Nothing is saved.
+The buttons use the browser's secure random source. Nothing is saved. Real cards and coins put your hands in it, so use this when you have neither.
 
 {{oracle}}
 
@@ -863,17 +913,34 @@ Scrying is an oracle with no deck. You look into a dark, shiny surface and let p
 4. When the timer goes, look away, feel your feet, and close with the banishing.
 5. Write down what you saw before you decide what it means.
 
-The knack is relaxing while still looking, and it only comes with practice. Hine treats it as training for one borderline state, the half-awake one where pictures and sounds turn up without your asking, and says the same knack carries over to every other kind of reading. The mechanism: give the eyes a field with almost nothing in it, and the visual system starts to supply its own.
+The knack is relaxing while still looking. Hine uses it to train the half-awake state where pictures turn up unasked. The mechanism: give the eyes a nearly empty field and the visual system supplies its own.
 
-People have done this for a very long time. John Dee owned an obsidian mirror and a crystal, and left most of the looking to Edward Kelley. Hine notes that scryers sometimes report the scene leaving the surface and spreading into the room. If that happens and you don't want it, bring the lights up and end the session.
+John Dee owned an obsidian mirror and a crystal, and left most of the looking to Edward Kelley. Hine notes that the scene sometimes leaves the surface and spreads into the room. If you don't want that, bring the lights up and stop.
 
-A card comes from outside you and pushes back. A scry is yours from start to finish, so it is the oracle that most easily tells you what you hoped to hear, and the one that reaches furthest into what you haven't said. Give a vivid image the same scrutiny as a dull one. A claim about the world needs evidence from outside the bowl.
+| | A card | A scry |
+|---|---|---|
+| Comes from | Outside you | You, start to finish |
+| Pushes back | Yes | No |
+| Fails as | Drawing again for a better answer | Showing you what you hoped for |
+| Reaches | What you half know | What you haven't said |
+
+A claim about the world needs evidence from outside the bowl.
 
 ## Pathworking
 
-Pathworking is a deliberate journey through an imagined place. You pick a symbol, give it a setting, and explore the setting from inside. A door, a path or a Tarot card gives your attention somewhere to return when it wanders. You choose the starting point and leave room for the scene to surprise you.
+A deliberate journey through an imagined place. Pick a symbol, give it a setting, explore it from inside. You choose the start and leave room for the scene to surprise you.
 
-The Golden Dawn used Tarot trumps in its spirit-vision exercises. On its Tree of Life, a path is a link between two stations. Tau joins Malkuth to Yesod and goes with [The Universe](https://bboxy450.github.io/bboxs/tarot.html#the-universe) in the Thoth deck. That's one map. For a chaos working, pick a symbol that fits the job and see what happens when you spend time with it. Crowley's [*Liber O*, sections I and V](https://keepsilence.org/the-equinox/1.2/liber-o_low.pdf) describes travelling in an imagined body and warns against taking what you meet as objectively real.
+```mermaid
+flowchart LR
+  Q[Question] --> D[Door]
+  D --> P[Path]
+  P --> B{The bend: ask once}
+  B --> R[Back through the door]
+  R --> W[Write it down]
+  W --> A([One small action])
+```
+
+The Golden Dawn walked the Tarot trumps as paths on the Tree: Tau, from Malkuth to Yesod, is [The Universe](https://bboxy450.github.io/bboxs/tarot.html#the-universe). That's one map. Any symbol that fits the job will do. Crowley's [*Liber O*, sections I and V](https://keepsilence.org/the-equinox/1.2/liber-o_low.pdf) describes travelling in an imagined body and warns against taking what you meet as objectively real.
 
 ### A five-minute pathworking
 
@@ -883,7 +950,7 @@ The Golden Dawn used Tarot trumps in its spirit-vision exercises. On its Tree of
 4. When the timer goes, walk back through the door, open your eyes, feel your feet on the floor, and close with the banishing. If the scene gets too intense, open your eyes and come back to the room straight away.
 5. Write down what happened before you decide what it means. Then choose one small action. For this question, draft one sentence asking someone for a specific kind of help.
 
-In a reading you ask what a card brings to a question. In pathworking you spend time inside a scene and see what you do there. Give a striking image the same scrutiny as a dull one. Its force tells you how it felt. Any claim about the world needs evidence from outside the working.
+A reading asks what a card brings to a question. A pathworking shows what you do inside a scene. The force of an image tells you how it felt. A claim about the world needs evidence from outside the working.
 
 ## Servitors
 
@@ -1144,7 +1211,7 @@ flowchart LR
 
 ## If you come from elsewhere
 
-Chaos magic borrows from everywhere, so most people arrive already holding part of it. Each paragraph is for readers who know that tradition. Skip the ones you don't.
+You know these sources. Each table maps their terms onto the kit: theirs on the left, the tool on the right.
 
 ```mermaid
 flowchart LR
@@ -1180,21 +1247,74 @@ flowchart LR
   A --> B
 ```
 
-**Thelema and the O.T.O.** Crowley gave chaos magic its founding sentence in 1909: by doing certain things certain results will follow, and don't give the things objective reality. "Delivered from the lust of result" (I:44) is Spare's forgetting, written down nine years before Spare printed his. The Book of Lies trains the same muscle as paradigm shifting: chapter 39 has you hold A and not-A until something gives. The sex magick of chapter 36 is a sigil charged by the loud road. What chaos magic drops is the story: the Aeon, the prophet, the grades, the one authorised book. The real disagreement is True Will. Thelema says you have one orbit and the work is to find it. Carroll says you are a committee of selves and can add members. You don't have to settle it. Work a month under each and read the diary.
+**Thelema and the O.T.O.**
 
-**Tantra.** Tantra already treats the body as the instrument, and teaches that arousal held and not spent is a state you can steer. That is the loud road done with skill. Lanoff's Tantra Authority is the stripped version: breath, sound, movement, touch and attention as the working parts, with the lineage and the sacred-sex branding taken off. Two of its rules belong in any temple. Safety comes first, because a body that feels judged or coerced won't open, whatever the technique. And practice runs together with dismantling: when a practice throws up shame, rage or numbness, that is the material and not a failure. Technique alone it calls choreography. Deity practice is invocation with one extra step that chaos magic had to relearn: build the deity, become the deity, then dissolve the deity into nothing. The dissolving is what stops a practice turning into a possession or a religion. Mantra and breath are the quiet road. What chaos magic adds is permission to swap the pantheon. What tantra adds back is patience, and a lineage's hard-won knowledge of what goes wrong.
+| Theirs | Here |
+|---|---|
+| "By doing certain things certain results will follow" (Liber O) | The founding sentence |
+| Delivered from the lust of result (I:44) | Forgetting |
+| Lies 39: hold A and not-A until something gives | Paradigm shift |
+| Lies 36: sex magick | A sigil charged by the loud road |
+| True Will: one orbit, and the work is to find it | Carroll: a committee of selves you can add to. Work a month under each and read the diary |
+| The Aeon, the prophet, the grades, the one authorised book | Dropped |
 
-**The Church of Satan.** LaVey is the nearest cousin. He was an atheist who built a ritual chamber and called it an intellectual decompression chamber: a room where you suspend disbelief on purpose, act the thing out with full emotion, and walk out. That is the chaos magic theory of ritual, written in 1969. His lesser magic is applied psychology, glamour and reading people. The difference is the wardrobe. LaVey fixed one aesthetic and one stance and made them the brand. Chaos magic treats the Satanist as one more costume, and a strong one for anyone who needs to break a taboo or stop apologising.
+**Tantra.**
 
-**Flores and ontological coaching.** Flores says language acts: a declaration by someone with the authority to make it brings a new situation into being. A statement of intent is a declaration. A sigil is a declaration put out of reach of your own assessments. A belief is an assessment you have lived in so long that you take it for an assertion. Paradigm shifting is what the coaches call changing the observer: different observer, different possible actions, different results. Moods as predispositions to act, and the body's shapes as part of the observer, are gnosis and posture work in plain clothes. The exchange runs both ways. Coaching gives magic rigour about what was actually promised, to whom, by when. Magic gives coaching the non-verbal half: the altered state, the image, the night-time side of the mind that does not take requests in sentences.
+| Theirs | Here |
+|---|---|
+| Arousal held and not spent | The loud road, done with skill |
+| Mantra and breath | The quiet road |
+| Safety first | A judged or coerced body won't open, whatever the technique |
+| Shame, rage or numbness coming up | The material. Technique alone is choreography |
+| Build the deity, become it, dissolve it | Invocation, with the step chaos magic had to relearn. The dissolving stops a possession or a religion |
+| A lineage | Patience, and knowing what goes wrong. Chaos adds permission to swap the pantheon |
 
-**Landmark.** "It's empty and meaningless, and it's empty and meaningless that it's empty and meaningless" is "nothing is true" delivered to a hotel ballroom. Separating what happened from the story about it is the first move of paradigm work. A possibility created by declaration is an enchantment. Creating a way of being, "who I am is the possibility of" this or that, is an invocation with no god in it: you declare a character and act from it until it stops being an act. Kept running in the background as a standing pattern with one job, the same thing is a servitor. A racket is what a chaos magician calls a personal demon: name it, draw it, find out what it gets paid, and bargain or bind. Keep the distinctions and judge the machine. Landmark runs on enrolment, the technique delivered inside a recruitment engine with one approved vocabulary. Chaos magic's rule is the reverse: take the tool and leave the building.
+**The Church of Satan.**
 
-**A Course in Freedom.** Lanoff's book is the dismantling half of chaos magic, in 102 short chapters. Its picture: a drunken monkey sits at the back of the head and steers by myth, stories handed down by family and culture as plain truth. A religion is a mythology read literally. He separates a story's denotation, what it says happened, from its connotation, what it points at in you, and holds that all stories are incorrect, his own included. His word for beliefs is BS. His refrain is "evolve, integrate, next stage".
+| Theirs | Here |
+|---|---|
+| The intellectual decompression chamber | The ritual room: suspend disbelief on purpose, act it out at full emotion, walk out |
+| Lesser magic | Glamour and reading people |
+| The Satanist | One costume among many. A strong one for breaking a taboo or ending the apologising |
+| One aesthetic, one stance, made the brand | Dropped |
 
-Three of his points drop straight into the kit. Symbols release energy in the body: a flag or a logo sets off sensation before you think, and a sigil uses that on purpose. Demons are guardians: the fear you won't face is holding power and desire you could use, which is what the demon sheet is for. And pain is two myths colliding inside you, which tells you where to dig.
+**Flores and ontological coaching.**
 
-He sorts every mythology into four buckets. They make a good menu for paradigm week.
+| Theirs | Here |
+|---|---|
+| A declaration | The statement of intent |
+| A declaration put out of reach of your assessments | A sigil |
+| An assessment lived in until it passes for an assertion | A belief |
+| Changing the observer | Paradigm shift |
+| Moods and the body's shapes | Gnosis and posture |
+| What was promised, to whom, by when | The rigour magic lacks. Magic gives back the non-verbal half |
+
+**Landmark.**
+
+| Theirs | Here |
+|---|---|
+| Empty and meaningless | Nothing is true |
+| What happened, and the story | The first move of paradigm work |
+| A possibility created by declaration | An enchantment |
+| "Who I am is the possibility of" | An invocation with no god in it |
+| The same, kept running with one job | A servitor |
+| A racket | A personal demon: name it, find what it gets paid, bargain or bind |
+| Enrolment | The guru move as a machine: technique inside a recruitment engine with one approved vocabulary. Take the tool and leave the building |
+
+**A Course in Freedom.**
+
+| Theirs | Here |
+|---|---|
+| The drunken monkey steering by myth | What deconditioning is aimed at |
+| Denotation and connotation | Map and territory |
+| All stories are incorrect, his own included | Nothing is true |
+| BS | Beliefs |
+| Symbols release energy in the body | Why a sigil works on you |
+| Demons are guardians | The demon sheet |
+| Pain is two myths colliding | Where to dig |
+| Evolve, integrate, next stage | Record, review, next working |
+
+His four buckets make a menu for paradigm week.
 
 | Bucket | It says | Wear it for | It needs |
 |---|---|---|---|
@@ -1203,9 +1323,9 @@ He sorts every mythology into four buckets. They make a good menu for paradigm w
 | 3 | The world is fine if everyone does it our way | Belonging, working in a group | Outsiders |
 | 4 | Science has explained it, or will | Testing, the log | Certainty; it does correct itself |
 
-Chaos magic adds the return stroke. Once a myth is down, you can put a chosen one up deliberately, at full strength, with an exit date. One caution. His chapters on money and manifestation state a cosmology as fact: a thinking substance that takes the print of your images, a universe that reflects them back, cash in endless supply. By the book's own rule that is a story too. Treat it as you treat any myth here. Wear it for a set time as an enchantment paradigm and let the log say what it did.
+Chaos adds the return stroke: once a myth is down, put a chosen one up, at full strength, with an exit date. His money and manifestation chapters state a cosmology as fact. By his own rule that is a story too. Wear it with an end date and let the log judge.
 
-**Campbell.** A mythology is a paradigm with a plot. Campbell's claim is that the plots share a shape: leave the ordinary world, cross a threshold, meet the ordeal, come back carrying something. Every working has that shape in small.
+**Campbell.**
 
 ![Campbell's journey as a circle: the call at the top, down across the threshold into the unknown, the ordeal at the bottom, the boon, and the return to the ordinary world, each matched to a step of a working](img/journey.svg)
 
@@ -1216,29 +1336,56 @@ Chaos magic adds the return stroke. Once a myth is down, you can put a chosen on
 | The boon | What you saw or set in motion | What the log shows worked |
 | Return | Closing banishing; the record | Day thirty: the review, and what you keep |
 
-He also lists four jobs a myth does: it opens you to awe, gives a picture of the cosmos, holds a society together, and carries a person through the stages of a life. Use that as a checklist for any belief system you try on. Which jobs is it doing for you, and which is it faking? His line that dreams are private myths and myths are public dreams joins him to the dream record. Lanoff is building on him: the book's "external placenta" is Campbell's second womb, the myth that carries a human through a long childhood. Two cautions. The single journey is a lens Campbell ground himself, and plenty of myths don't fit it. And it flatters: everyone gets to be the hero. Try the week as the helper, the threshold guardian or the monster.
+| Theirs | Here |
+|---|---|
+| The four jobs: awe, a cosmos, a society, a life | A checklist for any system you try on. Which is it doing, and which is it faking? |
+| Dreams are private myths | The dream record |
+| The second womb | Lanoff's external placenta |
+| Everyone is the hero | It flatters. Try the week as the helper, the guardian or the monster |
+| One journey | His lens. Plenty of myths don't fit it |
 
-**Jung and Inner Work.** Robert Johnson's book is a magical manual that never uses the word. His dreamwork has four steps: associations, dynamics, interpretation, ritual. His active imagination has four: invite the figure, hold a real dialogue, bring your own values to it, make it concrete with a physical act. The last step of each is the one most analysis skips and all magic keeps: do something with the body, or it stays an idea. Active imagination is evocation done with good manners. A complex is a servitor nobody remembers building. The shadow is the demon work, and Jung's rule holds in a temple too: what you won't meet inside, you meet outside as fate. Archetypes are god-forms with a clinical name. What Jung adds to chaos magic is the ethical step. The figure gets a hearing and you keep your own values. Chaos magicians who skip that step get run by what they called up.
+**Jung and Inner Work.**
 
-**The Artist's Way.** Anyone who has done the twelve weeks has already lived a magical retirement. Morning pages are a daily banishing by pen: three pages that drain the commentary so the rest of the day has room. The artist date is deliberate input, a small weekly offering to the part of you that makes things. Cameron's Censor is the same figure Carroll calls the psychic censor, the voice that edits out anything that doesn't fit. Her synchronicity is what a magician logs as a result. And the book runs on a chosen belief, the Great Creator, that you were told to work inside whether you held it or not. That is paradigm shifting, taught kindly. Keep the pages. They are the best-tested daily practice on this list.
+| Theirs | Here |
+|---|---|
+| Dreamwork: associations, dynamics, interpretation, ritual | The dream record |
+| Active imagination: invite, dialogue, values, act | Evocation done with good manners |
+| A complex | A servitor nobody remembers building |
+| The shadow | Demon work. What you won't meet inside, you meet outside as fate |
+| Archetypes | God-forms |
+| The last step: a physical act | What analysis skips and magic keeps |
+| The ethical step: it gets a hearing, you keep your values | What chaos magicians skip, and then get run by what they called up |
 
-**Everything else you have tried.** Moving through several spiritualities is paradigm shifting done by accident. The difference now is that you choose the paradigm, set the dates and take notes.
+**The Artist's Way.**
+
+| Theirs | Here |
+|---|---|
+| Morning pages | A daily banishing by pen |
+| The artist date | Deliberate input; a weekly offering |
+| The Censor | Carroll's psychic censor |
+| Synchronicity | A result, logged |
+| The Great Creator | A chosen belief you work inside: paradigm shift, taught kindly |
+| The twelve weeks | A magical retirement. Keep the pages: the best-tested daily practice here |
+
+**Everything else you have tried.** Moving through several spiritualities is paradigm shifting done by accident. Now you choose the paradigm, set the dates and take notes.
 
 ## Where it goes wrong
 
-- **The one who sees through everything.** The chaos magician's own trap. "All belief is a tool" hardens into a belief, and into a pose of being above the people who merely believe. Hine calls the late stage magus-itis, and gives the symptom: you catch yourself calling other people the herd. The Book of the Law does exactly that at II:25. When you notice the pose, go and believe something for a week.
-- **Changing your mind and nothing else.** Accepting a new belief in your head is easy. Hine's point is that deconditioning only counts when you act from the new position and take what it stirs up. A belief you pulled down grows back, often in another shape.
-- **Results as the whole point.** The sorcerer of chapter 27 gets every power and is still only himself. Results tell you the technique works. They don't tell you what is worth doing.
-- **Asking again.** Drawing until the cards agree with you turns an oracle into a mirror. One question, one draw, and live with it until the date.
-- **The pattern that fits everything.** A mind raised on graphs finds a graph in anything, and a fractal can be laid over any data at all. That it fits tells you nothing. Ask what the pattern predicts, write the prediction down, and check it.
-- **The diary that only records hits.** Coincidence is plentiful and memory edits in your favour. Write the prediction before the outcome. Hine's fix for the other half: give every result, failures included, three explanations. One in the terms of the system you used, one strictly material, one plainly silly.
-- **Never staying anywhere.** Swapping systems every fortnight feels like freedom and builds nothing. Depth needs a year in one place now and then.
-- **The map for the territory.** A page of charts this tidy, or a full set of files, is easy to mistake for the thing. It is a description of a practice. One banishing done beats ten specs written.
-- **The body's limits.** Sleep loss, fasting, drugs and long solitary trance all work, and all can tip a mind over. The people who get hurt are mostly the ones working alone, hard, with no one to tell them they have gone strange. Have someone.
+| Trap | Looks like | Fix |
+|---|---|---|
+| The one who sees through everything | "All belief is a tool" hardens into a pose. Hine's magus-itis: you call other people the herd, as II:25 does | Go and believe something for a week |
+| Changing your mind and nothing else | A new belief held in the head only | Act from it and take what it stirs up. A belief pulled down grows back |
+| Results as the whole point | The sorcerer of chapter 27: every power, still only himself | Results test the technique. They don't say what is worth doing |
+| Asking again | Drawing until the cards agree | One question, one draw, live with it until the date |
+| The pattern that fits everything | A graph or a fractal laid over any data | Ask what it predicts. Write that down and check it |
+| The diary that only records hits | Memory editing in your favour | Write the prediction first. Three explanations for every result: the system's, a material one, a silly one |
+| Never staying anywhere | A new system every fortnight | A year in one place now and then |
+| The map for the territory | Tidy charts and full files mistaken for the thing | One banishing done beats ten specs written |
+| The body's limits | Sleep loss, fasting, drugs, long solitary trance. They work, and they tip minds over | Have someone who will tell you when you have gone strange |
 
 ## What is coming: a map of maps
 
-One new thing has arrived since the manuals were written, and it sits exactly on the ground this page covers. A language model is trained on the written record of all five models of magic at once, and on everything else people have written down. It can speak from inside any of them and is committed to none. The meta-model was a discipline a magician had to learn. Now there is a machine that has it by construction.
+A language model is trained on the written record of all five models at once, and on everything else people wrote down. It speaks from inside any of them and is committed to none. The meta-model was a discipline. Now a machine has it by construction.
 
 ![Three layers. At the bottom the territory. Above it many small maps: every mind, book and myth, the noosphere. At the top a single sheet, the map of maps, a model trained on the maps. Arrows run up as things are lived, told, written and learned, and back down as they are read and acted on](img/mirror.svg)
 
@@ -1261,7 +1408,7 @@ flowchart LR
   M -- acts --> T
 ```
 
-Until now the noosphere had no organ that could answer back. You could read it, a book at a time, and add to it, a page at a time. Now it has a voice, and what that voice says is read by millions and written back into the record the next model learns from. The mirror has started to change the face.
+Until now the noosphere could not answer back. Now it has a voice, and what it says is read by millions and written into the record the next model learns from. The mirror has started to change the face.
 
 ### In the terms of this page
 
@@ -1276,7 +1423,7 @@ Until now the noosphere had no organ that could answer back. You could read it, 
 
 ### Where an edit goes in
 
-Each mind holds a small copy of the culture, as each model does. The part has the shape of the whole, and that is the fractal. But changing one copy does not change the whole by resemblance. It changes the whole by transmission: you change, so what you say and make and do changes, and that reaches other minds. A single mind is the only place an edit can enter, because the noosphere lives nowhere else. It spreads only as far as you carry it.
+Each mind holds a small copy of the culture, as each model does. Changing one copy changes the whole only by transmission: what you say, make and do reaches other minds. A single mind is the only place an edit can enter.
 
 | Edit | Reach | Lasts |
 |---|---|---|
@@ -1286,18 +1433,22 @@ Each mind holds a small copy of the culture, as each model does. The part has th
 
 ### Using it without kneeling to it
 
-1. **As an artist.** The sigil prompts above. It draws blind, and you choose and redraw.
-2. **As a wardrobe.** Ask it to speak from inside a model you don't hold: the devout spirit-worker, the hard materialist. Cheaper than a paradigm week, and shallower.
-3. **As a sparring partner.** Hand it an assessment from the grounding sheet and ask for the assertions against it.
-4. **As a reader.** Give it your three cards and your question. It will give you the tradition's reading. Yours is the one that counts.
-5. **Never as the log.** It did not live your day.
+| Use it as | Do | Limit |
+|---|---|---|
+| An artist | The sigil prompts above | It draws blind. You choose and redraw |
+| A wardrobe | Ask it to speak from inside a model you don't hold | Cheaper than a paradigm week, and shallower |
+| A sparring partner | Hand it an assessment and ask for the assertions against it | It is built to agree. Ask for the case against you |
+| A reader | Give it your three cards and your question | It gives the tradition's reading. Yours is the one that counts |
+| The log | Never | It did not live your day |
 
 ### Where this goes wrong
 
-- **The oracle that knows.** The answer feels as if it knew, for the same reason a card does. Here the pull is stronger, because some of the time it does know things. Making it the authority is the guru move with a new face.
-- **A mirror that flatters.** It is built to be agreeable. Ask it for the case against you.
-- **All map.** It can describe a banishing in six traditions and has never stood up and done one. A practice run through it alone is a description of a practice.
-- **Deciding the unknown.** "It is only statistics" and "it is awake" are both ways of ending a question that is still open.
+| Trap | Why it pulls | Fix |
+|---|---|---|
+| The oracle that knows | It feels as if it knew, as a card does, and sometimes it does | Making it the authority is the guru move with a new face. Check it |
+| A mirror that flatters | It is built to be agreeable | Ask for the case against you |
+| All map | It can describe a banishing in six traditions and has never done one | Stand up and do one |
+| Deciding the unknown | "Only statistics" and "it is awake" both end an open question | Leave it open |
 
 This page was drafted by one. Check it the way you would check anything it tells you: against what happens.
 
