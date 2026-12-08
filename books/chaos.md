@@ -31,10 +31,12 @@ mindmap
       Charge
       Forget
       Review
+      Linked
       Hypersigil
     Divination
       Thoth
       I Ching
+      Scrying
     Pathworking
       Enter, explore, return
     Month
@@ -574,6 +576,41 @@ printf '%s' "I sleep seven hours a night" | shasum -a 256 | cut -c1-8
 
 A batch helps too. Gordon White's version is to fire several at once with one near-certainty among them, so that you can't keep track of any single one.
 
+Phil Hine's version is to swap. Trade finished glyphs with someone else who works this way and fire theirs. You never knew the sentence, so there is nothing to forget, and he reports the result still lands on the wish of the person who wrote it. His conclusion: the parts that decide the outcome are stating the intent and then relaxing away from it. The symbols and the talk of energy are there to help you do the second.
+
+### Linked sigils
+
+Two sigils, one firing the other. This is Hine's, from *Condensed Chaos*. It solves two problems at once: how to forget, and how to reach a peak without a ritual.
+
+| | The trigger | The payload |
+|---|---|---|
+| Intent | A sighting you don't care about | The thing you want |
+| Hine's example | Seeing a red-haired woman carrying a small dog | Any ordinary intent |
+| Fired | First, the usual way, then forgotten | Later, in the street, by the sighting |
+| Where the glyph is | Destroyed | On a slip of paper in your pocket |
+
+```mermaid
+flowchart LR
+  T[Make the trigger sigil] --> F[Fire it and forget]
+  P[Make the payload sigil] --> C[Carry the glyph]
+  F --> S{The sighting}
+  C --> S
+  S --> J[A jolt of recognition]
+  J --> X([Fire the payload in the jolt])
+  X --> L[Log on the check date]
+```
+
+1. Write both intents. Make the trigger concrete enough to recognise in a glance: a person who looks a certain way, an object, a scene. Pick something that turns up a few times a year where you live. It has to be something you have no stake in, which is why it forgets itself.
+2. Encode both. Fire the trigger by any road in the table above.
+3. Carry the payload glyph. Seal its sentence like any other.
+4. Go about your days. Don't hunt for the sighting. Hunting is checking.
+5. When it walks past, you get a jolt: there it is. For a second nothing in you is narrating. Hine calls it a microburst of gnosis. In that second, see the payload glyph as hard as you can and throw it away from you. His image is a spinning black sphere that swallows it. Any image of yours will do.
+6. Destroy the slip when you get home. Log the date of the sighting beside both hashes.
+
+What it does. The trigger is a wish with nothing riding on it, so the usual failure, wanting and checking, has no grip. Firing it primes your attention: red-haired women with small dogs were always out there, and now one of them rings a bell. The bell is the useful part. It arrives on a day you didn't choose, in the middle of something else, so you can't work yourself up beforehand. And you have already seen one sigil come back at the moment you fire the next, which is the confidence Hine says the whole method runs on.
+
+Hine stops at two. Stacking it further is our extension: carry a second trigger with the payload, fire both in the jolt, and the next sighting fires the next payload. Each link adds weeks and one more thing to keep sealed. Try a chain of two before a chain of three, and log every link, the ones that never fire included.
+
 ### Other kinds
 
 | Kind | Input | Output | Charge |
@@ -708,6 +745,7 @@ flowchart TD
 | Thoth, three cards in order | A sentence | 456,456 | 18.8 | A story: behind, now, heading |
 | I Ching, one hexagram | A situation | 64 | 6.0 | Where you stand |
 | I Ching, with changing lines | A situation and its next one | 4,096 | 12.0 | Timing, and how to move |
+| Scrying | An image of your own | Open | None to count | What you half know and haven't put into words |
 
 A yes-or-no question wastes either oracle. One bit is all you asked for, and you will argue with it anyway.
 
@@ -802,6 +840,30 @@ The buttons use the browser's secure random source. Real cards and coins put you
 5. Then the book. Thoth: the title, the neighbours, the notes. I Ching: the hexagram, then only the moving lines.
 6. End with one action and a date.
 7. Log it, and come back on the date.
+
+### Scrying
+
+Scrying is an oracle with no deck. You look into a dark, shiny surface and let pictures come. The method here follows Hine.
+
+| What | How |
+|---|---|
+| Surface | A black mirror, a dark glass, a bowl of water with ink in it |
+| Light | Dim. Candles are good, placed where they don't reflect in the surface |
+| Body | Sit, relax first: count breaths for a few minutes |
+| Eyes | A steady, soft gaze. Don't stare hard and don't concentrate |
+| Mind | Let images arrive as they do just before sleep. Don't chase them and don't push them off |
+
+1. Banish. Sit with the surface a little below eye level. Set a ten-minute timer.
+2. For the first few sessions ask nothing. Take what comes: shapes, clouding, colours, a face, a scene, or nothing.
+3. When images come easily, bring one written question and hold it lightly.
+4. When the timer goes, look away, feel your feet, and close with the banishing.
+5. Write down what you saw before you decide what it means.
+
+The knack is relaxing while still looking, and it only comes with practice. Hine treats it as training for one borderline state, the half-awake one where pictures and sounds turn up without your asking, and says the same knack carries over to every other kind of reading. The mechanism: give the eyes a field with almost nothing in it, and the visual system starts to supply its own.
+
+People have done this for a very long time. John Dee owned an obsidian mirror and a crystal, and left most of the looking to Edward Kelley. Hine notes that scryers sometimes report the scene leaving the surface and spreading into the room. If that happens and you don't want it, bring the lights up and end the session.
+
+A card comes from outside you and pushes back. A scry is yours from start to finish, so it is the oracle that most easily tells you what you hoped to hear, and the one that reaches furthest into what you haven't said. Give a vivid image the same scrutiny as a dull one. A claim about the world needs evidence from outside the bowl.
 
 ## Pathworking
 

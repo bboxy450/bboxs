@@ -51,10 +51,12 @@
       Charge
       Forget
       Review
+      Linked
       Hypersigil
     Divination
       Thoth
       I Ching
+      Scrying
     Pathworking
       Enter, explore, return
     Month
@@ -314,6 +316,21 @@ B2 = P2 - (P3 - P1) / 6</code></pre>
 <pre><code>printf '%s' "I sleep seven hours a night" | shasum -a 256 | cut -c1-8
 582634e0</code></pre>
 <p>A batch helps too. Gordon White’s version is to fire several at once with one near-certainty among them, so that you can’t keep track of any single one.</p>
+<p>Phil Hine’s version is to swap. Trade finished glyphs with someone else who works this way and fire theirs. You never knew the sentence, so there is nothing to forget, and he reports the result still lands on the wish of the person who wrote it. His conclusion: the parts that decide the outcome are stating the intent and then relaxing away from it. The symbols and the talk of energy are there to help you do the second.</p>
+<h3 id="linked-sigils">Linked sigils</h3>
+<p>Two sigils, one firing the other. This is Hine’s, from <em>Condensed Chaos</em>. It solves two problems at once: how to forget, and how to reach a peak without a ritual.</p>
+<div class="tbl"><table><thead><tr><th></th><th>The trigger</th><th>The payload</th></tr></thead><tbody><tr><td>Intent</td><td>A sighting you don’t care about</td><td>The thing you want</td></tr><tr><td>Hine’s example</td><td>Seeing a red-haired woman carrying a small dog</td><td>Any ordinary intent</td></tr><tr><td>Fired</td><td>First, the usual way, then forgotten</td><td>Later, in the street, by the sighting</td></tr><tr><td>Where the glyph is</td><td>Destroyed</td><td>On a slip of paper in your pocket</td></tr></tbody></table></div>
+<pre class="mermaid">flowchart LR
+  T[Make the trigger sigil] --&gt; F[Fire it and forget]
+  P[Make the payload sigil] --&gt; C[Carry the glyph]
+  F --&gt; S{The sighting}
+  C --&gt; S
+  S --&gt; J[A jolt of recognition]
+  J --&gt; X([Fire the payload in the jolt])
+  X --&gt; L[Log on the check date]</pre>
+<ol><li>Write both intents. Make the trigger concrete enough to recognise in a glance: a person who looks a certain way, an object, a scene. Pick something that turns up a few times a year where you live. It has to be something you have no stake in, which is why it forgets itself.</li><li>Encode both. Fire the trigger by any road in the table above.</li><li>Carry the payload glyph. Seal its sentence like any other.</li><li>Go about your days. Don’t hunt for the sighting. Hunting is checking.</li><li>When it walks past, you get a jolt: there it is. For a second nothing in you is narrating. Hine calls it a microburst of gnosis. In that second, see the payload glyph as hard as you can and throw it away from you. His image is a spinning black sphere that swallows it. Any image of yours will do.</li><li>Destroy the slip when you get home. Log the date of the sighting beside both hashes.</li></ol>
+<p>What it does. The trigger is a wish with nothing riding on it, so the usual failure, wanting and checking, has no grip. Firing it primes your attention: red-haired women with small dogs were always out there, and now one of them rings a bell. The bell is the useful part. It arrives on a day you didn’t choose, in the middle of something else, so you can’t work yourself up beforehand. And you have already seen one sigil come back at the moment you fire the next, which is the confidence Hine says the whole method runs on.</p>
+<p>Hine stops at two. Stacking it further is our extension: carry a second trigger with the payload, fire both in the jolt, and the next sighting fires the next payload. Each link adds weeks and one more thing to keep sealed. Try a chain of two before a chain of three, and log every link, the ones that never fire included.</p>
 <h3 id="other-kinds">Other kinds</h3>
 <div class="tbl"><table><thead><tr><th>Kind</th><th>Input</th><th>Output</th><th>Charge</th></tr></thead><tbody><tr><td>Word, by hand</td><td>Sentence</td><td>Glyph</td><td>Any road</td></tr><tr><td>Wheel or square</td><td>Sentence</td><td>Traced path</td><td>Any road</td></tr><tr><td>Mantric</td><td>Sentence, respelled by sound and scrambled</td><td>A nonsense chant</td><td>Repeat until the words empty out</td></tr><tr><td>Pictorial</td><td>An image of the outcome</td><td>A stylised drawing</td><td>Any road</td></tr><tr><td>Hypersigil</td><td>A story with you in it</td><td>A serial work made over months</td><td>The making itself</td></tr></tbody></table></div>
 <h3 id="hypersigils">Hypersigils</h3>
@@ -364,7 +381,7 @@ B2 = P2 - (P3 - P1) / 6</code></pre>
   Q -- Yes or no --&gt; X[Rewrite the question]
   Q -- What is today made of --&gt; O[The morning three]
   X --&gt; Q</pre>
-<div class="tbl"><table><thead><tr><th>Oracle</th><th>Unit</th><th>Outcomes</th><th>Bits</th><th>Good at</th></tr></thead><tbody><tr><td>Thoth, one card</td><td>A picture</td><td>78</td><td>6.3</td><td>A state, a mood, what is being avoided</td></tr><tr><td>Thoth, three cards in order</td><td>A sentence</td><td>456,456</td><td>18.8</td><td>A story: behind, now, heading</td></tr><tr><td>I Ching, one hexagram</td><td>A situation</td><td>64</td><td>6.0</td><td>Where you stand</td></tr><tr><td>I Ching, with changing lines</td><td>A situation and its next one</td><td>4,096</td><td>12.0</td><td>Timing, and how to move</td></tr></tbody></table></div>
+<div class="tbl"><table><thead><tr><th>Oracle</th><th>Unit</th><th>Outcomes</th><th>Bits</th><th>Good at</th></tr></thead><tbody><tr><td>Thoth, one card</td><td>A picture</td><td>78</td><td>6.3</td><td>A state, a mood, what is being avoided</td></tr><tr><td>Thoth, three cards in order</td><td>A sentence</td><td>456,456</td><td>18.8</td><td>A story: behind, now, heading</td></tr><tr><td>I Ching, one hexagram</td><td>A situation</td><td>64</td><td>6.0</td><td>Where you stand</td></tr><tr><td>I Ching, with changing lines</td><td>A situation and its next one</td><td>4,096</td><td>12.0</td><td>Timing, and how to move</td></tr><tr><td>Scrying</td><td>An image of your own</td><td>Open</td><td>None to count</td><td>What you half know and haven’t put into words</td></tr></tbody></table></div>
 <p>A yes-or-no question wastes either oracle. One bit is all you asked for, and you will argue with it anyway.</p>
 <h3 id="three-decks">Three decks</h3>
 <p>There are three families of deck, and they are different instruments.</p>
@@ -422,6 +439,13 @@ B2 = P2 - (P3 - P1) / 6</code></pre>
 </div>
 <h3 id="reading-well">Reading well</h3>
 <ol><li>Write the question down before you draw. One sentence, open, about you.</li><li>Banish. A reading is a working.</li><li>Draw once. The second draw is you shopping for a better answer.</li><li>Say what you see before you look anything up: the picture, the detail that caught you, the feeling.</li><li>Then the book. Thoth: the title, the neighbours, the notes. I Ching: the hexagram, then only the moving lines.</li><li>End with one action and a date.</li><li>Log it, and come back on the date.</li></ol>
+<h3 id="scrying">Scrying</h3>
+<p>Scrying is an oracle with no deck. You look into a dark, shiny surface and let pictures come. The method here follows Hine.</p>
+<div class="tbl"><table><thead><tr><th>What</th><th>How</th></tr></thead><tbody><tr><td>Surface</td><td>A black mirror, a dark glass, a bowl of water with ink in it</td></tr><tr><td>Light</td><td>Dim. Candles are good, placed where they don’t reflect in the surface</td></tr><tr><td>Body</td><td>Sit, relax first: count breaths for a few minutes</td></tr><tr><td>Eyes</td><td>A steady, soft gaze. Don’t stare hard and don’t concentrate</td></tr><tr><td>Mind</td><td>Let images arrive as they do just before sleep. Don’t chase them and don’t push them off</td></tr></tbody></table></div>
+<ol><li>Banish. Sit with the surface a little below eye level. Set a ten-minute timer.</li><li>For the first few sessions ask nothing. Take what comes: shapes, clouding, colours, a face, a scene, or nothing.</li><li>When images come easily, bring one written question and hold it lightly.</li><li>When the timer goes, look away, feel your feet, and close with the banishing.</li><li>Write down what you saw before you decide what it means.</li></ol>
+<p>The knack is relaxing while still looking, and it only comes with practice. Hine treats it as training for one borderline state, the half-awake one where pictures and sounds turn up without your asking, and says the same knack carries over to every other kind of reading. The mechanism: give the eyes a field with almost nothing in it, and the visual system starts to supply its own.</p>
+<p>People have done this for a very long time. John Dee owned an obsidian mirror and a crystal, and left most of the looking to Edward Kelley. Hine notes that scryers sometimes report the scene leaving the surface and spreading into the room. If that happens and you don’t want it, bring the lights up and end the session.</p>
+<p>A card comes from outside you and pushes back. A scry is yours from start to finish, so it is the oracle that most easily tells you what you hoped to hear, and the one that reaches furthest into what you haven’t said. Give a vivid image the same scrutiny as a dull one. A claim about the world needs evidence from outside the bowl.</p>
 <h2 id="pathworking">Pathworking</h2>
 <p>Pathworking is a deliberate journey through an imagined place. You pick a symbol, give it a setting, and explore the setting from inside. A door, a path or a Tarot card gives your attention somewhere to return when it wanders. You choose the starting point and leave room for the scene to surprise you.</p>
 <p>The Golden Dawn used Tarot trumps in its spirit-vision exercises. On its Tree of Life, a path is a link between two stations. Tau joins Malkuth to Yesod and goes with <a href="https://bboxy450.github.io/bboxs/tarot.html#the-universe">The Universe</a> in the Thoth deck. That’s one map. For a chaos working, pick a symbol that fits the job and see what happens when you spend time with it. Crowley’s <a href="https://keepsilence.org/the-equinox/1.2/liber-o_low.pdf"><em>Liber O</em>, sections I and V</a> describes travelling in an imagined body and warns against taking what you meet as objectively real.</p>
