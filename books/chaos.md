@@ -39,6 +39,10 @@ mindmap
       Scrying
     Pathworking
       Enter, explore, return
+    Servitors
+      Design
+      Launch
+      End
     Month
       Daily stack
       First week
@@ -880,6 +884,85 @@ The Golden Dawn used Tarot trumps in its spirit-vision exercises. On its Tree of
 5. Write down what happened before you decide what it means. Then choose one small action. For this question, draft one sentence asking someone for a specific kind of help.
 
 In a reading you ask what a card brings to a question. In pathworking you spend time inside a scene and see what you do there. Give a striking image the same scrutiny as a dull one. Its force tells you how it felt. Any claim about the world needs evidence from outside the working.
+
+## Servitors
+
+A servitor is a pattern you build on purpose, name, and give one job. Phil Hine's definition: an entity made with the methods of evocation to carry out a task. He designs it like a program and ends the chapter calling it a spirit again. Use both.
+
+The mechanism is a habit with a face. The name and the form let you address it: start it, feed it, stop it. From inside, someone else is handling the job. That feeling is the working part. You stop supervising.
+
+```mermaid
+flowchart LR
+  S[Spec] --> G[Sigil]
+  G --> L([Launch])
+  L --> R[Runs on its trigger]
+  R --> F[Feed: use it, credit it]
+  F --> R
+  R --> E{Job done or end date}
+  E --> A[Take it apart]
+  A --> D[Log]
+```
+
+### Design
+
+Hine's seven questions, with his own healing servitor as the example.
+
+| | Decide | His example |
+|---|---|---|
+| 1. Sphere | The area: healing, protection, luck, focus | Healing |
+| 2. Intent | One sentence, made into a sigil. This is its code | A fast recovery for one named person |
+| 3. Symbols | Add to the sigil only what means something to you | The sigil inside a hexagram, with a 7 |
+| 4. Time | When it runs and when it stops | Seven days; seven minutes every seven hours |
+| 5. Name | What you call it by. Can double as its mantra | Tummyhum |
+| 6. Base | An object it lives in: a bottle, ring, stone or figurine. Or a scent that switches it on | Optional |
+| 7. Shape | Anything. The default is a glowing ball stamped with the sigil | Optional |
+
+The servitor spec in the templates is this list with two lines added: what feeds it, and what it may not do.
+
+### If, then
+
+Hine's best addition is the condition: if this happens, wake and do that. His example is Goflowolfog, a spirit for traffic jams, built by a group in five moves.
+
+| Move | Result |
+|---|---|
+| Situation | Traffic |
+| Function | Gets things moving |
+| Name | GO FLOW, mirrored |
+| Shape | A cat in sunglasses on a skateboard |
+| Character | Cool and unhurried. He favours drivers who act the same |
+
+You call him when you are stuck, and the call makes you act like him. Psychologists study the same shape without the cat. They call an if-then plan an implementation intention, and it is one of the better-supported ways to make a habit fire. A servitor is an if-then plan you can talk to.
+
+A first one, aimed at yourself: *when I sit at the desk, Ferret opens the file and writes one bad sentence.*
+
+### Launch
+
+Hine's sequence, restated.
+
+1. Banish.
+2. Say the intent aloud: it is my will to make a servitor for this job.
+3. Raise it. His exercise: stand as an oak in a rising storm, breathe faster, let the tension build until the lightning hits. Any road in the charging table will do.
+4. Build it. Sit. Gather the charge at the solar plexus, draw it out as a column of light in front of you, and let the top swell into a ball. Press the sigil into the ball. Give it its shape. Chant its name.
+5. Release it. Count down from ten, faster and louder. Shout at zero, see it shoot off, and collapse.
+6. Banish. Log the name, the trigger and the end date.
+
+### Keeping it and ending it
+
+| | How |
+|---|---|
+| Feed | Use it. Credit it with every hit in its area |
+| One job | Built for one task and one person. Ends with the task |
+| General | A standing helper for an area. It improves with use, and anyone who knows the name can call it. Hine's group of twelve built Icandoo this way, for getting past obstacles |
+| End, planned | Write the stop into the design: a date, or the job done |
+| End, by hand | Call it back. Take it apart in imagination. Take the wish back as your own. Destroy the base |
+
+Hine's reason for ending one: you take back responsibility for the desire you built it from.
+
+### Where servitors go wrong
+
+- **The crutch.** Hine built Eureka in 1992 for ideas and fed it with every good one. When it went offline in April 1993 he could hardly get into creative flow without it. He took it apart and kept a splinter. Don't hand over something you can already do, and give every servitor an end date.
+- **Aimed at someone else.** Hine reports sending one at a person who was holding back someone's property: lost keys and blown fuses, doubling after each deadline, until the property came back. The evidence was talk from the target's friends. Whatever it did out there, it is a curse, and what it does for certain is keep you brooding on one person. Aim servitors at yourself.
+- **Spirits everywhere.** He ends by treating card decks, habits and addiction as spirits. As a model it earns its keep. When you catch yourself defending it, take it off.
 
 ## A first month
 
