@@ -59,7 +59,7 @@ mindmap
 
 ## Deprogramming
 
-Before you pick up a belief, find the one already holding you. Lawrence Lanoff names eight games a mind plays. What follows is our restatement from conversations with him, not his text.
+Before you pick up a belief, find the one already holding you. [Lawrence Lanoff](https://lawrencetheenergymaster.com/) names eight games a mind plays. What follows is our restatement from conversations with him, not his text.
 
 Games one to four are stories that run you. Five and six are the turn. Seven and eight are where you land. They are positions, not rungs: one bad afternoon can take you through all eight.
 
@@ -1529,7 +1529,7 @@ This page was drafted by one. Check it the way you would check anything it tells
 - Ramsey Dukes, *SSOTBME*. Magic, art, religion and science as four ways of thinking.
 - Robert Anton Wilson, *Prometheus Rising*. Belief systems as tunnels you can change.
 - Joseph Campbell, *The Hero with a Thousand Faces* and *The Power of Myth*. The journey and the four jobs.
-- Lawrence Lanoff, *A Course in Freedom*. Taking myths apart through the body.
+- Lawrence Lanoff, *A Course in Freedom*. Taking myths apart through the body. The eight games come from his teaching; [his site](https://lawrencetheenergymaster.com/).
 - Robert A. Johnson, *Inner Work*. Dreams and active imagination, step by step.
 - Julia Cameron, *The Artist's Way*. Pages, dates and the Censor.
 - Fernando Flores and Terry Winograd, *Understanding Computers and Cognition*; Rafael Echeverría, *Ontología del lenguaje*. The language side.
