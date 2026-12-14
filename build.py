@@ -313,7 +313,7 @@ def build_index():
     title = lines[0][2:]
     cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
     rows = ''.join(f'<a class="row" href="{f}.html"><span class="rt">{t}</span><span class="rd">{d}</span><span class="rc">{n}</span></a>' for f, n, t, d in (
-        ('chaos', 'the practice', 'Chaos', 'Banishing, sigils, divination, the five models, a first month, and templates to copy.'),
+        ('chaos', 'the practice', 'Chaos', 'Deprogramming, banishing, sigils, divination, the five models, a first month, and templates to copy.'),
         ('current', 'the visual practice', 'The Current', 'Four movements from the Chaos practice, drawn for a daily return.'),
         ('law', '220 verses', 'The Book of the Law', 'Liber AL vel Legis, 1904. Three chapters on love, joy and force.'),
         ('lies', '92 chapters', 'The Book of Lies', 'Liber 333, 1913. Paradoxes, working rituals, sex jokes and love letters.'),
@@ -374,7 +374,7 @@ def build_chaos():
             errors.append(f'chaos: the {mark} line that places a tool is missing')
         main = main.replace(f'<p>{mark}</p>', tool)
     page('chaos', 'Chaos magic as a working practice',
-         'Banishing, sigils with a builder, divination with Thoth and the I Ching, the five models of magic, a first month and templates.',
+         'Deprogramming, banishing, sigils with a builder, divination with Thoth and the I Ching, the five models of magic, a first month and templates.',
          main, module='sigil.js oracle.js charts.js')
 
 

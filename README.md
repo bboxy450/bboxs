@@ -14,7 +14,7 @@ Aleister Crowley's *Book of the Law* (1904) and *Book of Lies* (1913), complete,
 | `books/lies.md` | Liber 333: chapters 0 to 91, each with its reading |
 | `books/tarot.md` | The 78 Thoth cards in plain words |
 | `books/about.md` | The front page |
-| `books/chaos.md` | The practice page: banishing, sigils, divination, the five models, a first month, templates. Built to `docs/chaos.html` with charts and two small tools |
+| `books/chaos.md` | The practice page: deprogramming, banishing, sigils, divination, the five models, a first month, templates. Built to `docs/chaos.html` with charts and two small tools |
 | `docs/current.js` | Draws The Current, a visual companion to the Chaos practice page at `docs/current.html` |
 | `docs/charts.js` | Draws each ` ```mermaid ` block on a notes page as an SVG chart (flowchart, mindmap, timeline, quadrant or pie), using Pele vendored in `docs/vendor/pele/` |
 | `docs/img/` | Hand-drawn SVG figures for the notes page. Each carries its own light and dark colours. Placed with `![alt](img/name.svg)` |

@@ -9,6 +9,10 @@ Chaos magic has one idea: belief is a tool. Pick one up, use it at full strength
 ```mermaid
 mindmap
   root((Chaos))
+    Deprogramming
+      Eight games
+      The move
+      Three installs
     Belief
       Map and territory
       The motto
@@ -52,6 +56,61 @@ mindmap
     Coming
       Map of maps
 ```
+
+## Deprogramming
+
+Before you pick up a belief, find the one already holding you. Lawrence Lanoff names eight games a mind plays. What follows is our restatement from conversations with him, not his text.
+
+Games one to four are stories that run you. Five and six are the turn. Seven and eight are where you land. They are positions, not rungs: one bad afternoon can take you through all eight.
+
+```mermaid
+flowchart LR
+  subgraph caught[Caught: the story runs you]
+    G1[1 Struggle] --> G2[2 The Way]
+    G2 --> G3[3 Oneness]
+    G3 --> G4[4 Objectivity]
+  end
+  subgraph turn[The turn]
+    G5[5 Awareness] --> G6[6 Fuck it]
+  end
+  subgraph land[Landed]
+    G7[7 It is what it is] --> G8[8 The facts]
+  end
+  G4 --> G5
+  G6 --> G7
+  G8 -. a new story starts .-> G1
+```
+
+| Game | The story | You catch yourself saying | In the body | The way out |
+|---|---|---|---|---|
+| 1 Struggle | Life is good against evil. Your body, your hunger and your sex are the enemy | "I shouldn't want this" | Clenched gut, held breath, eyes away | Say what you want, out loud, in plain words. Wanting is information, not a verdict |
+| 2 The Way | There is one right way, and it is ours | "They just don't get it" | Jaw set, chest up, ready to fight | Argue the other side for five minutes, and argue it well |
+| 3 Oneness | We are all one, so nothing down here matters | "It's all one anyway" | Floaty, vague, a smile that skips the problem | Name the actual person, the actual hurt, the actual bill |
+| 4 Objectivity | There is one correct answer and the right method will find it | "Objectively…" | Tight forehead, the need to be right | Ask: true for whom, in which frame, for what job? |
+| 5 Awareness | I am playing a game | "Oh. This again" | The shoulders drop a little | Name the game. Don't fight it |
+| 6 Fuck it | I can stop hunting for the answer | "Fuck it" | A long breath out | Drop the question. It will keep |
+| 7 It is what it is | This is happening | Nothing. You look | Slow breath, weight in the seat | Stay. Describe without judging |
+| 8 The facts | Bodies want, fear, compete and fuck. Hips, shoulders, tits and smell are built to make other bodies move. Nothing human is off the list | "Of course I want that. Of course they did that" | Loose, awake, unembarrassed | Act on what is, not on what should be |
+
+### The move
+
+1. **Catch the sentence.** Most games announce themselves with a stock phrase.
+2. **Name the game by number.** "That's a two."
+3. **Check the body.** Lanoff's test: peace means you are free, tightness means you are holding a story as fact.
+4. **Say the fact underneath.** One sentence a camera could record.
+5. **Choose.** Put the story down, or keep it as a tool for a set time and job. The next section is about that second option.
+
+Run it all day as a tally. Each time you catch a game, write its number in the log. After a week the most common number is your home game, and that is where to dig.
+
+### Three installs to hunt first
+
+| Install | What it does | Take it apart |
+|---|---|---|
+| God as the boss | Puts a mask on something too big to see, then asks for obedience to the mask | List what the god forbids. Ask who gains from each rule |
+| Shame about sex | Control you carry inside yourself, so nobody else has to enforce it | Find where the shame sits in your body. Say the blunt word for the act, out loud, until it is only a word |
+| Sex as a battleground | Turns the life force into a moral test you keep failing | Use the same arousal as charge: the peak is a gnosis (see Sigils) |
+
+The list is a game too. Treat it as the true map of the mind and you are in game four. Climb it towards enlightenment and you are back in game one. Use it to catch yourself, then put it down.
 
 ## Belief is a tool
 
@@ -138,7 +197,7 @@ Hine's six working principles.
 | No dogma | You may change your mind, contradict yourself, and be wrong | Paradigm week |
 | Experience first | Don't take anyone's word. Try it and see | The log |
 | Technical excellence | Free does not mean sloppy. Practise until it works | The banishing by heart; the first month |
-| Deconditioning | Loosen the beliefs you did not choose, about yourself above all | The myth sheet; grounding an assessment |
+| Deconditioning | Loosen the beliefs you did not choose, about yourself above all | Deprogramming; the myth sheet; grounding an assessment |
 | Diverse approaches | Take tools from anywhere: religion, fiction, science, television | Every bridge on this page |
 | Gnosis | Learn to enter altered states at will, by stillness or by overload | The two roads |
 
