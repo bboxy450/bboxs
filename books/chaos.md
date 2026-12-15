@@ -367,6 +367,26 @@ flowchart LR
 | Pathworking | Enter and explore a scene built around a symbol | Notice how you respond to a situation before you act |
 | Diary | Date, act, state, outcome | The only thing here that stops you fooling yourself |
 
+### The two roads
+
+Gnosis is the second the narrator stops. Two roads get there. Both run on breath, body and attention, so the door is yours: you can open it again tomorrow and leave when you choose.
+
+| Road | What you do | Why it works | Pick it when |
+|---|---|---|---|
+| Stillness | Sit. Slow the breath. Hold one point: the count, a flame, a word | The narrator runs out of things to say | You are wired |
+| Overload | Drum, dance, spin, shake, breathe hard | The narrator can't keep up | You are flat, or can't sit |
+
+| State you want | By stillness | By overload |
+|---|---|---|
+| The body at ease, attention on now | Slow breath with a long out-breath; slow yoga | Dancing; cold water, then warmth |
+| Watching your own stories run | Noting: label each thought story or fact | The body check from Deprogramming, done mid-argument |
+| Myth and image coming alive | Pathworking; a dream journal | Invocation; drumming; trance dance |
+| The edge of "I" going soft | Long sits; a float tank | Hours of drumming or dancing; fast breathing |
+
+Fast breathing can make you faint. Do it sitting or lying down, and skip it with epilepsy, a heart condition or in pregnancy.
+
+The short roads for firing a sigil are under Charging.
+
 Carroll also sorts magic into eight colours by purpose. It is a filing system. Use it to see which part of your life you never work on.
 
 ![Carroll's eight colours of magic as an eight-rayed star: octarine for magic itself, black for death, blue for wealth, red for war, yellow for the self, green for love, orange for thinking, purple for sex](img/colours.svg)
