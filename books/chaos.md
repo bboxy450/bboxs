@@ -1183,6 +1183,8 @@ timeline
 
 ## Templates
 
+[Print the Chaos weeksheet](https://bboxy450.github.io/bboxs/weeksheet.html) for a paper diary.
+
 Plain Markdown. Four files to copy, then nine sheets given as the questions they ask.
 
 ### Daily log

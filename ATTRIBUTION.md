@@ -8,6 +8,7 @@
 
 | Part | Origin | Status |
 |---|---|---|
+| Chaos weeksheet | Layout inspired by Hello Emerson’s *Premium Weeksheet* (operator-supplied examples). Diary prompts inspired by Phil Hine, *Condensed Chaos* (1995), “The Magical Diary” and “Recording Results”, and Aleister Crowley, [*Liber E*, I](https://hermetic.net/crowley/equinox/i/i/eqi01005). The three explanations and review come from our Chaos templates. | Original wording and implementation, CC0. Reference images and Hine’s text remain private. |
 | *The Book of the Law* (Liber AL vel Legis) | Aleister Crowley, written 1904, first published 1909. Base text copied from [English Wikisource](https://en.wikisource.org/wiki/Liber_AL_vel_Legis). I:16, I:26 and I:58 follow the [1909 printing, pp. 4, 5 and 11](https://keepsilence.org/the-equinox/thelema/liber-l_low.pdf). The readings identify the later variants. The Comment was first printed in 1925. | Public domain |
 | *The Book of Lies* (Liber 333) | Aleister Crowley, London: Wieland & Co., 1913. Copied from Internet Archive transcriptions (`CrowleyBookOfLies`, `liber-333-the-book-of-lies-aleister-crowley`), checked against the [1913 scan](https://www.100thmonkeypress.com/biblio/acrowley/books/book_of_lies_1913/book_of_lies_text.pdf), with scanning errors corrected. | Public domain |
 | Crowley's commentary on *The Book of Lies* | First printed 1952. | Not reproduced. Facts from it are restated in our own words. |

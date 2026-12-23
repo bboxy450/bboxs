@@ -1,0 +1,80 @@
+/* Chaos, modernized · Inspired by Hello Emerson’s Weeksheet. Please credit reuse.
+   https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md */
+.weeksheet { max-width: 69rem; }
+.weeksheet header { margin: 3rem auto 2rem; text-align: center; }
+.weeksheet h1 { font-size: clamp(2.7rem, 7vw, 5rem); }
+.weeksheet header p { margin: .7rem auto; }
+.paper {
+  --rule: #33303e;
+  --row: 2.7em;
+  color: #191522;
+  background: white;
+  font-size: clamp(12px, 1.4vw, 16px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 3%;
+  gap: 6%;
+  clip-path: var(--oct8);
+  --cut: 12px;
+}
+.paper > div { display: flex; flex-direction: column; }
+.paper section, .paper table { border: 2px solid var(--rule); }
+.paper section + section { border-top: 0; }
+.paper section, .paper tbody tr { background: #fff5ce; }
+.paper section:nth-child(2) { --band: #f6a8ce; }
+.paper section:nth-child(3) { --band: #ffbc98; }
+.paper section:nth-child(4) { --band: #accefa; }
+.paper section:nth-child(5) { --band: #c8b8fa; }
+.paper section:nth-child(6) { --band: #afdcb6; }
+.paper section:nth-child(2), .paper tbody tr:nth-child(1) { background: #fceaf3; }
+.paper section:nth-child(3), .paper tbody tr:nth-child(5) { background: #ffeedf; }
+.paper section:nth-child(4), .paper tbody tr:nth-child(2) { background: #e3efff; }
+.paper section:nth-child(5), .paper tbody tr:nth-child(6) { background: #f1ebff; }
+.paper section:nth-child(6), .paper tbody tr:nth-child(3) { background: #e4f4e7; }
+.paper tbody tr:nth-child(7) { background: #ffe5e3; }
+.paper h2 {
+  margin: 0; font: 600 1.4em/1 var(--text); text-align: center;
+  display: flex; justify-content: center; align-items: center;
+  height: 2em; background: var(--band, #ffe36b); color: inherit;
+}
+.paper .glyph { color: inherit; }
+.paper section div { border-top: 1px solid #736e78; height: var(--row); padding: 0 .5em; line-height: 1.3; }
+.paper .log { justify-content: space-between; gap: 1em; }
+.paper table { table-layout: fixed; font-size: 1em; }
+.paper th, .paper td { border: 1px solid var(--rule); padding: 0; text-align: center; vertical-align: middle; }
+.paper thead th { background: #ffe36b; color: inherit; height: var(--row); white-space: normal; }
+.log table:first-child th:first-child { width: 28%; }
+.log table:first-child td { height: var(--row); }
+.log table:last-child { flex: 1; }
+.log table:last-child th:first-child { width: 10%; }
+.paper tbody + tbody { border-top: 3px solid var(--rule); }
+@media screen and (max-width: 760px) {
+  .paper { display: block; font-size: clamp(11px, 3.5vw, 16px); }
+  .paper .log { margin-top: 2em; }
+  .log table:last-child td { height: 4em; }
+}
+@page { margin: 11mm; }
+@media print {
+  html, body { background: white; color-scheme: light; }
+  body::after, .top, footer, .skip, .weeksheet header, .weeksheet .about { display: none; }
+  .weeksheet { padding: 0; max-width: none; }
+  .paper { padding: 0; clip-path: none; font-size: 9pt; --row: 7.3mm; print-color-adjust: exact; }
+  .paper h2 { height: 8mm; }
+  .paper .glyph { display: none; }
+}
+.readings { display: block; margin-top: 2rem; }
+.readings .key { display: flex; flex-flow: row wrap; justify-content: space-around; gap: .6em; margin: 1em 0; font-weight: 700; }
+.readings svg[role] { width: 1.55em; height: 1.55em; vertical-align: middle; }
+.readings p { line-height: 1.35; margin: .7em 0; max-width: none; }
+.readings table th:first-child { width: 10%; }
+.readings table td { height: 2.7em; }
+.readings td[colspan] { text-align: left; padding-left: .5em; border-top-style: dotted; }
+.readings table tbody { border-top: 1.5px solid var(--rule); }
+.readings tbody tr:nth-child(1) { background: #e3efff; }
+.readings tbody tr:nth-child(2) { background: white; }
+.readings tbody tr:nth-child(3) { background: #f1ebff; }
+@media print {
+  .readings { break-before: page; margin: 0; }
+  .readings table td { height: 9.4mm; }
+  .readings .key { margin: .45em 0; }
+}

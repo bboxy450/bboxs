@@ -232,6 +232,8 @@ def page(name, title, desc, main, module=''):
     script = f'\n<script type="module" src="{stamp("void.js")}"></script>' if name == 'index' else ''
     for m in dict.fromkeys(['sigil.js'] + module.split()):  # sigil.js draws the heading sigils on every page
         script += f'\n<script type="module" src="{stamp(m)}"></script>'
+    if name == 'weeksheet':
+        script += f'\n<link rel="stylesheet" href="{stamp("weeksheet.css")}">'
     motto = '' if name == 'current' else '<p class="motto">Nothing is true, everything is permitted. The map is not the territory.</p>\n'
     doc = f'''<!doctype html>
 <html lang="en">
@@ -314,6 +316,7 @@ def build_index():
     cut = next(i for i, l in enumerate(lines) if l.startswith('## '))
     rows = ''.join(f'<a class="row" href="{f}.html"><span class="rt">{t}</span><span class="rd">{d}</span><span class="rc">{n}</span></a>' for f, n, t, d in (
         ('chaos', 'the practice', 'Chaos', 'Deprogramming, banishing, sigils, divination, the five models, a first month, and templates to copy.'),
+        ('weeksheet', 'printable diary', 'Chaos weeksheet', 'A week of practice, one ritual and the results. Seven three-card readings on the back.'),
         ('current', 'the visual practice', 'The Current', 'Four movements from the Chaos practice, drawn for a daily return.'),
         ('law', '220 verses', 'The Book of the Law', 'Liber AL vel Legis, 1904. Three chapters on love, joy and force.'),
         ('lies', '92 chapters', 'The Book of Lies', 'Liber 333, 1913. Paradoxes, working rituals, sex jokes and love letters.'),
@@ -376,6 +379,80 @@ def build_chaos():
     page('chaos', 'Chaos magic as a working practice',
          'Deprogramming, banishing, sigils with a builder, divination with Thoth and the I Ching, the five models of magic, a first month and templates.',
          main, module='sigil.js oracle.js charts.js')
+
+
+# Chaos, modernized · Inspired by Hello Emerson’s Weeksheet. Please credit reuse.
+# https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md
+def build_weeksheet():
+    days = 'M Tu W Th F Sa Su'.split()
+    blocks = [
+        ('Week of __________ · My intent', ['Intent or sealed ID', '', 'What counts as a hit', 'Check on']),
+        ('The ritual', ['When, where, how long', 'Mood and conditions', 'What I did, in order', '']),
+        ('Inside the working', ['How I changed my state', 'Peak (0–5) and what I felt', '', 'How I closed']),
+        ('Results due this week', ['ID and date', '', '', 'Hit, miss or still unclear?']),
+        ('Three ways to explain it', ['Inside the belief I used', 'An ordinary cause', 'A ridiculous one', 'How could I tell?']),
+        ('Sunday review', ['What worked', 'What I avoided', 'What I’ll drop', 'One change to try next week']),
+    ]
+    notes = ''.join(f'<section><h2>{title}</h2>' +
+                    ''.join(f'<div>{line}</div>' for line in lines) + '</section>'
+                    for title, lines in blocks)
+    headings = ''.join(f'<th scope="col">{day}</th>' for day in days)
+    habits = ''.join(f'<tr><th scope="row">{label}</th>{"<td></td>" * 8}</tr>'
+                     for label in ('Sleep (h)', 'Mood', 'Dream', 'Pages', 'Banish AM', 'Sit (min)', 'Breaks', 'Banish PM'))
+    rows = ''.join(f'<tr><th scope="row">{day}</th><td></td><td></td></tr>' for day in days)
+    diary = ''.join(f'<tbody aria-label="{week}">{rows}</tbody>' for week in ('This week', 'Next week'))
+    # One continuous stroke per suit, then the rank. Please credit Chaos, modernized.
+    # https://github.com/bboxy450/bboxs/blob/main/ATTRIBUTION.md
+    marks = {
+        'Wands': 'M4 18L12 2L16 7',
+        'Cups': 'M2 5L10 14L18 5L10 14V19',
+        'Swords': 'M3 17L17 3L7 13L4 10L10 16',
+        'Disks': 'M10 10L18 10L10 18L2 10L10 2L18 10',
+        'Trumps': 'M2 15L2 5L10 12L18 5V15',
+    }
+    def mark(name):
+        return (f'<svg viewBox="0 0 20 20" role="img" aria-label="{name}">'
+                f'<path d="{marks[name]}" stroke="currentColor" stroke-width="2" fill="none"/></svg>')
+    key = ''.join(f'<span>{mark(name)} {name}</span>' for name in marks)
+    readings = ''.join(f'''<tbody>
+<tr><th rowspan="3" scope="rowgroup">{day}</th><td></td><td></td><td></td></tr>
+<tr><td colspan="3">AM · One sentence</td></tr>
+<tr><td colspan="3">PM · Result (+ / − / ?) </td></tr>
+</tbody>''' for day in ('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'))
+    main = f'''<header>
+<h1>Chaos weeksheet</h1>
+<p>One ritual, seven days of practice and room to pencil in next week.</p>
+<button type="button" onclick="window.print()">Print or save as PDF</button>
+<p>Print both sides on A4 or US Letter, portrait. Flip on the long edge. Page 2 is the three-card diary.</p>
+</header>
+<div class="paper">
+<div>{notes}</div>
+<div class="log">
+<table aria-label="This week’s practice"><thead><tr><th scope="col">Practice</th>{headings}<th scope="col">Σ</th></tr></thead>
+<tbody>{habits}</tbody></table>
+<table aria-label="This week above the heavy line, next week below">
+<thead><tr><th scope="col">Day</th><th scope="col">AM · Prediction</th><th scope="col">PM · What happened</th></tr></thead>
+{diary}</table>
+</div></div>
+<div class="paper readings">
+<h2>The morning three · Week of __________</h2>
+<div class="key">{key}</div>
+<p>Draw the mark, then add 1–10 (Ace is 1), Ps for Princess, Pr for Prince, Q for Queen or K for Knight. For a trump, use its number (0–21). Example &nbsp;{mark("Cups")}3 = Three of Cups.</p>
+<table aria-label="Daily three-card readings">
+<thead><tr><th scope="col">Day</th><th scope="col">Left</th><th scope="col">Centre</th><th scope="col">Right</th></tr></thead>
+{readings}</table>
+<p>Score each evening &nbsp; + right &nbsp; − wrong &nbsp; ? unclear &nbsp; · &nbsp; Totals &nbsp; + ____ &nbsp; − ____ &nbsp; ? ____</p>
+</div>
+<div class="about">
+<h2>How to use it</h2>
+<p>On the back, log <a href="chaos.html#the-morning-three">the morning three</a>. Read left to right as past, present and direction. Or read the centre card first and let its neighbours colour it. Look up the cards in <a href="tarot.html">the Thoth Tarot</a>.</p>
+<p>Before the ritual, write a test you can fail. “I’ll send the story to three editors by Friday.” For a <a href="chaos.html#sigils">sealed sigil</a>, keep the sentence and test on a folded slip. Put only its ID and check date here.</p>
+<p>Write the ritual down while you can still feel it. “My hands shook” belongs under the working. “I sent it to two editors by Friday” goes under results. Two is a miss. Count it.</p>
+<p>Each morning, write one prediction. At night, put the facts beside it. Tick the practices you did. Count each time you lost the breath count as a break. Use the last column for totals. Below the thick line, pencil in next week’s plans.</p>
+<p>On Sunday, check only the results due, including older workings. Carry later dates forward. See <a href="chaos.html#a-first-month">A first month</a> for exercises and <a href="chaos.html#templates">Templates</a> for longer records.</p>
+</div>'''
+    page('weeksheet', 'Chaos weeksheet · A printable magical diary',
+         'Print a weekly record of chaos magic practice, rituals, predictions and results.', main)
 
 
 def build_current():
@@ -454,6 +531,7 @@ def main():
     build_tarot(intro, suits)
     build_index()
     build_chaos()
+    build_weeksheet()
     build_current()
     for e in errors:
         print('ERROR', e, file=sys.stderr)
