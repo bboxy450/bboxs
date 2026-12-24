@@ -228,7 +228,7 @@ def stamp(f):
 
 def page(name, title, desc, main, module=''):
     nav = ''.join(f'<a href="{f}.html"{" aria-current=page" if f == name else ""}>{t}</a>'
-                  for f, t in (('chaos', 'Chaos'), ('current', 'The Current'), ('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
+                  for f, t in (('chaos', 'Chaos'), ('weeksheet', 'Weeksheet'), ('current', 'The Current'), ('law', 'Book of the Law'), ('lies', 'Book of Lies'), ('tarot', 'Tarot')))
     script = f'\n<script type="module" src="{stamp("void.js")}"></script>' if name == 'index' else ''
     for m in dict.fromkeys(['sigil.js'] + module.split()):  # sigil.js draws the heading sigils on every page
         script += f'\n<script type="module" src="{stamp(m)}"></script>'
