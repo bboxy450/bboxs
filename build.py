@@ -414,16 +414,36 @@ def build_weeksheet():
         return (f'<svg viewBox="0 0 20 20" role="img" aria-label="{name}">'
                 f'<path d="{marks[name]}" stroke="currentColor" stroke-width="2" fill="none"/></svg>')
     key = ''.join(f'<span>{mark(name)} {name}</span>' for name in marks)
-    readings = ''.join(f'''<tbody>
-<tr><th rowspan="3" scope="rowgroup">{day}</th><td></td><td></td><td></td></tr>
-<tr><td colspan="3">AM · One sentence</td></tr>
-<tr><td colspan="3">PM · Result (+ / − / ?) </td></tr>
-</tbody>''' for day in ('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'))
+    def spread(day, cards=(), morning='', evening=''):
+        cells = [mark(suit) + rank for suit, rank in cards] or ['', '', '']
+        return f'''<tbody>
+<tr><th rowspan="3" scope="rowgroup">{day}</th><td>{'</td><td>'.join(cells)}</td></tr>
+<tr><td colspan="3">AM · {morning or 'One sentence'}</td></tr>
+<tr><td colspan="3">PM · {evening or 'Result (+ / − / ?)'}</td></tr>
+</tbody>'''
+
+    readings = ''.join(spread(day) for day in ('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'))
+    sample = ''.join(spread(*entry) for entry in (
+        ('Fri', [('Cups', '3'), ('Trumps', '0'), ('Wands', '1')],
+         'I’ll sing in front of strangers tonight.', '+ Sang the wrong verse twice. They joined in.'),
+        ('Sat', [('Swords', '2'), ('Cups', '2'), ('Wands', '8')],
+         'Jo will text first. We’ll make up.', '− I texted first. We made up anyway.'),
+        ('Sun', [('Trumps', '18'), ('Cups', '7'), ('Disks', '4')],
+         'Something hidden will come to light.', '? Found a sock. Too vague. Ask a better question.'),
+    ))
+    practice = ''.join(f'<tr><th scope="row">{label}</th><td>{"</td><td>".join(values.split())}</td></tr>'
+                       for label, values in (
+                           ('Sit (min)', '5 5 0 5 5 0 5 25'),
+                           ('Breaks', '8 6 – 9 4 – 5 32'),
+                           ('Kettle rite', '✓ ✓ – ✓ ✓ ✓ ✓ 6'),
+                           ('Lines', '2 1 0 4 0 3 2 12'),
+                       ))
     main = f'''<header>
 <h1>Chaos weeksheet</h1>
 <p>One ritual, seven days of practice and room to pencil in next week.</p>
 <button type="button" onclick="window.print()">Print or save as PDF</button>
 <p>Print both sides on A4 or US Letter, portrait. Flip on the long edge. Page 2 is the three-card diary.</p>
+<a href="#examples">See two filled examples</a>
 </header>
 <div class="paper">
 <div>{notes}</div>
@@ -450,6 +470,25 @@ def build_weeksheet():
 <p>Write the ritual down while you can still feel it. “My hands shook” belongs under the working. “I sent it to two editors by Friday” goes under results. Two is a miss. Count it.</p>
 <p>Each morning, write one prediction. At night, put the facts beside it. Tick the practices you did. Count each time you lost the breath count as a break. Use the last column for totals. Below the thick line, pencil in next week’s plans.</p>
 <p>On Sunday, check only the results due, including older workings. Carry later dates forward. See <a href="chaos.html#a-first-month">A first month</a> for exercises and <a href="chaos.html#templates">Templates</a> for longer records.</p>
+<div id="examples">
+<h2>Two filled examples</h2>
+<p>Both invented. Cross out a row. Give it a job of your own.</p>
+<h3>The kettle rite</h3>
+<p>I want five mornings with a line of verse on paper. I’ve crossed out “Banish AM”. While the kettle boils I draw a sigil in the steam on the window. Before the tea goes dark I write the first line that comes.</p>
+<div class="paper log">
+<table aria-label="A poet’s practice week"><thead><tr><th scope="col">Practice</th>{headings}<th scope="col">Σ</th></tr></thead>
+<tbody>{practice}</tbody></table>
+</div>
+<p>Five mornings. Twelve lines. Friday I drew the sigil and spent breakfast trying to improve it. Saturday I skipped the sit and got three lines. Next week I’ll try the tea alone.</p>
+<h3>Three mornings with the cards</h3>
+<p>I give the middle card the lead. Friday the Fool walked into a party with a lit match. I took that as a dare.</p>
+<div class="paper readings">
+<table aria-label="Three filled readings">
+<thead><tr><th scope="col">Day</th><th scope="col">Left</th><th scope="col">Centre</th><th scope="col">Right</th></tr></thead>
+{sample}</table>
+</div>
+<p>One hit, one miss, one question I could have answered with any sock in the house.</p>
+</div>
 </div>'''
     page('weeksheet', 'Chaos weeksheet · A printable magical diary',
          'Print a weekly record of chaos magic practice, rituals, predictions and results.', main)

@@ -45,13 +45,13 @@
 .paper thead th { background: #ffe36b; color: inherit; height: var(--row); white-space: normal; }
 .log table:first-child th:first-child { width: 28%; }
 .log table:first-child td { height: var(--row); }
-.log table:last-child { flex: 1; }
-.log table:last-child th:first-child { width: 10%; }
+.log table + table { flex: 1; }
+.log table + table th:first-child { width: 10%; }
 .paper tbody + tbody { border-top: 3px solid var(--rule); }
 @media screen and (max-width: 760px) {
   .paper { display: block; font-size: clamp(11px, 3.5vw, 16px); }
   .paper .log { margin-top: 2em; }
-  .log table:last-child td { height: 4em; }
+  .log table + table td { height: 4em; }
 }
 @page { margin: 11mm; }
 @media print {
@@ -78,3 +78,8 @@
   .readings table td { height: 9.4mm; }
   .readings .key { margin: .45em 0; }
 }
+
+#examples .paper { display: block; margin: 1em 0; }
+#examples td { color: #28396b; font-style: italic; overflow-wrap: anywhere; }
+#examples .readings th:first-child { width: 14%; }
+#examples td svg { margin-right: .25em; }
