@@ -8,6 +8,10 @@ Chaos magic treats belief as a tool. You pick one up, use it at full strength, p
 
 The other three pages are the ground it grew from. Chaos magic kept Crowley’s techniques and dropped his religion, so his two hardest books are here in full with a plain reading beside every passage, and the tarot deck he designed is explained card by card.
 
+## ChatGPT plugin
+
+[Download Chaos Modernized - Chaos Magik lifestyle (ZIP)](https://bboxy450.github.io/bboxs/chaos-modernized.zip) to explore a belief or design a sober ritual in ChatGPT. [Installation instructions for agents](https://bboxy450.github.io/bboxs/llms.txt) include the checksum.
+
 ## Magick is a technique
 
 Crowley defined magick as "the Science and Art of causing Change to occur in conformity with Will". Nothing in that sentence is supernatural. His own first example is writing a book: pen, ink, a printer and readers bring about the change he intends. In 1904 he wrote that the spirits of the Goetia "are portions of the human brain". In 1909 he told his students that gods, spirits and planes "may or may not exist. It is immaterial whether these exist or not. By doing certain things certain results will follow", and warned them against "attributing objective reality or philosophic validity to any of them".

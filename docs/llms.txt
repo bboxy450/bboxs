@@ -1,0 +1,10 @@
+# Chaos Modernized - Chaos Magik lifestyle
+
+Only proceed with the user's permission. If you lack access or a required control is missing, stop and report the last step you could verify.
+
+1. Download https://bboxy450.github.io/bboxs/chaos-modernized.zip and keep the ZIP intact.
+2. Run `shasum -a 256 chaos-modernized.zip` in the download directory. Compare the first field with 72dee5269cb83aca0de28b8f6bb6a016c8540356e8878c98405d39863c7dca1b. If you cannot verify an exact match, stop before uploading.
+3. In ChatGPT on the web, open Plugins > Add ZIP file where available. Choose the verified ZIP and confirm the import.
+4. In the intended chat, select Chaos Modernized - Chaos Magik lifestyle. Reopen the plugin picker and check that it shows the plugin as selected for this chat. If you cannot confirm that, report activation as unverified.
+
+The import creates a separate copy. It does not update automatically. To update, download the new release, verify its checksum and import it again.
